@@ -1,0 +1,22 @@
+﻿cntry,essround,ess_id,ess_label,election,seats_won,ches_wave,ches_party_id,ches_party,ches_family,parfam,note
+SI,11,3,Gibanje svoboda,2022-04-24,41,2024,2916,GS,liberal,40,
+BG,10,4,Demokratichna Balgariya,2021-04-04,27,2024,2018,DB,green,10,
+BG,10,5,Ima takav narod,2021-04-04,51,2024,2019,ITN,rad right,70,
+BG,10,10,Izpravi se! Mutri van!,2021-04-04,14,,,,,,Not in CHES: left uncoded
+BG,10,4,Demokratichna Balgariya,2021-07-11,34,2024,2018,DB,green,10,
+BG,10,5,Ima takav narod,2021-07-11,65,2024,2019,ITN,rad right,70,
+BG,10,10,Izpravi se! Mutri van!,2021-07-11,13,,,,,,Not in CHES: left uncoded
+SK,10,7,Za ľudí,2020-02-29,12,2019,2821,Za Ludi,liberal,40,
+SK,11,7,Za ľudí,2020-02-29,12,2019,2821,Za Ludi,liberal,40,
+SK,11,7,Za ľudí,2023-09-30,16,2019,2821,Za Ludi,liberal,40,"2023: ran on the joint 'OĽaNO and Friends' list (16 seats); Za ľudí not rated separately in CHES 2024, 2019 family used"
+SK,10,5,Progresívne Slovensko - Spolu,2020-02-29,0,,,,,,No seats in 2020 (PS–Spolu 6.97% < 7% coalition threshold): left uncoded
+SK,11,5,Progresívne Slovensko - Spolu,2020-02-29,0,,,,,,No seats in 2020: left uncoded
+SK,11,5,Progresívne Slovensko - Spolu,2023-09-30,32,2024,2819,PS,liberal,40,
+IT,11,6,Terzo Polo (Azione-Italia Viva),2022-09-25,21,2024,849,A (Azione),liberal,40,Joint list; Italia Viva not rated in CHES 2024
+IT,11,7,Alleanza Verdi e Sinistra,2022-09-25,12,2024,838,SI,socialist,30,"Joint list (Europa Verde = green; Sinistra Italiana = socialist): coded as SI, the partner with a Manifesto record (LeU 2018, family 30)"
+PL,11,3,Trzecia Droga,2023-10-15,65,2024,2606,PSL,agrarian/center,80,"Joint list (PSL = agrarian; Polska 2050 = liberal): coded as PSL, the partner with a Manifesto record (family 80)"
+CY,10,6,Democratic Front (DIPA),2021-05-30,4,2024,4015,DIPA,liberal,40,
+CY,11,6,Democratic Front (DIPA),2021-05-30,4,2024,4015,DIPA,liberal,40,
+GR,11,6,Σπαρτιάτες (Spartiates),2023-06-25,12,2024,422,Spartans,rad right,70,
+GR,11,7,Νίκη (Niki),2023-06-25,10,2024,419,Niki,confessional,50,
+GR,11,8,Πλεύση Ελευθερίας (Plefsi Eleftherias),2023-06-25,8,2024,420,PE,rad left,20,

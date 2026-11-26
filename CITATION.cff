@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below, as well as Sophie E. Hill's ess-cumulative and ess-partyfacts-crosswalk and Denis Cohen's ess-election-dates."
+title: "Harmonised European Social Survey, rounds 1-11 (2002-2023): institutional trust, socio-demographics and party families"
+type: software
+license: MIT
+authors:
+  - family-names: "Caihuelas Navajas"
+    given-names: "Berta"
+    affiliation: "Universidad Carlos III de Madrid"
+    email: "bcaihuel@clio.uc3m.es"
+  - family-names: "Tirado Castro"
+    given-names: "Alejandro"
+  - family-names: "Mayoral"
+    given-names: "Juan A."
+references:
+  - type: software
+    title: "ess-cumulative"
+    authors:
+      - family-names: "Hill"
+        given-names: "Sophie E."
+    url: "https://github.com/sophieehill/ess-cumulative"
+  - type: data
+    title: "ess-partyfacts-crosswalk"
+    authors:
+      - family-names: "Hill"
+        given-names: "Sophie E."
+    url: "https://github.com/sophieehill/ess-partyfacts-crosswalk"
+  - type: data
+    title: "ess-election-dates"
+    authors:
+      - family-names: "Cohen"
+        given-names: "Denis"
+    url: "https://github.com/denis-cohen/ess-election-dates"
+preferred-citation:
+  type: article
+  title: "Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis"
+  journal: "European Union Politics"
+  status: in-press
+  authors:
+    - family-names: "Caihuelas Navajas"
+      given-names: "Berta"
+    - family-names: "Tirado Castro"
+      given-names: "Alejandro"
+    - family-names: "Mayoral"
+      given-names: "Juan A."

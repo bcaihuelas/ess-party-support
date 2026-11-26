@@ -1,0 +1,3987 @@
+﻿cntry,essround,variable,ess_id,party,partyfacts_id,partyfacts_name
+AT,1,prtvtat,1,SPÖ,1384,SPO
+AT,1,prtvtat,2,ÖVP,1329,OVP
+AT,1,prtvtat,3,FPÖ,463,FPO
+AT,1,prtvtat,4,Grüne,1659,GRUENE
+AT,1,prtvtat,5,LIF,605,LIF
+AT,1,prtvtat,6,Andere,,
+AT,1,prtvtat,7,Not applicable,,
+AT,1,prtvtat,8,Refusal,,
+AT,1,prtvtat,9,Don't know,,
+AT,2,prtvtat,1,SPÖ,1384,SPO
+AT,2,prtvtat,2,ÖVP,1329,OVP
+AT,2,prtvtat,3,FPÖ,463,FPO
+AT,2,prtvtat,4,Grüne,1659,GRUENE
+AT,2,prtvtat,5,LIF,605,LIF
+AT,2,prtvtat,6,Andere,,
+AT,2,prtvtat,7,Not applicable,,
+AT,2,prtvtat,8,Refusal,,
+AT,2,prtvtat,9,Don't know,,
+AT,3,prtvtaat,1,SPÖ,1384,SPO
+AT,3,prtvtaat,2,ÖVP,1329,OVP
+AT,3,prtvtaat,3,FPÖ,463,FPO
+AT,3,prtvtaat,4,BZÖ,599,BZO
+AT,3,prtvtaat,5,GRÜNE,1659,GRUENE
+AT,3,prtvtaat,6,LIF,605,LIF
+AT,3,prtvtaat,7,KPÖ,996,KPO
+AT,3,prtvtaat,8,Other,,
+AT,3,prtvtaat,9,Not applicable,,
+AT,3,prtvtaat,10,Refusal,,
+AT,3,prtvtaat,11,Don't know,,
+AT,7,prtvtbat,1,SPÖ,1384,SPO
+AT,7,prtvtbat,2,ÖVP,1329,OVP
+AT,7,prtvtbat,3,FPÖ,463,FPO
+AT,7,prtvtbat,4,BZÖ,599,BZO
+AT,7,prtvtbat,5,Grüne,1659,GRUENE
+AT,7,prtvtbat,6,KPÖ,996,KPO
+AT,7,prtvtbat,7,NEOS,1970,NEOS
+AT,7,prtvtbat,8,Piratenpartei Österreich,2591,Piratenpartei Österreich
+AT,7,prtvtbat,9,Team Frank Stronach,1971,TS
+AT,7,prtvtbat,10,Other,,
+AT,7,prtvtbat,11,Not applicable,,
+AT,7,prtvtbat,12,Refusal,,
+AT,7,prtvtbat,13,Don't know,,
+AT,8,prtvtbat,1,SPÖ,1384,SPO
+AT,8,prtvtbat,2,ÖVP,1329,OVP
+AT,8,prtvtbat,3,FPÖ,463,FPO
+AT,8,prtvtbat,4,BZÖ,599,BZO
+AT,8,prtvtbat,5,Grüne,1659,GRUENE
+AT,8,prtvtbat,6,KPÖ,996,KPO
+AT,8,prtvtbat,7,NEOS,1970,NEOS
+AT,8,prtvtbat,8,Piratenpartei Österreich,2591,Piratenpartei Österreich
+AT,8,prtvtbat,9,Team Frank Stronach,1971,TS
+AT,8,prtvtbat,10,Other,,
+AT,8,prtvtbat,11,Not applicable,,
+AT,8,prtvtbat,12,Refusal,,
+AT,8,prtvtbat,13,Don't know,,
+AT,9,prtvtcat,1,SPÖ,1384,SPO
+AT,9,prtvtcat,2,ÖVP,1329,OVP
+AT,9,prtvtcat,3,FPÖ,463,FPO
+AT,9,prtvtcat,4,PILZ,6137,Liste Peter Pilz
+AT,9,prtvtcat,5,Grüne,1659,GRUENE
+AT,9,prtvtcat,6,KPÖ,996,KPO
+AT,9,prtvtcat,7,NEOS,1970,NEOS
+AT,9,prtvtcat,8,GILT,6138,Meine Stimme GILT
+AT,9,prtvtcat,9,Other,,
+AT,9,prtvtcat,66,Not applicable,,
+AT,9,prtvtcat,77,Refusal,,
+AT,9,prtvtcat,88,Don't know,,
+AT,10,prtvtcat,1,SPÖ,1384,SPO
+AT,10,prtvtcat,2,ÖVP,1329,OVP
+AT,10,prtvtcat,3,FPÖ,463,FPO
+AT,10,prtvtcat,4,PILZ,6137,Liste Peter Pilz
+AT,10,prtvtcat,5,Grüne,1659,GRUENE
+AT,10,prtvtcat,6,KPÖ,996,KPO
+AT,10,prtvtcat,7,NEOS,1970,NEOS
+AT,10,prtvtcat,8,GILT,6138,Meine Stimme GILT
+AT,10,prtvtcat,9,Other,,
+AT,10,prtvtcat,66,Not applicable,,
+AT,10,prtvtcat,77,Refusal,,
+AT,10,prtvtcat,88,Don't know,,
+AT,11,prtvtdat,1,SPÖ,1384,SPO
+AT,11,prtvtdat,2,ÖVP,1329,OVP
+AT,11,prtvtdat,3,FPÖ,463,FPO
+AT,11,prtvtdat,4,JETZT0,,
+AT,11,prtvtdat,5,Grüne,1659,GRUENE
+AT,11,prtvtdat,6,KPÖ,996,KPO
+AT,11,prtvtdat,7,NEOS,1970,NEOS
+AT,11,prtvtdat,8,Other,,
+AT,11,prtvtdat,66,Not applicable,,
+AT,11,prtvtdat,77,Refusal,,
+AT,11,prtvtdat,88,Don't know,,
+AT,11,prtvtcat,99,No answer,,
+BE,1,prtvtbe,1,Agalev,528,A
+BE,1,prtvtbe,2,CVP,622,CVP
+BE,1,prtvtbe,3,SP,1680,SP
+BE,1,prtvtbe,5,VLD,49,VLD
+BE,1,prtvtbe,6,VU-ID,1424,VU
+BE,1,prtvtbe,7,PVDA-AE,1753,PVDA
+BE,1,prtvtbe,8,Vlaams Blok,553,VB
+BE,1,prtvtbe,9,VIVANT,76,V
+BE,1,prtvtbe,10,ECOLO,1563,Ecolo
+BE,1,prtvtbe,11,ECOLO,1563,ECOLO
+BE,1,prtvtbe,12,PSC,633,CDH
+BE,1,prtvtbe,13,PRL-FDF,789,MR
+BE,1,prtvtbe,14,PS,500,PS
+BE,1,prtvtbe,15,FRONT NATIONAL,191,FN
+BE,1,prtvtbe,16,PTB-UA,1753,PVDA
+BE,1,prtvtbe,18,Refusal,,
+BE,1,prtvtbe,19,Don't know,,
+BE,1,prtvtbe,20,No answer,,
+BE,2,prtvtabe,1,Agalev/Groen!,528,AGL-Gr
+BE,2,prtvtabe,2,CD&V,622,CD&V
+BE,2,prtvtabe,3,N-VA,36,N-VA
+BE,2,prtvtabe,5,SP.A-Spirit,1586,SPA/Spirit
+BE,2,prtvtabe,6,Vivant,76,V
+BE,2,prtvtabe,7,Vlaams Blok,553,VB
+BE,2,prtvtabe,8,VLD,49,PVV-OVLD
+BE,2,prtvtabe,9,CDH,633,CDH
+BE,2,prtvtabe,10,Ecolo,1563,Ecolo
+BE,2,prtvtabe,11,Front National,191,FN
+BE,2,prtvtabe,12,MR,789,MR
+BE,2,prtvtabe,13,PS,500,PS
+BE,2,prtvtabe,14,Other,,
+BE,2,prtvtabe,15,Blank,,
+BE,2,prtvtabe,16,Invalid,3002,tech
+BE,2,prtvtabe,17,Not applicable,,
+BE,2,prtvtabe,18,Refusal,,
+BE,2,prtvtabe,19,Don't know,,
+BE,3,prtvtabe,1,Agalev/Groen!,528,AGL-Gr
+BE,3,prtvtabe,2,CD&V,622,CD&V
+BE,3,prtvtabe,3,N-VA,36,N-VA
+BE,3,prtvtabe,5,SP.A-Spirit,1586,SPA/Spirit
+BE,3,prtvtabe,6,Vivant,76,V
+BE,3,prtvtabe,7,Vlaams Blok,553,VB
+BE,3,prtvtabe,8,VLD,49,PVV-OVLD
+BE,3,prtvtabe,9,CDH,633,CDH
+BE,3,prtvtabe,10,Ecolo,1563,Ecolo
+BE,3,prtvtabe,11,Front National,191,FN
+BE,3,prtvtabe,12,MR,789,MR
+BE,3,prtvtabe,13,PS,500,PS
+BE,3,prtvtabe,14,Other,,
+BE,3,prtvtabe,15,Blank,,
+BE,3,prtvtabe,16,Invalid,3002,tech
+BE,3,prtvtabe,17,Not applicable,,
+BE,3,prtvtabe,18,Refusal,,
+BE,3,prtvtabe,19,Don't know,,
+BE,4,prtvtbbe,1,Groen!,528,A
+BE,4,prtvtbbe,2,CD&V + N-VA,622,CVP
+BE,4,prtvtbbe,3,Lijst Dedecker,43,LD/LDD
+BE,4,prtvtbbe,4,Lijst Dedecker,43,LDD
+BE,4,prtvtbbe,5,SP.A. + Vlaams - Progressieven (Spirit),1586,SPA/Spirit
+BE,4,prtvtbbe,6,Open VLD + Vivant,49,PVV-OVLD
+BE,4,prtvtbbe,7,Vlaams Belang,1968,VB
+BE,4,prtvtbbe,8,Open VLD + Vivant,49,VLD
+BE,4,prtvtbbe,9,CDH,633,CDH
+BE,4,prtvtbbe,10,Ecolo,1563,ECOLO
+BE,4,prtvtbbe,11,Front National,191,FN
+BE,4,prtvtbbe,12,MR,789,MR
+BE,4,prtvtbbe,13,PS,500,PS
+BE,4,prtvtbbe,16,Invalid,3002,tech
+BE,4,prtvtbbe,17,Don't know,,
+BE,5,prtvtcbe,1,Groen!,528,AGL-Gr
+BE,5,prtvtcbe,2,CD&V,622,CD&V
+BE,5,prtvtcbe,3,N-VA,36,N-VA
+BE,5,prtvtcbe,4,Lijst Dedecker,43,LD/LDD
+BE,5,prtvtcbe,5,SP.A,1680,SPA
+BE,5,prtvtcbe,6,PVDA+,1753,PA-PTB
+BE,5,prtvtcbe,7,Vlaams Belang,1968,VB
+BE,5,prtvtcbe,8,Open VLD,49,PVV-OVLD
+BE,5,prtvtcbe,9,CDH,633,CDH
+BE,5,prtvtcbe,10,Ecolo,1563,Ecolo
+BE,5,prtvtcbe,11,Front National,191,FN
+BE,5,prtvtcbe,12,MR,789,MR
+BE,5,prtvtcbe,13,PS,500,PS
+BE,5,prtvtcbe,14,PTB,1753,PA-PTB
+BE,5,prtvtcbe,15,Parti Populaire,639,Pp
+BE,5,prtvtcbe,16,Other,,
+BE,5,prtvtcbe,17,Blanco,,
+BE,5,prtvtcbe,18,Ongeldig,3002,tech
+BE,5,prtvtcbe,19,Not applicable,,
+BE,5,prtvtcbe,20,Refusal,,
+BE,5,prtvtcbe,21,Don't know,,
+BE,6,prtvtcbe,1,Groen!,528,AGL-Gr
+BE,6,prtvtcbe,2,CD&V,622,CD&V
+BE,6,prtvtcbe,3,N-VA,36,N-VA
+BE,6,prtvtcbe,4,Lijst Dedecker,43,LD/LDD
+BE,6,prtvtcbe,5,SP.A,1680,SPA
+BE,6,prtvtcbe,6,PVDA+,1753,PA-PTB
+BE,6,prtvtcbe,7,Vlaams Belang,1968,VB
+BE,6,prtvtcbe,8,Open VLD,49,PVV-OVLD
+BE,6,prtvtcbe,9,CDH,633,CDH
+BE,6,prtvtcbe,10,Ecolo,1563,Ecolo
+BE,6,prtvtcbe,11,Front National,191,FN
+BE,6,prtvtcbe,12,MR,789,MR
+BE,6,prtvtcbe,13,PS,500,PS
+BE,6,prtvtcbe,14,PTB,1753,PA-PTB
+BE,6,prtvtcbe,15,Parti Populaire,639,Pp
+BE,6,prtvtcbe,16,Other,,
+BE,6,prtvtcbe,17,Blanco,,
+BE,6,prtvtcbe,18,Ongeldig,3002,tech
+BE,6,prtvtcbe,19,Not applicable,,
+BE,6,prtvtcbe,20,Refusal,,
+BE,6,prtvtcbe,21,Don't know,,
+BE,7,prtvtcbe,1,Groen!,528,AGL-Gr
+BE,7,prtvtcbe,2,CD&V,622,CD&V
+BE,7,prtvtcbe,3,N-VA,36,N-VA
+BE,7,prtvtcbe,5,SP.A,1680,SPA
+BE,7,prtvtcbe,6,PVDA+,1753,PA-PTB
+BE,7,prtvtcbe,7,Vlaams Belang,1968,VB
+BE,7,prtvtcbe,8,Open VLD,49,PVV-OVLD
+BE,7,prtvtcbe,9,CDH,633,CDH
+BE,7,prtvtcbe,10,Ecolo,1563,Ecolo
+BE,7,prtvtcbe,11,Front National,191,FN
+BE,7,prtvtcbe,12,MR,789,MR
+BE,7,prtvtcbe,13,PS,500,PS
+BE,7,prtvtcbe,14,PTB,1753,PA-PTB
+BE,7,prtvtcbe,15,Parti Populaire,639,Pp
+BE,7,prtvtcbe,16,Other,,
+BE,7,prtvtcbe,17,Blanco,,
+BE,7,prtvtcbe,18,Ongeldig,3002,tech
+BE,7,prtvtcbe,19,Not applicable,,
+BE,7,prtvtcbe,20,Refusal,,
+BE,7,prtvtcbe,21,Don't know,,
+BE,8,prtvtcbe,1,Groen!,528,AGL-Gr
+BE,8,prtvtcbe,2,CD&V,622,CD&V
+BE,8,prtvtcbe,3,N-VA,36,N-VA
+BE,8,prtvtcbe,4,Lijst Dedecker,43,LDD
+BE,8,prtvtcbe,5,SP.A,1680,SPA
+BE,8,prtvtcbe,6,PVDA+,1753,PA-PTB
+BE,8,prtvtcbe,7,Vlaams Belang,1968,VB
+BE,8,prtvtcbe,8,Open VLD,49,PVV-OVLD
+BE,8,prtvtcbe,9,CDH,633,CDH
+BE,8,prtvtcbe,10,Ecolo,1563,Ecolo
+BE,8,prtvtcbe,11,Front National,191,FN
+BE,8,prtvtcbe,12,MR,789,MR
+BE,8,prtvtcbe,13,PS,500,PS
+BE,8,prtvtcbe,14,PTB,1753,PA-PTB
+BE,8,prtvtcbe,15,Parti Populaire,639,Pp
+BE,8,prtvtcbe,16,Other,,
+BE,8,prtvtcbe,17,Blanco,,
+BE,8,prtvtcbe,18,Ongeldig,3002,tech
+BE,8,prtvtcbe,19,Not applicable,,
+BE,8,prtvtcbe,20,Refusal,,
+BE,8,prtvtcbe,21,Don't know,,
+BE,9,prtvtdbe,1,Groen!,528,AGL-Gr
+BE,9,prtvtdbe,2,CD&V,622,CD&V
+BE,9,prtvtdbe,3,N-VA,36,N-VA
+BE,9,prtvtdbe,4,Lijst Dedecker,43,LDD
+BE,9,prtvtdbe,5,SP.A,1680,SPA
+BE,9,prtvtdbe,6,PVDA+,1753,PA-PTB
+BE,9,prtvtdbe,7,Vlaams Belang,1968,VB
+BE,9,prtvtdbe,8,Open VLD,49,PVV-OVLD
+BE,9,prtvtdbe,9,CDH,633,CDH
+BE,9,prtvtdbe,10,Ecolo,1563,Ecolo
+BE,9,prtvtdbe,11,Front National,191,FN
+BE,9,prtvtdbe,12,MR,789,MR
+BE,9,prtvtdbe,13,PS,500,PS
+BE,9,prtvtdbe,14,PTB,1753,PA-PTB
+BE,9,prtvtdbe,15,Parti Populaire,639,Pp
+BE,9,prtvtdbe,16,DéFI,698,DeFI
+BE,9,prtvtdbe,17,Other,,
+BE,9,prtvtdbe,18,Blanco,,
+BE,9,prtvtdbe,19,Ongeldig,,
+BE,9,prtvtdbe,66,Not applicable,,
+BE,9,prtvtdbe,77,Refusal,,
+BE,9,prtvtdbe,88,Don't know,,
+BE,10,prtvtebe,1,Groen!,528,A
+BE,10,prtvtebe,2,CD&V,622,CVP
+BE,10,prtvtebe,3,N-VA,36,N-VA
+BE,10,prtvtebe,4,Sp.a (Vooruit),1680,SP
+BE,10,prtvtebe,5,PVDA,1753,PVDA
+BE,10,prtvtebe,6,Vlaams Belang,1968,VB
+BE,10,prtvtebe,7,Open VLD,49,VLD
+BE,10,prtvtebe,8,cdH (Les Engagés),633,CDH
+BE,10,prtvtebe,9,Ecolo,1563,ECOLO
+BE,10,prtvtebe,10,MR,789,MR
+BE,10,prtvtebe,11,PS,500,PS
+BE,10,prtvtebe,12,PTB,1753,PVDA
+BE,10,prtvtebe,13,DéFI,698,FDF
+BE,10,prtvtebe,15,Invalid,3002,tech
+BE,10,prtvtebe,16,Other,,
+BE,10,prtvtebe,66,Not applicable,,
+BE,10,prtvtebe,77,Refusal,,
+BE,10,prtvtebe,88,Don't know,,
+BE,10,prtvtebe,99,No answer,,
+BE,11,prtvtebe,1,Groen!,528,A
+BE,11,prtvtebe,2,CD&V,622,CVP
+BE,11,prtvtebe,3,N-VA,36,N-VA
+BE,11,prtvtebe,4,Sp.a (Vooruit),1680,SP
+BE,11,prtvtebe,5,PVDA,1753,PVDA
+BE,11,prtvtebe,6,Vlaams Belang,1968,VB
+BE,11,prtvtebe,7,Open VLD,49,VLD
+BE,11,prtvtebe,8,cdH (Les Engagés),633,CDH
+BE,11,prtvtebe,9,Ecolo,1563,ECOLO
+BE,11,prtvtebe,10,MR,789,MR
+BE,11,prtvtebe,11,PS,500,PS
+BE,11,prtvtebe,12,PTB,1753,PVDA
+BE,11,prtvtebe,13,DéFI,698,FDF
+BE,11,prtvtebe,15,Invalid,3002,tech
+BG,3,prtvtbg,1,BSP,757,BSP
+BG,3,prtvtbg,2,DPS,982,DPS
+BG,3,prtvtbg,3,Coalition of the rose,2054,KR
+BG,3,prtvtbg,4,DSB,1195,DSB
+BG,3,prtvtbg,5,NDSV,374,NDSV
+BG,3,prtvtbg,6,SDS,482,SDS
+BG,3,prtvtbg,7,BNS,263,BNS
+BG,3,prtvtbg,8,Novoto Vreme,2022,HB
+BG,3,prtvtbg,9,Evroroma,2055,ER
+BG,3,prtvtbg,10,Coalition Ataka,1793,Attack
+BG,3,prtvtbg,11,Other,,
+BG,3,prtvtbg,12,Not applicable,,
+BG,3,prtvtbg,13,Refusal,,
+BG,3,prtvtbg,14,Don't know,,
+BG,3,prtvtbg,15,No answer,,
+BG,4,prtvtabg,1,Koalitziia za Balgariia,1665,KzB
+BG,4,prtvtabg,2,Dvijenie za Prava i Svobodi,982,DPS
+BG,4,prtvtabg,3,Koalitziia na Rozata,2054,KR
+BG,4,prtvtabg,4,Demokrati za Silna Balgariia,1195,DSB
+BG,4,prtvtabg,5,Natzionalno Dvijenie Simeon II,374,NDSV
+BG,4,prtvtabg,6,Koalitziia ODS,1183,ODS
+BG,4,prtvtabg,7,Koalitziia BNS,263,BNS
+BG,4,prtvtabg,8,Novo Vreme,2022,HB
+BG,4,prtvtabg,9,Evroroma,2055,ER
+BG,4,prtvtabg,10,Koalitziia Ataka,1793,Attack
+BG,4,prtvtabg,11,Other,,
+BG,4,prtvtabg,12,Not applicable,,
+BG,4,prtvtabg,13,Refusal,,
+BG,4,prtvtabg,14,Don't know,,
+BG,5,prtvtbbg,1,GERB,760,GERB
+BG,5,prtvtbbg,2,Koalitsia za Balgaria (BSP -  PBS -  Zemedelski saiuz) Al. Stamb,1665,KzB
+BG,5,prtvtbbg,3,DPS - Dvijenie za prava i svobodi,982,DPS
+BG,5,prtvtbbg,4,Siniata koalitsia (SDS -  DSB),58,BC
+BG,5,prtvtbbg,5,Partia Ataka,1793,Attack
+BG,5,prtvtbbg,6,Red - zakonnost i spravedlivost (RZS),272,RZS
+BG,5,prtvtbbg,7,NDSV,374,NDSV
+BG,5,prtvtbbg,8,PP Lider,265,LR
+BG,5,prtvtbbg,11,PP Zelenite,659,ZP
+BG,5,prtvtbbg,15,Balgarski Natsionalen Saiuz – ND,263,BNS
+BG,5,prtvtbbg,16,Druga politicheska sila,2634,unknown
+BG,5,prtvtbbg,17,Nezavisim kandidat,2633,indep
+BG,5,prtvtbbg,18,Not applicable,,
+BG,5,prtvtbbg,19,Refusal,,
+BG,5,prtvtbbg,20,Don't know,,
+BG,5,prtvtbbg,21,No answer,,
+BG,6,prtvtcbg,1,PP GERB,760,GERB
+BG,6,prtvtcbg,2,Balgarska sotsialisticheska partia (BSP),757,BSP
+BG,6,prtvtcbg,3,PP Ataka,1793,Attack
+BG,6,prtvtcbg,4,PP Red - zakonnost i spravedlivost (RZS),2635,1-perc
+BG,6,prtvtcbg,5,PP VMRO – Balgarsko natsionalno dvizhenie,2056,IMRO
+BG,6,prtvtcbg,6,PP BZNS,2060,BZNS-NP
+BG,6,prtvtcbg,7,PP Natsionalen front za dpasenie na Bulgaria,2057,NFSB
+BG,6,prtvtcbg,8,KP Sayuz na desnite sili,482,SDS
+BG,6,prtvtcbg,9,PP Natsionalno dvizhenie Edinstvo,2635,1-perc
+BG,6,prtvtcbg,11,PP Partia za horata ot naroda,2634,unknown
+BG,6,prtvtcbg,12,PP Balgarska demokratichna obshtnost,2635,1-perc
+BG,6,prtvtcbg,13,Kandidati - izdignati ot Initsiativni komiteti,2633,indep
+BG,6,prtvtcbg,14,Not applicable,,
+BG,6,prtvtcbg,15,Refusal,,
+BG,6,prtvtcbg,16,Don't know,,
+BG,6,prtvtcbg,17,No answer,,
+BG,9,prtvtdbg,1,PP GERB,760,GERB
+BG,9,prtvtdbg,2,Balgarska sotsialisticheska partia (BSP),757,BSP
+BG,9,prtvtdbg,3,Obedineni patrioti - NFSB - Ataka i VMRO,6115,OP
+BG,9,prtvtdbg,4,Dvizhenie za prava i svobodi (DPS),982,DPS
+BG,9,prtvtdbg,5,Volya,5863,Volya
+BG,9,prtvtdbg,6,Reformatorski blok - Glas Naroden,3189,RB
+BG,9,prtvtdbg,7,Koalitsiya Dvizhenie za Bulgariya,1665,KzB
+BG,9,prtvtdbg,8,Obedinenie DOST,,
+BG,9,prtvtdbg,9,Nova republika - DSB - Suyuz za Plovdiv - BDO,,Nova republika - DSB - Suyuz za Plovdiv - BDO
+BG,9,prtvtdbg,10,Koalitsiya ABV – Dvizhenie 21,,Koalitsiya ABV – Dvizhenie 21
+BG,9,prtvtdbg,11,Vuzrazhdane,5862,Vuzrazhdane
+BG,10,prtvtebg,1,PP GERB,760,GERB
+BG,10,prtvtebg,2,Balgarska sotsialisticheska partia (BSP),757,BSP
+BG,10,prtvtebg,3,Dvizhenie za prava i svobodi (DPS),982,DPS
+BG,10,prtvtebg,4,Demokratichna Balgariya,9083,DB
+BG,10,prtvtebg,5,Ima takav narod,8992,ITN
+BG,10,prtvtebg,6,PP VMRO – Balgarsko natsionalno dvizhenie,3189,RB
+BG,10,prtvtebg,7,NFSB-Volya,1665,KzB
+BG,10,prtvtebg,8,PP Ataka,1793,Ataka
+BG,10,prtvtebg,9,Vazrazhdane,5862,V
+BG,10,prtvtebg,10,Izpravi se! Mutri van!,8991,IS
+BG,10,prtvtebg,11,Republikantsi za Balgariya,8995,RzB
+BG,10,prtvtebg,12,Other,,
+BG,10,prtvtebg,13,Invalid,,
+BG,10,prtvtebg,66,Not applicable,,
+BG,10,prtvtebg,77,Refusal,,
+BG,10,prtvtebg,88,Don't know,,
+BG,10,prtvtebg,99,No answer,,
+CH,1,prtvtch,1,Radicals,360,FDP
+CH,1,prtvtch,2,Christian-democrats,1808,KK/CVP
+CH,1,prtvtch,3,Social-democrats,29,SP
+CH,1,prtvtch,4,Swiss People's Party,308,SVP
+CH,1,prtvtch,5,Liberal Party,444,LPS
+CH,1,prtvtch,6,Alliance of the Independents,1194,LdU
+CH,1,prtvtch,7,Evangelical People's Party,1123,EVP
+CH,1,prtvtch,8,Christian-Social Party,1122,CsP
+CH,1,prtvtch,9,Swiss Labour Party,669,PdA
+CH,1,prtvtch,10,Green Party,1006,Grue
+CH,1,prtvtch,11,Swiss Democrats,1819,NA-SD
+CH,1,prtvtch,12,Federal Democratic Union,631,EDU
+CH,1,prtvtch,13,Freiheits-Partei,1311,A/FPS
+CH,1,prtvtch,14,Women's Parties,1201,FGr
+CH,1,prtvtch,15,Lega dei Ticinesi,1661,LdT
+CH,1,prtvtch,16,Others,,
+CH,1,prtvtch,17,Not applicable,,
+CH,1,prtvtch,18,Refusal,,
+CH,1,prtvtch,19,Don't know,,
+CH,2,prtvtch,1,Radicals,360,FDP
+CH,2,prtvtch,2,Christian-democrats,1808,KK/CVP
+CH,2,prtvtch,3,Social-democrats,29,SP
+CH,2,prtvtch,4,Swiss People's Party,308,SVP
+CH,2,prtvtch,5,Liberal Party,444,LPS
+CH,2,prtvtch,7,Evangelical People's Party,1123,EVP
+CH,2,prtvtch,8,Christian-Social Party,1122,CsP
+CH,2,prtvtch,9,Swiss Labour Party,669,PdA
+CH,2,prtvtch,10,Green Party,1006,Grue
+CH,2,prtvtch,11,Swiss Democrats,1819,NA-SD
+CH,2,prtvtch,12,Federal Democratic Union,631,EDU
+CH,2,prtvtch,13,Freiheits-Partei,1311,A/FPS
+CH,2,prtvtch,14,Women's Parties,1201,FGr
+CH,2,prtvtch,15,Lega dei Ticinesi,1661,LdT
+CH,2,prtvtch,16,Others,,
+CH,2,prtvtch,17,Not applicable,,
+CH,2,prtvtch,18,Refusal,,
+CH,2,prtvtch,19,Don't know,,
+CH,3,prtvtach,1,Radicals,360,FDP
+CH,3,prtvtach,2,Christian-democrats,1808,KK/CVP
+CH,3,prtvtach,3,Social-democrats,29,SP
+CH,3,prtvtach,4,Swiss People's Party,308,SVP
+CH,3,prtvtach,5,Liberal Party,444,LPS
+CH,3,prtvtach,6,Evangelical People's Party,1123,EVP
+CH,3,prtvtach,7,Christian-Social Party,1122,CsP
+CH,3,prtvtach,8,Swiss Labour Party,669,PdA
+CH,3,prtvtach,9,Green Party,1006,Grue
+CH,3,prtvtach,10,Swiss Democrats,1819,NA-SD
+CH,3,prtvtach,11,Federal Democratic Union,631,EDU
+CH,3,prtvtach,12,Freiheits-Partei,1311,A/FPS
+CH,3,prtvtach,13,Women's Parties,1201,FGr
+CH,3,prtvtach,14,Lega dei Ticinesi,1661,LdT
+CH,3,prtvtach,15,Others,,
+CH,3,prtvtach,16,Not applicable,,
+CH,3,prtvtach,17,Refusal,,
+CH,3,prtvtach,18,Don't know,,
+CH,4,prtvtbch,1,Radicals,360,FDP
+CH,4,prtvtbch,2,Christian democrats,1808,KK/CVP
+CH,4,prtvtbch,3,Socialist party,29,SP
+CH,4,prtvtbch,4,Swiss people party,308,SVP
+CH,4,prtvtbch,5,Liberal party,444,LPS
+CH,4,prtvtbch,6,Christian-social,1122,CsP
+CH,4,prtvtbch,7,Swiss labor party,669,PdA
+CH,4,prtvtbch,8,Green party,1006,Grue
+CH,4,prtvtbch,9,Green liberal party,1759,GPL
+CH,4,prtvtbch,10,Swiss democrats,1819,NA-SD
+CH,4,prtvtbch,11,Federal Democratic Union,631,EDU
+CH,4,prtvtbch,12,Evangelical People's Party,1123,EVP
+CH,4,prtvtbch,13,Lega dei Ticinese,1661,LdT
+CH,4,prtvtbch,15,Blank paper,3086,tech
+CH,4,prtvtbch,16,Mixed vote,3086,tech
+CH,4,prtvtbch,17,Not applicable,,
+CH,4,prtvtbch,18,Refusal,,
+CH,4,prtvtbch,19,Don't know,,
+CH,4,prtvtbch,20,No answer,,
+CH,5,prtvtcch,1,Radicals,360,FDP
+CH,5,prtvtcch,2,Christian Democrats,1808,KK/CVP
+CH,5,prtvtcch,3,Socialist Party,29,SP
+CH,5,prtvtcch,4,Swiss People’s Party,308,SVP
+CH,5,prtvtcch,5,Liberal Party,444,LPS
+CH,5,prtvtcch,6,Christian-Social Party,1122,CsP
+CH,5,prtvtcch,7,Swiss Labour Party,669,PdA
+CH,5,prtvtcch,8,Green Party,1006,Grue
+CH,5,prtvtcch,9,Green Liberal Party,1759,GPL
+CH,5,prtvtcch,10,Swiss Democrats,1819,NA-SD
+CH,5,prtvtcch,11,Federal Democratic Union,631,EDU
+CH,5,prtvtcch,12,Evangelical People’s Party,1123,EVP
+CH,5,prtvtcch,13,Ticino League,1661,LdT
+CH,5,prtvtcch,14,Blank paper,3086,tech
+CH,5,prtvtcch,15,Mixed vote,3086,tech
+CH,5,prtvtcch,16,Other party,,
+CH,5,prtvtcch,17,Not applicable,,
+CH,5,prtvtcch,18,Refusal,,
+CH,5,prtvtcch,19,Don't know,,
+CH,6,prtvtdch,1,Swiss People's Party,308,SVP
+CH,6,prtvtdch,2,Socialist Party,29,SP
+CH,6,prtvtdch,3,Radical Liberals,1231,FDP
+CH,6,prtvtdch,4,Christian Democrats,1808,KK/CVP
+CH,6,prtvtdch,5,Green Party,1006,Grue
+CH,6,prtvtdch,6,Green Liberal Party,1759,GPL
+CH,6,prtvtdch,7,Bourgois-democratic Party,1415,BDP
+CH,6,prtvtdch,8,Evangelical People's Party,1123,EVP
+CH,6,prtvtdch,9,Federal Democratic Union,631,EDU
+CH,6,prtvtdch,11,Swiss Labour Party,669,PdA
+CH,6,prtvtdch,12,Movement of the Citizens belonging to French-speaking Switze,8176,MCG
+CH,6,prtvtdch,14,Alternative Left,,
+CH,6,prtvtdch,15,Swiss Democrats,1819,NA-SD
+CH,6,prtvtdch,16,Pirate Party Switzerland,2939,1-perc
+CH,6,prtvtdch,18,Blank paper,3086,tech
+CH,6,prtvtdch,19,Mixed vote,3086,tech
+CH,6,prtvtdch,20,Not applicable,,
+CH,6,prtvtdch,21,Refusal,,
+CH,6,prtvtdch,22,Don't know,,
+CH,7,prtvtech,1,Swiss People's Party,308,SVP
+CH,7,prtvtech,2,Socialist Party,29,SP
+CH,7,prtvtech,3,Radical Liberals,1231,FDP
+CH,7,prtvtech,4,Christian Democrats,1808,KK/CVP
+CH,7,prtvtech,5,Green Party,1006,Grue
+CH,7,prtvtech,6,Green Liberal Party,1759,GPL
+CH,7,prtvtech,7,Bourgois-democratic Party,1415,BDP
+CH,7,prtvtech,8,Evangelical People's Party,1123,EVP
+CH,7,prtvtech,9,Federal Democratic Union,631,EDU
+CH,7,prtvtech,10,Ticino League,1661,LdT
+CH,7,prtvtech,11,Swiss Labour Party,669,PdA
+CH,7,prtvtech,12,Movement of the Citizens belonging to French-speaking Switze,8176,MCG
+CH,7,prtvtech,13,Christian Social Party,1122,CsP
+CH,7,prtvtech,14,Alternative Left,,
+CH,7,prtvtech,18,Other party,,
+CH,7,prtvtech,19,Blank paper,3086,tech
+CH,7,prtvtech,21,Not applicable,,
+CH,7,prtvtech,22,Refusal,,
+CH,7,prtvtech,23,Don't know,,
+CH,8,prtvtfch,1,Swiss People's Party,308,SVP
+CH,8,prtvtfch,2,Social Democratic Party,29,SP
+CH,8,prtvtfch,3,Radical Liberals,1231,FDP
+CH,8,prtvtfch,4,Christian Democrats,1808,KK/CVP
+CH,8,prtvtfch,5,Green Party,1006,Grue
+CH,8,prtvtfch,6,Green Liberal Party,1759,GPL
+CH,8,prtvtfch,7,Bourgois-democratic Party,1415,BDP
+CH,8,prtvtfch,8,Evangelical People's Party,1123,EVP
+CH,8,prtvtfch,9,Federal Democratic Union,631,EDU
+CH,8,prtvtfch,10,Ticino League,1661,LdT
+CH,8,prtvtfch,11,Swiss Labour Party,669,PdA
+CH,8,prtvtfch,16,Pirate Party Switzerland,,
+CH,9,prtvtgch,1,Swiss People's Party,308,SVP
+CH,9,prtvtgch,2,Social Democratic Party / Socialist Party,29,SP
+CH,9,prtvtgch,3,Radical Liberals,1231,FDP
+CH,9,prtvtgch,4,Christian Democrats,1808,KK/CVP
+CH,9,prtvtgch,5,Green Party,1006,Grue
+CH,9,prtvtgch,6,Green Liberal Party,1759,GPL
+CH,9,prtvtgch,7,Conservative Democratic Party,1415,BDP
+CH,9,prtvtgch,8,Evangelical People's Party,1123,EVP
+CH,9,prtvtgch,9,Federal Democratic Union,631,EDU
+CH,9,prtvtgch,10,Ticino League,1661,LdT
+CH,9,prtvtgch,11,Swiss Labour Party,669,PdA
+CH,9,prtvtgch,12,Movement of the Citizens of French-speaking Switzerland,,
+CH,9,prtvtgch,13,Alternative Left,8184,AL
+CH,9,prtvtgch,14,Pirate Party Switzerland,,
+CH,10,prtvthch,1,Swiss People's Party,308,SVP
+CH,10,prtvthch,2,Social Democratic Party / Socialist Party,29,SP
+CH,10,prtvthch,3,FDP. The Liberals,1231,FDP
+CH,10,prtvthch,4,Green Party,1006,Grue
+CH,10,prtvthch,5,Christian Democratic People’s Party,1808,KK/CVP
+CH,10,prtvthch,6,Green Liberal Party,1759,GLP
+CH,10,prtvthch,7,Conservative Democratic Party,1415,BDP
+CH,10,prtvthch,8,Evangelical People's Party,1123,EVP
+CH,10,prtvthch,9,Federal Democratic Union,631,EDU
+CH,10,prtvthch,10,Ticino League,1661,LdT
+CH,10,prtvthch,11,Swiss Labour Party,669,PdA
+CH,10,prtvthch,12,Small leftist parties (Solidarity - Together on the Left - Alternative Left),, 
+CH,10,prtvthch,13,Center Left-CSP (former Christian Social Party)0,,
+CH,10,prtvthch,14,Liberal-Democratic Party (Basel)0,,
+CH,10,prtvthch,15,Movement of the Citizens of French-speaking Switzerland0,,
+CH,10,prtvthch,16,Pirate Party Switzerland0,,
+CH,10,prtvthch,17,Other,,
+CH,10,prtvthch,18,Blank paper,,
+CH,10,prtvthch,20,Mixed vote,,
+CH,10,prtvthch,66,Not applicable,,
+CH,10,prtvthch,77,Refusal,,
+CH,10,prtvthch,88,Don't know,,
+CH,10,prtvthch,99,No answer,,
+CY,3,prtvtcy,1,Progressive Party of Working People (AKEL),1076,AKEL
+CY,3,prtvtcy,2,Democratic Party (DIKO),635,DIKO
+CY,3,prtvtcy,3,Democratic Rally (DISY),563,DISY
+CY,3,prtvtcy,4,European Party (EVROKO),1817,EK
+CY,3,prtvtcy,5,The Cyprus Green Party,858,KOP
+CY,3,prtvtcy,6,United Democrats (EDI),321,ED
+CY,3,prtvtcy,7,Social Democrats (KS EDEK),1028,EDEK
+CY,3,prtvtcy,8,Other,,
+CY,3,prtvtcy,9,Not applicable,,
+CY,3,prtvtcy,10,Refusal,,
+CY,3,prtvtcy,11,Don't know,,
+CY,3,prtvtcy,12,No answer,,
+CY,4,prtvtcy,1,Progressive Party of Working People (AKEL),1076,AKEL
+CY,4,prtvtcy,2,Democratic Party (DIKO),635,DIKO
+CY,4,prtvtcy,3,Democratic Rally (DISY),563,DISY
+CY,4,prtvtcy,4,European Party (EVROKO),1817,EK
+CY,4,prtvtcy,5,The Cyprus Green Party,858,KOP
+CY,4,prtvtcy,6,United Democrats (EDI),321,ED
+CY,4,prtvtcy,7,Social Democrats (KS EDEK),1028,EDEK
+CY,4,prtvtcy,8,Other,,
+CY,4,prtvtcy,9,Not applicable,,
+CY,4,prtvtcy,10,Refusal,,
+CY,4,prtvtcy,11,Don't know,,
+CY,4,prtvtcy,12,No answer,,
+CY,5,prtvtcy,1,Progressive Party of Working People (AKEL),1076,AKEL
+CY,5,prtvtcy,2,Democratic Party (DIKO),635,DIKO
+CY,5,prtvtcy,3,Democratic Rally (DISY),563,DISY
+CY,5,prtvtcy,4,European Party (EVROKO),1817,EK
+CY,5,prtvtcy,5,The Cyprus Green Party,858,KOP
+CY,5,prtvtcy,6,United Democrats (EDI),321,ED
+CY,5,prtvtcy,7,Social Democrats (KS EDEK),1028,EDEK
+CY,5,prtvtcy,8,Other,,
+CY,5,prtvtcy,9,Not applicable,,
+CY,5,prtvtcy,10,Refusal,,
+CY,5,prtvtcy,11,Don't know,,
+CY,5,prtvtcy,12,No answer,,
+CY,6,prtvtacy,1,Progressive Party of Working People (AKEL),1076,AKEL
+CY,6,prtvtacy,2,Democratic Party (DIKO),635,DIKO
+CY,6,prtvtacy,3,Democratic Rally (DISY),563,DISY
+CY,6,prtvtacy,4,European Party (EVROKO),1817,EK
+CY,6,prtvtacy,5,The Cyprus Green Party,858,KOP
+CY,6,prtvtacy,6,Social Democrats (KS EDEK),1028,EDEK
+CY,6,prtvtacy,7,Other,,
+CY,6,prtvtacy,8,Not applicable,,
+CY,6,prtvtacy,9,Refusal,,
+CY,6,prtvtacy,10,Don't know,,
+CY,6,prtvtacy,11,No answer,,
+CY,9,prtvtbcy,1,Progressive Party of Working People (AKEL),1076,AKEL
+CY,9,prtvtbcy,2,Democratic Party (DIKO),635,DIKO
+CY,9,prtvtbcy,3,Democratic Rally (DISY),563,DISY
+CY,9,prtvtbcy,4,National Popular Front (ELAM),1013,ELAM
+CY,9,prtvtbcy,5,Solidarity Movement (KINIMA ALLILEGII),4883,KINHMA
+CY,9,prtvtbcy,6,The Cyprus Green Party,858,KOP
+CY,9,prtvtbcy,7,Citizens' Alliance (SYMMACHIA POLITON),3117,SYM
+CY,9,prtvtbcy,8,Social Democrats (KS EDEK),1028,EDEK
+CY,10,prtvtccy,1,Generation Change,9075,AG
+CY,10,prtvtccy,2,Solidarity Movement (KINIMA ALLILEGII),4883,KINHMA
+CY,10,prtvtccy,3,Famagusta for Cyprus,8997,AK
+CY,10,prtvtccy,4,Progressive Party of Working People (AKEL),1076,AKEL
+CY,10,prtvtccy,5,Awakening 2020,8996,AM
+CY,10,prtvtccy,6,Democratic Front (DIPA),9074,DiPa
+CY,10,prtvtccy,7,Democratic Party (DIKO),635,DIKO
+CY,10,prtvtccy,8,Democratic Rally (DISY),563,DISY
+CY,10,prtvtccy,9,National Popular Front (ELAM),1013,ELAM
+CY,10,prtvtccy,10,Active Citizens – United Cypriot Hunters Movement0,,
+CY,10,prtvtccy,11,The Cyprus Green Party,858,KOP
+CY,10,prtvtccy,12,Social Democrats (KS EDEK),1028,EDEK
+CY,10,prtvtccy,13,Animal Party Cyprus,4884,KGTZTK
+CY,10,prtvtccy,14,Patriotic Coalition0,,
+CY,10,prtvtccy,15,People's Breath,8998,PL
+CY,10,prtvtccy,16,Other,,
+CY,10,prtvtccy,66,Not applicable,,
+CY,10,prtvtccy,77,Refusal,,
+CY,10,prtvtccy,88,Don't know,,
+CY,10,prtvtccy,99,No answer,,
+CY,11,prtvtccy,1,Generation Change,9075,AG
+CY,11,prtvtccy,3,Famagusta for Cyprus,8997,AK
+CY,11,prtvtccy,4,Progressive Party of Working People (AKEL),1076,AKEL
+CY,11,prtvtccy,5,Awakening 2020,8996,AM
+CY,11,prtvtccy,6,Democratic Front (DIPA),9074,DiPa
+CY,11,prtvtccy,7,Democratic Party (DIKO),635,DIKO
+CY,11,prtvtccy,8,Democratic Rally (DISY),563,DISY
+CY,11,prtvtccy,9,National Popular Front (ELAM),1013,ELAM
+CY,11,prtvtccy,11,The Cyprus Green Party,858,KOP
+CY,11,prtvtccy,12,Social Democrats (KS EDEK),1028,EDEK
+CY,11,prtvtccy,13,Animal Party Cyprus,4884,APC
+CZ,1,prtvtcz,1,CSSD Cz.Social Democratic P.,177,CSSD
+CZ,1,prtvtcz,2,ODA Civic Democratic Alliance,1008,ODA
+CZ,1,prtvtcz,3,Nadeje (Hope),1838,etc
+CZ,1,prtvtcz,4,RMS Republicans of Miroslav Sladek,972,RMS
+CZ,1,prtvtcz,5,CSNS Cz.National Social P.,1813,CSS
+CZ,1,prtvtcz,6,SV-SOS P.of Countryside-Assoc.Civic Forces,2656,unknown
+CZ,1,prtvtcz,7,Association of Independents,884,Sn
+CZ,1,prtvtcz,8,ODS Civic Democratic P.,466,ODS
+CZ,1,prtvtcz,9,KSCM Communist P.of Bohemia&Moravia,1728,KSCM
+CZ,1,prtvtcz,10,Coalition (Christian Dem.&Freedom Union),6202,FC
+CZ,1,prtvtcz,11,SZJ P.for Life Securities,670,DZJ
+CZ,1,prtvtcz,12,PB Right Block,904,PB
+CZ,1,prtvtcz,13,SZ P.of Greens,1554,SZ
+CZ,1,prtvtcz,14,Other,,
+CZ,1,prtvtcz,15,Not applicable,,
+CZ,1,prtvtcz,16,Refusal,,
+CZ,1,prtvtcz,17,Don't know,,
+CZ,1,prtvtcz,18,No answer,,
+CZ,2,prtvtcz,1,CSSD Cz.Social Democratic P.,177,CSSD
+CZ,2,prtvtcz,2,ODA Civic Democratic Alliance,1008,ODA
+CZ,2,prtvtcz,3,Nadeje (Hope),1838,etc
+CZ,2,prtvtcz,4,RMS Republicans of Miroslav Sladek,972,RMS
+CZ,2,prtvtcz,5,CSNS Cz.National Social P.,1813,CSS
+CZ,2,prtvtcz,6,SV-SOS P.of Countryside-Assoc.Civic Forces,2656,unknown
+CZ,2,prtvtcz,7,Association of Independents,884,Sn
+CZ,2,prtvtcz,8,ODS Civic Democratic P.,466,ODS
+CZ,2,prtvtcz,9,KSCM Communist P.of Bohemia&Moravia,1728,KSCM
+CZ,2,prtvtcz,10,Coalition (Christian Dem.&Freedom Union),6202,FC
+CZ,2,prtvtcz,11,SZJ P.for Life Securities,670,DZJ
+CZ,2,prtvtcz,12,PB Right Block,904,PB
+CZ,2,prtvtcz,13,SZ P.of Greens,1554,SZ
+CZ,2,prtvtcz,14,Other,,
+CZ,2,prtvtcz,15,Not applicable,,
+CZ,2,prtvtcz,16,Refusal,,
+CZ,2,prtvtcz,17,Don't know,,
+CZ,4,prtvtacz,1,KSCM,1728,KSCM
+CZ,4,prtvtacz,2,CSSD,177,CSSD
+CZ,4,prtvtacz,3,SZ,1554,SZ
+CZ,4,prtvtacz,4,KDU-CSL,676,KDU/CSL
+CZ,4,prtvtacz,5,ODS,466,ODS
+CZ,4,prtvtacz,6,Other,,
+CZ,4,prtvtacz,7,Not applicable,,
+CZ,4,prtvtacz,8,Refusal,,
+CZ,4,prtvtacz,9,Don't know,,
+CZ,4,prtvtacz,10,No answer,,
+CZ,5,prtvtbcz,1,KSCM,1728,KSCM
+CZ,5,prtvtbcz,2,CSSD,177,CSSD
+CZ,5,prtvtbcz,3,SZ,1554,SZ
+CZ,5,prtvtbcz,4,KDU-CSL,676,KDU/CSL
+CZ,5,prtvtbcz,5,TOP 9.00,223,TOP 9.00
+CZ,5,prtvtbcz,6,VV,1202,VV
+CZ,5,prtvtbcz,7,ODS,466,ODS
+CZ,5,prtvtbcz,8,Other,,
+CZ,5,prtvtbcz,9,Not applicable,,
+CZ,5,prtvtbcz,10,Refusal,,
+CZ,5,prtvtbcz,11,Don't know,,
+CZ,5,prtvtbcz,12,No answer,,
+CZ,6,prtvtccz,1,KSCM,1728,KSCM
+CZ,6,prtvtccz,2,CSSD,177,CSSD
+CZ,6,prtvtccz,3,TOP 9.00,223,TOP 9.00
+CZ,6,prtvtccz,4,VV,1202,VV
+CZ,6,prtvtccz,5,ODS,466,ODS
+CZ,6,prtvtccz,6,Other,,
+CZ,6,prtvtccz,7,Not applicable,,
+CZ,6,prtvtccz,8,Refusal,,
+CZ,6,prtvtccz,9,Don't know,,
+CZ,6,prtvtccz,10,No answer,,
+CZ,7,prtvtdcz,1,KSCM,1728,KSCM
+CZ,7,prtvtdcz,2,CSSD,177,CSSD
+CZ,7,prtvtdcz,3,TOP 9.00,223,TOP 9.00
+CZ,7,prtvtdcz,4,ANO 2011,2141,ANO
+CZ,7,prtvtdcz,5,ODS,466,ODS
+CZ,7,prtvtdcz,6,KDU-CSL,676,KDU/CSL
+CZ,7,prtvtdcz,7,Úsvit prímé demokracie Tomia Okamury,2049,UPD
+CZ,7,prtvtdcz,8,Other,,
+CZ,7,prtvtdcz,9,Not applicable,,
+CZ,7,prtvtdcz,10,Refusal,,
+CZ,7,prtvtdcz,11,Don't know,,
+CZ,8,prtvtdcz,1,KSCM,1728,KSCM
+CZ,8,prtvtdcz,2,CSSD,177,CSSD
+CZ,8,prtvtdcz,3,TOP 9.00,223,TOP 9.00
+CZ,8,prtvtdcz,4,ANO 2011,2141,ANO
+CZ,8,prtvtdcz,5,ODS,466,ODS
+CZ,8,prtvtdcz,6,KDU-CSL,676,KDU/CSL
+CZ,8,prtvtdcz,7,Úsvit prímé demokracie Tomia Okamury,2049,UPD
+CZ,9,prtvtecz,1,KSCM,1728,KSCM
+CZ,9,prtvtecz,2,CSSD,177,CSSD
+CZ,9,prtvtecz,3,TOP 9.00,223,TOP 9.00
+CZ,9,prtvtecz,4,ANO 2011,2141,ANO
+CZ,9,prtvtecz,5,ODS,466,ODS
+CZ,9,prtvtecz,6,KDU-CSL,676,KDU/CSL
+CZ,9,prtvtecz,7,Česká pirátská strana,2047,Pi
+CZ,9,prtvtecz,8,Svoboda a přímá demokracie,6125,SPD
+CZ,9,prtvtecz,9,Starostové a nezávislí,1707,SNVA
+CZ,10,prtvtecz,1,KSCM,1728,KSCM
+CZ,10,prtvtecz,2,CSSD,177,CSSD
+CZ,10,prtvtecz,3,TOP 9.00,223,TOP 9.00
+CZ,10,prtvtecz,4,ANO 2011,2141,ANO
+CZ,10,prtvtecz,5,ODS,466,ODS
+CZ,10,prtvtecz,6,KDU-CSL,676,KDU/CSL
+CZ,10,prtvtecz,7,Česká pirátská strana,2047,Pi
+CZ,10,prtvtecz,8,Svoboda a přímá demokracie,6125,SPD
+CZ,10,prtvtecz,9,Starostové a nezávislí,1707,SNVA
+CZ,10,prtvtecz,10,Other,,
+CZ,10,prtvtecz,66,Not applicable,,
+CZ,10,prtvtecz,77,Refusal,,
+CZ,10,prtvtecz,88,Don't know,,
+CZ,10,prtvtecz,99,No answer,,
+DE,1,prtvde1 ,1,Social Democratic Party (SPD),383,SPD
+DE,1,prtvde1 ,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,1,prtvde1 ,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,1,prtvde1 ,4,Free Democratic Party (FDP),573,FDP
+DE,1,prtvde1 ,5,Party of Democratic Socialism (PDS),86,PDS
+DE,1,prtvde1 ,6,The Republicans (REP),720,Rep
+DE,1,prtvde1 ,7,Other,,
+DE,1,prtvde1 ,66,Not applicable,,
+DE,1,prtvde1 ,77,Refusal,,
+DE,1,prtvde1 ,88,Don't know,,
+DE,1,prtvde1 ,99,No answer,,
+DE,2,prtvade1 ,1,Social Democratic Party (SPD),383,SPD
+DE,2,prtvade1 ,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,2,prtvade1 ,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,2,prtvade1 ,4,Free Democratic Party (FDP),573,FDP
+DE,2,prtvade1 ,5,Party of Democratic Socialism (PDS),86,PDS
+DE,2,prtvade1 ,6,The Republicans (REP),720,Rep
+DE,2,prtvade1 ,7,National Democratic Party/German People's Union (NPD/DVU),,
+DE,2,prtvade1 ,8,Other,,
+DE,2,prtvade1 ,66,Not applicable,,
+DE,2,prtvade1 ,77,Refusal,,
+DE,2,prtvade1 ,88,Don't know,,
+DE,2,prtvade1 ,99,No answer,,
+DE,3,prtvbde1,1,Social Democratic Party (SPD),383,SPD
+DE,3,prtvbde1,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,3,prtvbde1,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,3,prtvbde1,4,Free Democratic Party (FDP),573,FDP
+DE,3,prtvbde1,5,The Left Party.PDS (Die Linkspartei.PDS),86,PDS
+DE,3,prtvbde1,6,The Republicans (REP),720,Rep
+DE,3,prtvbde1,7,National Democratic Party/German People's Union (NPD/DVU),1723,NPD
+DE,3,prtvbde1,8,Other,,
+DE,3,prtvbde1,66,Not applicable,,
+DE,3,prtvbde1,77,Refusal,,
+DE,3,prtvbde1,88,Don't know,,
+DE,3,prtvbde1,99,No answer,,
+DE,4,prtvbde1,1,Social Democratic Party (SPD),383,SPD
+DE,4,prtvbde1,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,4,prtvbde1,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,4,prtvbde1,4,Free Democratic Party (FDP),573,FDP
+DE,4,prtvbde1,5,The Left Party.PDS (Die Linkspartei.PDS),86,PDS
+DE,4,prtvbde1,6,The Republicans (REP),720,Rep
+DE,4,prtvbde1,7,National Democratic Party/German People's Union (NPD/DVU),1723,NPD
+DE,4,prtvbde1,8,Other,,
+DE,4,prtvbde1,66,Not applicable,,
+DE,4,prtvbde1,77,Refusal,,
+DE,4,prtvbde1,88,Don't know,,
+DE,4,prtvbde1,99,No answer,,
+DE,5,prtvcde1 ,1,Social Democratic Party (SPD),383,SPD
+DE,5,prtvcde1 ,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,5,prtvcde1 ,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,5,prtvcde1 ,4,Free Democratic Party (FDP),573,FDP
+DE,5,prtvcde1 ,5,The Left (Die Linke),1545,Linke
+DE,5,prtvcde1 ,6,The Republicans (REP),720,Rep
+DE,5,prtvcde1 ,7,National Democratic Party (NPD),1723,NPD
+DE,5,prtvcde1 ,8,Other,,
+DE,5,prtvcde1 ,66,Not applicable,,
+DE,5,prtvcde1 ,77,Refusal,,
+DE,5,prtvcde1 ,88,Don't know,,
+DE,5,prtvcde1 ,99,No answer,,
+DE,6,prtvdde1 ,1,Social Democratic Party (SPD),383,SPD
+DE,6,prtvdde1 ,2,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,6,prtvdde1 ,3,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,6,prtvdde1 ,4,Free Democratic Party (FDP),573,FDP
+DE,6,prtvdde1 ,5,The Left (Die Linke),1545,Linke
+DE,6,prtvdde1 ,6,The Republicans (REP),720,Rep
+DE,6,prtvdde1 ,7,National Democratic Party (NPD),1723,NPD
+DE,6,prtvdde1 ,8,Pirate Party (Piratenpartei),1287,Pirat
+DE,6,prtvdde1 ,9,Other,,
+DE,6,prtvdde1 ,66,Not applicable,,
+DE,6,prtvdde1 ,77,Refusal,,
+DE,6,prtvdde1 ,88,Don't know,,
+DE,6,prtvdde1 ,99,No answer,,
+DE,7,prtvede1,1,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,7,prtvede1,2,Social Democratic Party (SPD),383,SPD
+DE,7,prtvede1,3,The Left (Die Linke),1545,Linke
+DE,7,prtvede1,4,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,7,prtvede1,5,Free Democratic Party (FDP),573,FDP
+DE,7,prtvede1,6,Alternative for Germany (AFD),1976,AfD
+DE,7,prtvede1,7,Pirate Party (Piratenpartei),1287,Pirat
+DE,7,prtvede1,8,National Democratic Party (NPD),1723,NPD
+DE,7,prtvede1,9,Other,,
+DE,7,prtvede1,66,Not applicable,,
+DE,7,prtvede1,77,Refusal,,
+DE,7,prtvede1,88,Don't know,,
+DE,7,prtvede1,99,No answer,,
+DE,8,prtvede1,1,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,8,prtvede1,2,Social Democratic Party (SPD),383,SPD
+DE,8,prtvede1,3,The Left (Die Linke),1545,Linke
+DE,8,prtvede1,4,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,8,prtvede1,5,Free Democratic Party (FDP),573,FDP
+DE,8,prtvede1,6,Alternative for Germany (AFD),1976,AfD
+DE,8,prtvede1,7,Pirate Party (Piratenpartei),1287,Pirat
+DE,8,prtvede1,8,National Democratic Party (NPD),1723,NPD
+DE,8,prtvede1,9,Other,,
+DE,8,prtvede1,66,Not applicable,,
+DE,8,prtvede1,77,Refusal,,
+DE,8,prtvede1,88,Don't know,,
+DE,8,prtvede1,99,No answer,,
+DE,9,prtvede1,1,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,9,prtvede1,2,Social Democratic Party (SPD),383,SPD
+DE,9,prtvede1,3,The Left (Die Linke),1545,Linke
+DE,9,prtvede1,4,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,9,prtvede1,5,Free Democratic Party (FDP),573,FDP
+DE,9,prtvede1,6,Alternative for Germany (AFD),1976,AfD
+DE,9,prtvede1,7,Pirate Party (Piratenpartei),1287,Pirat
+DE,9,prtvede1,8,National Democratic Party (NPD),1723,NPD
+DE,9,prtvede1,9,Other,,
+DE,9,prtvede1,66,Not applicable,,
+DE,9,prtvede1,77,Refusal,,
+DE,9,prtvede1,88,Don't know,,
+DE,9,prtvede1,99,No answer,,
+DE,10,prtvfde1,1,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,10,prtvfde1,2,Social Democratic Party (SPD),383,SPD
+DE,10,prtvfde1,3,The Left (Die Linke),1545,Linke
+DE,10,prtvfde1,4,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,10,prtvfde1,5,Free Democratic Party (FDP),573,FDP
+DE,10,prtvfde1,6,Alternative for Germany (AFD),1976,AfD
+DE,10,prtvfde1,7,Other,,
+DE,10,prtvfde1,66,Not applicable,,
+DE,10,prtvfde1,77,Refusal,,
+DE,10,prtvfde1,88,Don't know,,
+DE,10,prtvfde1,99,No answer,,
+DE,11,prtvgde1 ,1,Christian Democratic Union/Christian Social Union (CDU/CSU),211,CDU
+DE,11,prtvgde1 ,2,Social Democratic Party (SPD),383,SPD
+DE,11,prtvgde1 ,3,The Left (Die Linke),1545,Linke
+DE,11,prtvgde1 ,4,Alliance 90/The Greens (Bündnis 90/Die Grünen),1816,BGr
+DE,11,prtvgde1 ,5,Free Democratic Party (FDP),573,FDP
+DE,11,prtvgde1 ,6,Alternative for Germany (AFD),1976,AfD
+DE,11,prtvgde1 ,7,Free Voters (Freie Wähler),1090,FW
+DE,11,prtvgde1 ,8,Grassroots Democratic Party of Germany (dieBasis),8993,dieBasis
+DE,11,prtvgde1 ,9,Party for Labour - Rule of Law - Animal Protection - Promotion of Elites and Grassroots Democratic Initiative (Die PARTEI),6126,PARTEI
+DE,11,prtvgde1 ,55,Other,,
+DE,11,prtvgde1 ,66,Not applicable,,
+DE,11,prtvgde1 ,77,Refusal,,
+DE,11,prtvgde1 ,88,Don't know,,
+DE,11,prtvgde1 ,99,No answer,,
+DK,1,prtvtdk,1,Socialdemokratiet,379,SD
+DK,1,prtvtdk,2,Det Radikale Venstre,1507,RV
+DK,1,prtvtdk,3,Det Konservative Folkeparti,536,KF
+DK,1,prtvtdk,4,Centrum-Demokraterne,800,CD
+DK,1,prtvtdk,5,Socialistisk Folkeparti,329,SF
+DK,1,prtvtdk,6,Dansk Folkeparti,1022,DF
+DK,1,prtvtdk,7,Kristeligt Folkeparti,53,KrF/KD
+DK,1,prtvtdk,8,Venstre,1204,V
+DK,1,prtvtdk,9,Fremskridtspartiet,1601,FrP
+DK,1,prtvtdk,10,Enhedslisten,1527,Enh
+DK,1,prtvtdk,11,Other,,
+DK,1,prtvtdk,12,Not applicable,,
+DK,1,prtvtdk,13,Refusal,,
+DK,1,prtvtdk,14,Don't know,,
+DK,1,prtvtdk,15,No answer,,
+DK,2,prtvtdk,1,Socialdemokratiet,379,SD
+DK,2,prtvtdk,2,Det Radikale Venstre,1507,RV
+DK,2,prtvtdk,3,Det Konservative Folkeparti,536,KF
+DK,2,prtvtdk,4,Centrum-Demokraterne,800,CD
+DK,2,prtvtdk,5,Socialistisk Folkeparti,329,SF
+DK,2,prtvtdk,6,Dansk Folkeparti,1022,DF
+DK,2,prtvtdk,7,Kristeligt Folkeparti,53,KrF/KD
+DK,2,prtvtdk,8,Venstre,1204,V
+DK,2,prtvtdk,9,Fremskridtspartiet,1601,FrP
+DK,2,prtvtdk,10,Enhedslisten,1527,Enh
+DK,2,prtvtdk,11,Other,,
+DK,2,prtvtdk,12,Not applicable,,
+DK,2,prtvtdk,13,Refusal,,
+DK,2,prtvtdk,14,Don't know,,
+DK,2,prtvtdk,15,No answer,,
+DK,3,prtvtadk,1,Socialdemokratiet,379,SD
+DK,3,prtvtadk,2,Det Radikale Venstre,1507,RV
+DK,3,prtvtadk,3,Det Konservative Folkeparti,536,KF
+DK,3,prtvtadk,4,Centrum-Demokraterne,800,CD
+DK,3,prtvtadk,5,Socialistisk Folkeparti,329,SF
+DK,3,prtvtadk,6,Dansk Folkeparti,1022,DF
+DK,3,prtvtadk,7,Kristendemokraterne,53,KrF/KD
+DK,3,prtvtadk,8,Venstre,1204,V
+DK,3,prtvtadk,9,Fremskridtspartiet,1601,FrP
+DK,3,prtvtadk,10,Enhedslisten,1527,Enh
+DK,3,prtvtadk,11,Other,,
+DK,3,prtvtadk,12,Not applicable,,
+DK,3,prtvtadk,13,Refusal,,
+DK,3,prtvtadk,14,Don't know,,
+DK,3,prtvtadk,15,No answer,,
+DK,4,prtvtbdk,1,Socialdemokraterne - the Danish social democtrats,379,SD
+DK,4,prtvtbdk,2,Det Radikale Venstre - Danish Social-Liberal Party,1507,RV
+DK,4,prtvtbdk,3,Det Konservative Folkeparti - Conservative,536,KF
+DK,4,prtvtbdk,4,SF- Socialistisk Folkeparti - the Socialist People's Party,329,SF
+DK,4,prtvtbdk,5,Dansk Folkeparti - Danish peoples party,1022,DF
+DK,4,prtvtbdk,6,Kristendemokraterne - Christian democtrats,53,KrF/KD
+DK,4,prtvtbdk,7,Venstre - Danmarks Liberale Parti - Venstre,1204,V
+DK,4,prtvtbdk,8,Ny Alliance - New alliance,212,LA
+DK,4,prtvtbdk,9,Enhedslisten - De Rød-Grønne - The Red-Green Alliance,1527,Enh
+DK,4,prtvtbdk,10,Andet - other,,
+DK,4,prtvtbdk,11,Not applicable,,
+DK,4,prtvtbdk,12,Refusal,,
+DK,4,prtvtbdk,13,Don't know,,
+DK,4,prtvtbdk,14,No answer,,
+DK,5,prtvtbdk,1,Socialdemokraterne - the Danish social democtrats,379,SD
+DK,5,prtvtbdk,2,Det Radikale Venstre - Danish Social-Liberal Party,1507,RV
+DK,5,prtvtbdk,3,Det Konservative Folkeparti - Conservative,536,KF
+DK,5,prtvtbdk,4,SF- Socialistisk Folkeparti - the Socialist People's Party,329,SF
+DK,5,prtvtbdk,5,Dansk Folkeparti - Danish peoples party,1022,DF
+DK,5,prtvtbdk,6,Kristendemokraterne - Christian democtrats,53,KrF/KD
+DK,5,prtvtbdk,7,Venstre - Danmarks Liberale Parti - Venstre,1204,V
+DK,5,prtvtbdk,8,Ny Alliance - New alliance,212,LA
+DK,5,prtvtbdk,9,Enhedslisten - De Rød-Grønne - The Red-Green Alliance,1527,Enh
+DK,5,prtvtbdk,10,Andet - other,,
+DK,5,prtvtbdk,11,Not applicable,,
+DK,5,prtvtbdk,12,Refusal,,
+DK,5,prtvtbdk,13,Don't know,,
+DK,5,prtvtbdk,14,No answer,,
+DK,6,prtvtcdk,1,Socialdemokraterne - the Danish social democrats,379,SD
+DK,6,prtvtcdk,2,Det Radikale Venstre - Danish Social-Liberal Party,1507,RV
+DK,6,prtvtcdk,3,Det Konservative Folkeparti - Conservative,536,KF
+DK,6,prtvtcdk,4,SF Socialistisk Folkeparti - Socialist People's Party,329,SF
+DK,6,prtvtcdk,5,Dansk Folkeparti - Danish peoples party,1022,DF
+DK,6,prtvtcdk,6,Kristendemokraterne - Christian democrats,53,KrF/KD
+DK,6,prtvtcdk,7,Venstre - Danmarks Liberale Parti - Venstre,1204,V
+DK,6,prtvtcdk,8,Liberal Alliance - Liberal Alliance,212,LA
+DK,6,prtvtcdk,9,Enhedslisten - Unity List - The Red-Green Alliance,1527,Enh
+DK,6,prtvtcdk,10,Andet - other,,
+DK,6,prtvtcdk,11,Not applicable,,
+DK,6,prtvtcdk,12,Refusal,,
+DK,6,prtvtcdk,13,Don't know,,
+DK,6,prtvtcdk,14,No answer,,
+DK,7,prtvtcdk,1,Socialdemokraterne - the Danish social democrats,379,SD
+DK,7,prtvtcdk,2,Det Radikale Venstre - Danish Social-Liberal Party,1507,RV
+DK,7,prtvtcdk,3,Det Konservative Folkeparti - Conservative,536,KF
+DK,7,prtvtcdk,4,SF Socialistisk Folkeparti - Socialist People's Party,329,SF
+DK,7,prtvtcdk,5,Dansk Folkeparti - Danish peoples party,1022,DF
+DK,7,prtvtcdk,6,Kristendemokraterne - Christian democrats,53,KrF/KD
+DK,7,prtvtcdk,7,Venstre - Danmarks Liberale Parti - Venstre,1204,V
+DK,7,prtvtcdk,8,Liberal Alliance - Liberal Alliance,212,LA
+DK,7,prtvtcdk,9,Enhedslisten - Unity List - The Red-Green Alliance,1527,Enh
+DK,7,prtvtcdk,10,Andet - other,,
+DK,7,prtvtcdk,11,Not applicable,,
+DK,7,prtvtcdk,12,Refusal,,
+DK,7,prtvtcdk,13,Don't know,,
+DK,7,prtvtcdk,14,No answer,,
+DK,9,prtvtddk,1,Socialdemokratiet - The Social democrats,379,SD
+DK,9,prtvtddk,2,Det Radikale Venstre - The Radical Liberal Party,1507,RV
+DK,9,prtvtddk,3,Det Konservative Folkeparti - Conservative People's Party,536,KF
+DK,9,prtvtddk,4,SF Socialistisk Folkeparti - Socialist People's Party,329,SF
+DK,9,prtvtddk,5,Dansk Folkeparti - Danish People's Party,1022,DF
+DK,9,prtvtddk,6,Kristendemokraterne - Christian Democrats,53,KrF
+DK,9,prtvtddk,7,"Venstre, Danmarks Liberale Parti - The Liberal Party",1204,V
+DK,9,prtvtddk,8,Liberal Alliance - Liberal Alliance,212,LA
+DK,9,prtvtddk,9,Enhedslisten - Unity List - The Red-Green Alliance,1527,EL
+DK,9,prtvtddk,10,Alternativet - The Alternative,4070,A
+EE,2,prtvtee,1,Party Res Publica,779,UVE/RP
+EE,2,prtvtee,2,Estonian Centre Party,533,EK
+EE,2,prtvtee,3,Estonian Reform Party,821,ERe
+EE,2,prtvtee,4,Pro Patria Union,779,I
+EE,2,prtvtee,5,Estonian Social Democratic Party,1150,SDE-M
+EE,2,prtvtee,6,Estonian People's Union,110,ERa
+EE,2,prtvtee,7,Estonian United People's Party,18,K-EUR
+EE,2,prtvtee,8,Estonian Christian Peoples Party,790,EKD
+EE,2,prtvtee,11,Russian Party in Estonia,1975,VEE
+EE,2,prtvtee,12,Independent candidates,,
+EE,2,prtvtee,14,Not applicable,,
+EE,2,prtvtee,15,Refusal,,
+EE,2,prtvtee,16,Don't know,,
+EE,2,prtvtee,17,No answer,,
+EE,3,prtvtaee,1,Res Publica,779,UVE/RP
+EE,3,prtvtaee,2,Estonian Centre Party,533,EK
+EE,3,prtvtaee,3,Estonian Reform Party,821,ERe
+EE,3,prtvtaee,4,Pro Patria Union,779,I
+EE,3,prtvtaee,5,Estonian Social Democrats,1150,SDE-M
+EE,3,prtvtaee,6,Estonian People's Union,110,ERa
+EE,3,prtvtaee,7,Other,,
+EE,3,prtvtaee,8,Not applicable,,
+EE,3,prtvtaee,9,Refusal,,
+EE,3,prtvtaee,10,Don't know,,
+EE,4,prtvtbee,1,Pro Patria and Res Publica Union,685,IRL
+EE,4,prtvtbee,2,The Estonian Centre Party,533,EK
+EE,4,prtvtbee,3,Estonian Reform Party,821,ERe
+EE,4,prtvtbee,4,The People's Union of Estonia,110,ERa
+EE,4,prtvtbee,5,The Social Democratic Party,1150,SDE-M
+EE,4,prtvtbee,6,Estonian Greens,1040,EER
+EE,4,prtvtbee,7,Party of Estonian Christian Democrats,790,EKD
+EE,4,prtvtbee,8,Estonian United Left Party,,1-perc
+EE,4,prtvtbee,9,Estonian Independence Party,1299,ERSP
+EE,4,prtvtbee,10,Russian Party in Estonia,1975,VEE
+EE,4,prtvtbee,11,campaigner,3021,tech
+EE,4,prtvtbee,12,Not applicable,,
+EE,4,prtvtbee,13,Refusal,,
+EE,4,prtvtbee,14,Don't know,,
+EE,4,prtvtbee,15,No answer,,
+EE,5,prtvtcee,1,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,5,prtvtcee,2,Eesti Keskerakond,533,EK
+EE,5,prtvtcee,3,Eesti Reformierakond,821,ERe
+EE,5,prtvtcee,4,Eestimaa Rahvaliit,110,ERa
+EE,5,prtvtcee,5,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,5,prtvtcee,6,Erakond Eestimaa Rohelised,1040,EER
+EE,5,prtvtcee,7,Other,,
+EE,5,prtvtcee,8,Eesti Iseseisvuspartei - 1-perc,,
+EE,5,prtvtcee,9,Erakond Eesti Kristlikud Demokraadid,790,EKD
+EE,5,prtvtcee,10,Üksikkandidaat,,
+EE,5,prtvtcee,11,Mitte kellegi poolt - 1-perc,,
+EE,5,prtvtcee,12,Not applicable,,
+EE,5,prtvtcee,13,Refusal,,
+EE,5,prtvtcee,14,Don't know,,
+EE,5,prtvtcee,15,No answer,,
+EE,6,prtvtdee,1,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,6,prtvtdee,2,Eesti Keskerakond,533,EK
+EE,6,prtvtdee,3,Eesti Reformierakond,821,ERe
+EE,6,prtvtdee,4,Eesti Konservatiivne Rahvaerakond (endine Rahvaliit),110,ERa
+EE,6,prtvtdee,5,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,6,prtvtdee,6,Erakond Eestimaa Rohelised,1040,EER
+EE,6,prtvtdee,7,Erakond Eesti Kristlikud Demokraadid,790,EKD
+EE,6,prtvtdee,8,Eesti Iseseisvuspartei,,
+EE,6,prtvtdee,10,Eesti Vabaduspartei – Põllumeeste Kogu,,
+EE,6,prtvtdee,11,Üksikkandidaadi poolt,,
+EE,6,prtvtdee,12,Not applicable,,
+EE,6,prtvtdee,13,Refusal,,
+EE,6,prtvtdee,14,Don't know,,
+EE,7,prtvteee,1,Eesti Reformierakond,821,ERe
+EE,7,prtvteee,2,Eesti Keskerakond,533,EK
+EE,7,prtvteee,3,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,7,prtvteee,4,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,7,prtvteee,5,Erakond Eestimaa Rohelised,1040,EER
+EE,7,prtvteee,6,Konservatiivne Rahvaerakond (endie Rahvaliit),4094,EKRE
+EE,7,prtvteee,7,Vene Erakond Eestis,1975,VEE
+EE,7,prtvteee,8,Erakond Eesti Kristlikud Demokraadid,790,EKD
+EE,7,prtvteee,9,Eesti Iseseisvuspartei,,
+EE,7,prtvteee,10,Üksikkandidaadid või muud,,
+EE,7,prtvteee,11,Not applicable,,
+EE,7,prtvteee,12,Refusal,,
+EE,7,prtvteee,13,Don't know,,
+EE,8,prtvtfee,1,Eesti Reformierakond,821,ERe
+EE,8,prtvtfee,2,Eesti Keskerakond,533,EK
+EE,8,prtvtfee,3,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,8,prtvtfee,4,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,8,prtvtfee,5,Erakond Eestimaa Rohelised,1040,EER
+EE,8,prtvtfee,6,Eesti Konservatiivne Rahvaerakond,4094,EKRE
+EE,8,prtvtfee,9,Eesti Iseseisvuspartei,,
+EE,8,prtvtfee,10,Üksikkandidaadid või muud,3021,tech
+EE,8,prtvtfee,11,Eesti Vabaerakond,3271,EV
+EE,8,prtvtfee,12,Rahva Ühtsuse Erakond,,
+EE,8,prtvtfee,13,Eestimaa Ühendatud Vasakpartei,,
+EE,9,prtvtgee,1,Eesti Reformierakond,821,ERe
+EE,9,prtvtgee,2,Eesti Keskerakond,533,EK
+EE,9,prtvtgee,3,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,9,prtvtgee,4,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,9,prtvtgee,5,Erakond Eestimaa Rohelised,1040,EER
+EE,9,prtvtgee,6,Eesti Konservatiivne Rahvaerakond,4094,EKRE
+EE,9,prtvtgee,9,Eesti Iseseisvuspartei,,
+EE,9,prtvtgee,10,Üksikkandidaadid või muud,3021,tech
+EE,9,prtvtgee,11,Eesti Vabaerakond,3271,EV
+EE,9,prtvtgee,12,Rahva Ühtsuse Erakond,,
+EE,10,prtvtgee,1,Eesti Reformierakond,821,ERe
+EE,10,prtvtgee,2,Eesti Keskerakond,533,EK
+EE,10,prtvtgee,3,Erakond Isamaa ja Res Publica Liit,685,IRL
+EE,10,prtvtgee,4,Sotsiaaldemokraatlik Erakond,1150,SDE-M
+EE,10,prtvtgee,5,Erakond Eestimaa Rohelised,1040,EER
+EE,10,prtvtgee,6,Eesti Konservatiivne Rahvaerakond,4094,EKRE
+EE,10,prtvtgee,10,Üksikkandidaadid0,,
+EE,10,prtvtgee,11,Eesti Vabaerakond,3271,EV
+EE,10,prtvtgee,14,Eesti 200,7340,EE
+EE,10,prtvtgee,15,Tulevikuerakond,429,TEE
+EE,10,prtvtgee,16,Eestimaa Ühendatud Vasakpartei,9124,EUV
+EE,10,prtvtgee,35,Other,,
+EE,10,prtvtgee,66,Not applicable*,,
+EE,10,prtvtgee,77,Refusal*,,
+EE,10,prtvtgee,88,Don't know*,,
+EE,10,prtvtgee,99,No answer*,,
+ES,1,prtvtes,1,Partido Popular (PP),441,AP/PP
+ES,1,prtvtes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,1,prtvtes,3,Izquierda Unida (IU),247,IU
+ES,1,prtvtes,4,Convergència i Unió (CiU),139,CiU
+ES,1,prtvtes,5,Esquerra Repubicana de Catalunya (ERC),848,ERC
+ES,1,prtvtes,6,Iniciativa per Catalunya-Verds (ICV),1260,ICV
+ES,1,prtvtes,7,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,1,prtvtes,8,Eusko Alkartasuna (EA),1324,EA
+ES,1,prtvtes,9,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,1,prtvtes,10,Coalición Canaria (CC),81,CC
+ES,1,prtvtes,11,Partido Andalucista (PA),1497,PA
+ES,1,prtvtes,12,Chunta Aragonesista (CHA),1564,CA
+ES,1,prtvtes,13,Other,,
+ES,1,prtvtes,14,Not applicable,,
+ES,1,prtvtes,15,Refusal,,
+ES,1,prtvtes,16,Don't know,,
+ES,2,prtvtaes,1,Partido Popular (PP),441,AP/PP
+ES,2,prtvtaes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,2,prtvtaes,3,Izquierda Unida (IU),247,IU
+ES,2,prtvtaes,4,Convergència i Unió (CiU),139,CiU
+ES,2,prtvtaes,5,Esquerra Repubicana de Catalunya (ERC),848,ERC
+ES,2,prtvtaes,6,Iniciativa per Catalunya-Verds (ICV),1260,ICV
+ES,2,prtvtaes,7,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,2,prtvtaes,8,Eusko Alkartasuna (EA),1324,EA
+ES,2,prtvtaes,9,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,2,prtvtaes,10,Coalición Canaria (CC),81,CC
+ES,2,prtvtaes,11,Partido Andalucista (PA),1497,PA
+ES,2,prtvtaes,12,Chunta Aragonesista (CHA),1564,CA
+ES,2,prtvtaes,14,Other,,
+ES,2,prtvtaes,15,Blank vote,3083,tech
+ES,2,prtvtaes,16,Spoiled vote,3083,tech
+ES,2,prtvtaes,17,Not applicable,,
+ES,2,prtvtaes,19,Don't know,,
+ES,2,prtvtaes,20,No answer,,
+ES,3,prtvtaes,1,Partido Popular (PP),441,AP/PP
+ES,3,prtvtaes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,3,prtvtaes,3,Izquierda Unida (IU),247,IU
+ES,3,prtvtaes,4,Convergència i Unió (CiU),139,CiU
+ES,3,prtvtaes,5,Esquerra Repubicana de Catalunya (ERC),848,ERC
+ES,3,prtvtaes,6,Iniciativa per Catalunya-Verds (ICV),1260,ICV
+ES,3,prtvtaes,7,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,3,prtvtaes,8,Eusko Alkartasuna (EA),1324,EA
+ES,3,prtvtaes,9,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,3,prtvtaes,10,Coalición Canaria (CC),81,CC
+ES,3,prtvtaes,11,Partido Andalucista (PA),1497,PA
+ES,3,prtvtaes,12,Chunta Aragonesista (CHA),1564,CA
+ES,3,prtvtaes,13,Nafarroa-Bai (NA-BAI),611,NaBai
+ES,3,prtvtaes,14,Other,,
+ES,3,prtvtaes,15,Blank vote,3083,tech
+ES,3,prtvtaes,16,Spoiled vote,3083,tech
+ES,3,prtvtaes,17,Not applicable,,
+ES,3,prtvtaes,18,Refusal,,
+ES,3,prtvtaes,19,Don't know,,
+ES,4,prtvtbes,1,Partido Popular,441,AP/PP
+ES,4,prtvtbes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,4,prtvtbes,3,Izquierda Unida (IU),247,IU
+ES,4,prtvtbes,4,Convergència i Unió (CiU),139,CiU
+ES,4,prtvtbes,5,Esquerra Republicana de Catalunya (ERC),848,ERC
+ES,4,prtvtbes,6,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,4,prtvtbes,7,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,4,prtvtbes,8,Coalición Canaria-Partido Nacionalista Canario (CC-PNC),81,CC
+ES,4,prtvtbes,9,Nafarroa-Bai (NA-BAI),611,NaBai
+ES,4,prtvtbes,10,Unión Progreso y Democracia (UPyD),55,UPyD
+ES,4,prtvtbes,11,Other,,
+ES,4,prtvtbes,12,Blank vote,3083,tech
+ES,4,prtvtbes,13,Spoiled vote,3083,tech
+ES,4,prtvtbes,14,Not applicable,,
+ES,4,prtvtbes,15,Refusal,,
+ES,4,prtvtbes,16,Don't know,,
+ES,5,prtvtbes,1,Partido Popular,441,AP/PP
+ES,5,prtvtbes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,5,prtvtbes,3,Izquierda Unida (IU),247,IU
+ES,5,prtvtbes,4,Convergència i Unió (CiU),139,CiU
+ES,5,prtvtbes,5,Esquerra Republicana de Catalunya (ERC),848,ERC
+ES,5,prtvtbes,6,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,5,prtvtbes,7,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,5,prtvtbes,8,Coalición Canaria-Partido Nacionalista Canario (CC-PNC),81,CC
+ES,5,prtvtbes,9,Nafarroa-Bai (NA-BAI),611,NaBai
+ES,5,prtvtbes,10,Unión Progreso y Democracia (UPyD),55,UPyD
+ES,5,prtvtbes,11,Other,,
+ES,5,prtvtbes,12,Blank vote,3083,tech
+ES,5,prtvtbes,13,Spoiled vote,3083,tech
+ES,5,prtvtbes,14,Not applicable,,
+ES,5,prtvtbes,15,Refusal,,
+ES,5,prtvtbes,16,Don't know,,
+ES,6,prtvtces,1,Partido Popular - PP (con UPN en Navarra),441,AP/PP
+ES,6,prtvtces,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,6,prtvtces,3,Convergència i Unió (CiU),139,CiU
+ES,6,prtvtces,4,Izquierda Unida (IU) - (ICV en Cataluña),247,IU
+ES,6,prtvtces,5,AMAIUR,1671,A
+ES,6,prtvtces,6,Unión - Progreso y Democracia (UPyD),55,UPyD
+ES,6,prtvtces,7,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,6,prtvtces,8,Esquerra Republicana de Catalunya (ERC),848,ERC
+ES,6,prtvtces,9,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,6,prtvtces,10,Coalición Canaria - Nueva Canarias,81,CC
+ES,6,prtvtces,11,Compromís - EQUO,5623,CC
+ES,6,prtvtces,12,Foro de Ciudadanos,3217,C's
+ES,6,prtvtces,14,Otros,,
+ES,6,prtvtces,15,Votó en blanco,3083,tech
+ES,6,prtvtces,16,Votó nulo,3083,tech
+ES,6,prtvtces,17,Not applicable,,
+ES,6,prtvtces,18,Refusal,,
+ES,6,prtvtces,19,Don't know,,
+ES,7,prtvtces,1,Partido Popular - PP (con UPN en Navarra),441,AP/PP
+ES,7,prtvtces,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,7,prtvtces,3,Convergència i Unió (CiU),139,CiU
+ES,7,prtvtces,4,Izquierda Unida (IU) - (ICV en Cataluña),247,IU
+ES,7,prtvtces,5,AMAIUR,1671,A
+ES,7,prtvtces,6,Unión - Progreso y Democracia (UPyD),55,UPyD
+ES,7,prtvtces,7,Partido Nacionalista Vasco (PNV),1637,PNV
+ES,7,prtvtces,8,Esquerra Republicana de Catalunya (ERC),848,ERC
+ES,7,prtvtces,9,Bloque Nacionalista Galego (BNG),1011,BNG
+ES,7,prtvtces,10,Coalición Canaria - Nueva Canarias,81,CC
+ES,7,prtvtces,11,Compromís - EQUO,5623,CC
+ES,7,prtvtces,12,Foro de Ciudadanos,3217,C's
+ES,7,prtvtces,13,Geroa Bai,2538,1-perc
+ES,7,prtvtces,14,Otros,,
+ES,7,prtvtces,15,Votó en blanco,3083,tech
+ES,7,prtvtces,16,Votó nulo,3083,tech
+ES,7,prtvtces,17,Not applicable,,
+ES,7,prtvtces,18,Refusal,,
+ES,7,prtvtces,19,Don't know,,
+ES,7,prtvtces,20,No answer,,
+ES,8,prtvtdes,1,Partido Popular - PP (con UPN en Navarra),441,AP/PP
+ES,8,prtvtdes,2,Partido Socialista Obrero Español (PSOE),1338,PSOE
+ES,8,prtvtdes,3,Unidos Podemos,7656,UWC
+ES,8,prtvtdes,4,Podemos,3203,PODEMOS
+ES,8,prtvtdes,5,Ciudadanos,3217,Cs
+ES,8,prtvtdes,6,Izquierda Unida - IU,247,IU
+ES,8,prtvtdes,7,En Comú Podem,8031,ECP
+ES,8,prtvtdes,8,Compromís-Podemos-EUPV,8271,AlV
+ES,8,prtvtdes,9,Compromís,5623,CC
+ES,8,prtvtdes,10,Esquerra Republicana de Catalunya (ERC),848,ERC
+ES,8,prtvtdes,11,CDC-PdeCAT,4795,CDC
+ES,8,prtvtdes,12,En Marea,5873,EM
+ES,8,prtvtdes,13,EAJ-PNV,1637,PNV
+ES,8,prtvtdes,14,EH Bildu,5668,EHBildu
+ES,8,prtvtdes,15,CC-PCC (Coalición Canaria),81,CC
+ES,8,prtvtdes,16,CC (Coalición Canaria),81,CC
+ES,8,prtvtdes,17,PNC (Nueva Canaria),8261,PNC
+ES,8,prtvtdes,18,PACMA,3219,PACMA
+ES,8,prtvtdes,19,Candidatura d´Unitat Popular - CUP,8357,CUP
+ES,9,prtvtees,1,PP,441,AP/PP
+ES,9,prtvtees,2,PSOE,1338,PSOE
+ES,9,prtvtees,3,Unidas Podemos,7656,UWC
+ES,9,prtvtees,4,Podemos,3203,PODEMOS
+ES,9,prtvtees,5,Ciudadanos,3217,Cs
+ES,9,prtvtees,6,IU,247,IU
+ES,9,prtvtees,7,En Comú Podem,8031,ECP
+ES,9,prtvtees,8,Más País,8395,Pais
+ES,9,prtvtees,9,Compromís,5623,CC
+ES,9,prtvtees,10,ERC,848,ERC
+ES,9,prtvtees,11,Junts per Catalunya/PDeCAT,7421,JxCat
+ES,9,prtvtees,12,Bloque Nacionalista Galego,1011,BNG
+ES,9,prtvtees,13,EAJ-PNV,1637,PNV
+ES,9,prtvtees,14,EH-Bildu,5668,EHBildu
+ES,9,prtvtees,15,CC-PNC,81,CC
+ES,9,prtvtees,16,VOX,3218,Vox
+ES,9,prtvtees,17,Navarra Suma,,
+ES,9,prtvtees,18,PACMA,3219,PACMA
+ES,9,prtvtees,19,CUP,8357,CUP
+ES,9,prtvtees,20,PRC,,
+ES,10,prtvtfes,1,PSOE,1338,PSOE
+ES,10,prtvtfes,2,PP,441,APPP
+ES,10,prtvtfes,3,VOX,3218,Vox
+ES,10,prtvtfes,4,Unidas Podemos,7656,UP
+ES,10,prtvtfes,5,En Comú Podem,8031,ECP
+ES,10,prtvtfes,6,Ciudadanos,3217,C
+ES,10,prtvtfes,7,Más País,8395,Pais
+ES,10,prtvtfes,8,ERC,848,ERC
+ES,10,prtvtfes,9,Junts x Cat,7421,JxCat
+ES,10,prtvtfes,10,CUP,8357,CUP
+ES,10,prtvtfes,11,EAJ-PNV,1637,PNV
+ES,10,prtvtfes,12,EH-Bildu,5668,EHBildu
+ES,10,prtvtfes,13,CC-PNC-NC,8261,PNC
+ES,10,prtvtfes,14,Navarra Suma0,,
+ES,10,prtvtfes,15,Més Compromis0,,
+ES,10,prtvtfes,16,BNG,1011,BNG
+ES,10,prtvtfes,17,PRC0,,
+ES,10,prtvtfes,18,Teruel Existe0,,
+ES,10,prtvtfes,53,Other,,
+ES,10,prtvtfes,54,Blank vote,,
+ES,10,prtvtfes,55,Invalid vote,,
+ES,10,prtvtfes,66,Not applicable,,
+ES,10,prtvtfes,77,Refusal,,
+ES,10,prtvtfes,88,Don't know,,
+ES,10,prtvtfes,99,No answer,,
+ES,11,prtvtfes,1,PP,441,APPP
+ES,11,prtvtfes,2,PSOE,1338,PSOE
+ES,11,prtvtfes,3,VOX,3218,Vox
+ES,11,prtvtfes,4,SUMAR0,7656,UP
+ES,11,prtvtfes,5,ERC,848,ERC
+ES,11,prtvtfes,6,Junts x Cat,7421,JxCat
+ES,11,prtvtfes,7,EH-Bildu,5668,EHBildu
+ES,11,prtvtfes,8,EAJ-PNV,1637,PNV
+ES,11,prtvtfes,9,BNG,1011,BNG
+ES,11,prtvtfes,10,CC-PNC-NC,8261,PNC
+ES,11,prtvtfes,11,UPN0,,
+ES,11,prtvtfes,12,PACMA0,,
+ES,11,prtvtfes,50,Other,,
+ES,11,prtvtfes,51,Blank vote,,
+ES,11,prtvtfes,52,Invalid vote,,
+ES,11,prtvtfes,66,Not applicable,,
+ES,11,prtvtfes,77,Refusal,,
+ES,11,prtvtfes,88,Don't know,,
+ES,11,prtvtfes,99,No answer,,
+FI,1,prtvtfi,1,The National Coalition Party,495,KOK
+FI,1,prtvtfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,1,prtvtfi,3,Liberals - (The liberal party of Finland),249,L
+FI,1,prtvtfi,4,The Centre Party,901,KESK
+FI,1,prtvtfi,5,True Finns,1689,SP/P
+FI,1,prtvtfi,6,Christian Democrats,703,KD
+FI,1,prtvtfi,7,League for Free Finland,1259,VSL
+FI,1,prtvtfi,8,The Green League,479,VIHR
+FI,1,prtvtfi,9,Finnish Social Democratic Party,1303,SDP
+FI,1,prtvtfi,10,The Left Alliance,1044,VAS
+FI,1,prtvtfi,11,Communist Party of Finland,2687,1-perc
+FI,1,prtvtfi,12,The Communist Workers' Party of Finland,2687,1-perc
+FI,1,prtvtfi,14,Other,,
+FI,1,prtvtfi,15,Not applicable,,
+FI,1,prtvtfi,16,Refusal,,
+FI,1,prtvtfi,17,Don't know,,
+FI,2,prtvtfi,1,The National Coalition Party,495,KOK
+FI,2,prtvtfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,2,prtvtfi,3,Liberals - (The liberal party of Finland),249,L
+FI,2,prtvtfi,4,The Centre Party,901,KESK
+FI,2,prtvtfi,5,True Finns,1689,SP/P
+FI,2,prtvtfi,6,Christian Democrats,703,KD
+FI,2,prtvtfi,7,League for Free Finland,1259,VSL
+FI,2,prtvtfi,8,The Green League,479,VIHR
+FI,2,prtvtfi,9,Finnish Social Democratic Party,1303,SDP
+FI,2,prtvtfi,10,The Left Alliance,1044,VAS
+FI,2,prtvtfi,11,Communist Party of Finland,2687,1-perc
+FI,2,prtvtfi,12,The Communist Workers' Party of Finland,2687,1-perc
+FI,2,prtvtfi,14,Other,,
+FI,2,prtvtfi,15,Not applicable,,
+FI,2,prtvtfi,16,Refusal,,
+FI,2,prtvtfi,17,Don't know,,
+FI,3,prtvtfi,1,The National Coalition Party,495,KOK
+FI,3,prtvtfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,3,prtvtfi,4,The Centre Party,901,KESK
+FI,3,prtvtfi,5,True Finns,1689,SP/P
+FI,3,prtvtfi,6,Christian Democrats,703,KD
+FI,3,prtvtfi,8,The Green League,479,VIHR
+FI,3,prtvtfi,9,Finnish Social Democratic Party,1303,SDP
+FI,3,prtvtfi,10,The Left Alliance,1044,VAS
+FI,3,prtvtfi,11,Communist Party of Finland,2687,1-perc
+FI,3,prtvtfi,14,Other,,
+FI,3,prtvtfi,15,Not applicable,,
+FI,3,prtvtfi,16,Refusal,,
+FI,3,prtvtfi,17,Don't know,,
+FI,4,prtvtafi,1,The National Coalition Party,495,KOK
+FI,4,prtvtafi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,4,prtvtafi,3,Liberals (The liberal party of Finland),249,L
+FI,4,prtvtafi,4,The Centre Party,901,KESK
+FI,4,prtvtafi,5,True Finns,1689,SP/P
+FI,4,prtvtafi,6,Christian Democrats,703,KD
+FI,4,prtvtafi,7,The Green League,479,VIHR
+FI,4,prtvtafi,8,Finnish Social Democratic Party,1303,SDP
+FI,4,prtvtafi,9,The Left Alliance,1044,VAS
+FI,4,prtvtafi,10,Communist Party of Finland,2687,1-perc
+FI,4,prtvtafi,11,The Communist Workers' Party of Finland,2687,1-perc
+FI,4,prtvtafi,12,Other,,
+FI,4,prtvtafi,13,Not applicable,,
+FI,4,prtvtafi,14,Refusal,,
+FI,4,prtvtafi,15,Don't know,,
+FI,4,prtvtafi,16,No answer,,
+FI,5,prtvtbfi,1,The National Coalition Party,495,KOK
+FI,5,prtvtbfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,5,prtvtbfi,3,Liberals - (The liberal party of Finland),249,L
+FI,5,prtvtbfi,4,The Centre Party,901,KESK
+FI,5,prtvtbfi,5,True Finns,1689,SP/P
+FI,5,prtvtbfi,6,Christian Democrats,703,KD
+FI,5,prtvtbfi,8,Finnish People's Blue-whites,2687,1-perc
+FI,5,prtvtbfi,9,Senior Citizens' Party,2687,1-perc
+FI,5,prtvtbfi,11,Independence Party,2687,1-perc
+FI,5,prtvtbfi,13,The Green League,479,VIHR
+FI,5,prtvtbfi,14,Finnish Social Democratic Party,1303,SDP
+FI,5,prtvtbfi,15,The Left Alliance,1044,VAS
+FI,5,prtvtbfi,16,Communist Party of Finland,2687,1-perc
+FI,5,prtvtbfi,17,The Communist Workers' Party of Finland,2687,1-perc
+FI,5,prtvtbfi,18,Workers Party,2687,1-perc
+FI,5,prtvtbfi,19,Other,,
+FI,5,prtvtbfi,20,Not applicable,,
+FI,5,prtvtbfi,21,Refusal,,
+FI,5,prtvtbfi,22,Don't know,,
+FI,6,prtvtcfi,1,The National Coalition Party,495,KOK
+FI,6,prtvtcfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,6,prtvtcfi,3,The Centre Party,901,KESK
+FI,6,prtvtcfi,4,True Finns,1689,SP/P
+FI,6,prtvtcfi,5,Christian Democrats,703,KD
+FI,6,prtvtcfi,6,Freedom Party,2687,1-perc
+FI,6,prtvtcfi,8,Pirate Party,2687,1-perc
+FI,6,prtvtcfi,11,For the Poor,2687,1-perc
+FI,6,prtvtcfi,12,Green League,479,VIHR
+FI,6,prtvtcfi,13,Social Democratic Party,1303,SDP
+FI,6,prtvtcfi,14,Left Alliance,1044,VAS
+FI,6,prtvtcfi,15,Communist Party,2687,1-perc
+FI,6,prtvtcfi,17,Workers Party,2687,1-perc
+FI,6,prtvtcfi,18,Other,,
+FI,6,prtvtcfi,19,Not applicable,,
+FI,6,prtvtcfi,20,Refusal,,
+FI,6,prtvtcfi,21,Don't know,,
+FI,7,prtvtcfi,1,The National Coalition Party,495,KOK
+FI,7,prtvtcfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,7,prtvtcfi,3,The Centre Party,901,KESK
+FI,7,prtvtcfi,4,True Finns,1689,SP/P
+FI,7,prtvtcfi,5,Christian Democrats,703,KD
+FI,7,prtvtcfi,7,Change 2011,2687,1-perc
+FI,7,prtvtcfi,8,Pirate Party,2687,1-perc
+FI,7,prtvtcfi,10,Independence Party,2687,1-perc
+FI,7,prtvtcfi,12,Green League,479,VIHR
+FI,7,prtvtcfi,13,Social Democratic Party,1303,SDP
+FI,7,prtvtcfi,14,Left Alliance,1044,VAS
+FI,7,prtvtcfi,15,Communist Party,2687,1-perc
+FI,7,prtvtcfi,16,The Communist Workers' Party,2687,1-perc
+FI,7,prtvtcfi,18,Other,,
+FI,7,prtvtcfi,19,Not applicable,,
+FI,7,prtvtcfi,20,Refusal,,
+FI,7,prtvtcfi,21,Don't know,,
+FI,8,prtvtdfi,1,The National Coalition Party,495,KOK
+FI,8,prtvtdfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,8,prtvtdfi,3,The Centre Party,901,KESK
+FI,8,prtvtdfi,4,True Finns,1689,SP/P
+FI,8,prtvtdfi,5,Christian Democrats,703,KD
+FI,8,prtvtdfi,6,Freedom Party,,
+FI,8,prtvtdfi,7,Pirate Party,,
+FI,8,prtvtdfi,8,Independence Party,,
+FI,8,prtvtdfi,9,For the Poor,,
+FI,8,prtvtdfi,10,Green League,479,VIHR
+FI,8,prtvtdfi,11,Social Democratic Party,1303,SDP
+FI,8,prtvtdfi,12,Left Alliance,1044,VAS
+FI,8,prtvtdfi,13,Communist Party,,
+FI,8,prtvtdfi,14,The Communist Workers' Party,,
+FI,8,prtvtdfi,15,Workers Party,,
+FI,9,prtvtdfi,1,The National Coalition Party,495,KOK
+FI,9,prtvtdfi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,9,prtvtdfi,3,The Centre Party,901,KESK
+FI,9,prtvtdfi,4,True Finns,1689,SP/P
+FI,9,prtvtdfi,5,Christian Democrats,703,KD
+FI,9,prtvtdfi,6,Freedom Party,,
+FI,9,prtvtdfi,7,Pirate Party,,
+FI,9,prtvtdfi,8,Independence Party,,
+FI,9,prtvtdfi,9,For the Poor,,
+FI,9,prtvtdfi,10,Green League,479,VIHR
+FI,9,prtvtdfi,11,Social Democratic Party,1303,SDP
+FI,9,prtvtdfi,12,Left Alliance,1044,VAS
+FI,9,prtvtdfi,13,Communist Party,,
+FI,9,prtvtdfi,14,The Communist Workers' Party,,
+FI,9,prtvtdfi,15,Workers Party,,
+FI,10,prtvtefi,1,The National Coalition Party,495,KOK
+FI,10,prtvtefi,2,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,10,prtvtefi,3,The Centre Party,901,KESK
+FI,10,prtvtefi,4,The Seven-Star Movement0,,
+FI,10,prtvtefi,5,True Finns,1689,SP/P
+FI,10,prtvtefi,6,Blue Reform0,,
+FI,10,prtvtefi,7,Christian Democrats,703,KD
+FI,10,prtvtefi,8,Movement Now,8639,LN
+FI,10,prtvtefi,9,Finnish People First0,,
+FI,10,prtvtefi,10,Pirate Party,9148,P
+FI,10,prtvtefi,11,Citizen party0,,
+FI,10,prtvtefi,12,The Liberal Party - Freedom to Choose0,,
+FI,10,prtvtefi,13,Feminist Party0,,
+FI,10,prtvtefi,14,Animal Justice Party0,,
+FI,10,prtvtefi,15,For Balance (Independence Party)0,,
+FI,10,prtvtefi,16,Green League,479,VIHR
+FI,10,prtvtefi,17,Social Democratic Party,1303,SDP
+FI,10,prtvtefi,18,Left Alliance,1044,VAS
+FI,10,prtvtefi,19,Communist Party0,,
+FI,10,prtvtefi,20,The Communist Workers' Party0,,
+FI,10,prtvtefi,21,För Åland0,,
+FI,10,prtvtefi,22,Other,,
+FI,10,prtvtefi,66,Not applicable,,
+FI,10,prtvtefi,77,Refusal,,
+FI,10,prtvtefi,88,Don't know,,
+FI,10,prtvtefi,99,No answer,,
+FI,11,prtvtffi,1,Social Democratic Party,1303,SDP
+FI,11,prtvtffi,2,The Centre Party,901,KESK
+FI,11,prtvtffi,3,The National Coalition Party,495,KOK
+FI,11,prtvtffi,4,The Swedish People´s Party (SPP),1229,RKP/SFP
+FI,11,prtvtffi,5,Christian Democrats,703,KD
+FI,11,prtvtffi,6,Green League,479,VIHR
+FI,11,prtvtffi,7,Left Alliance,1044,VAS
+FI,11,prtvtffi,8,True Finns,1689,SP/P
+FI,11,prtvtffi,9,The Liberal Party - Freedom to Choose0,,
+FI,11,prtvtffi,10,Pirate Party,9148,P
+FI,11,prtvtffi,11,Animal Justice Party0,,
+FI,11,prtvtffi,12,Feminist Party0,,
+FI,11,prtvtffi,13,Citizens' Union0,,
+FI,11,prtvtffi,14,Finnish Reform Movement0,,
+FI,11,prtvtffi,15,Finnish People First0,,
+FI,11,prtvtffi,16,Movement Now,8639,LN
+FI,11,prtvtffi,17,Open Party0,,
+FI,11,prtvtffi,18,Communist Party0,,
+FI,11,prtvtffi,19,Crystal Party0,,
+FI,11,prtvtffi,20,Power Belongs to the People0,,
+FI,11,prtvtffi,21,Freedom Alliance0,,
+FI,11,prtvtffi,22,Blue-and-Black Movement0,,
+FI,11,prtvtffi,23,För Åland0,,
+FI,11,prtvtffi,24,Other,,
+FI,11,prtvtffi,66,Not applicable,,
+FI,11,prtvtffi,77,Refusal,,
+FI,11,prtvtffi,88,Don't know,,
+FI,11,prtvtffi,99,No answer,,
+FR,1,prtvtfr,1,CPNT (Chasse - Pêche - Nature et Traditions),1313,CPNT
+FR,1,prtvtfr,2,DL (Démocratie Libérale),4364,DL
+FR,1,prtvtfr,3,FN (Front National),433,FN
+FR,1,prtvtfr,4,LCR (ligue communiste révolutionnaire),1506,LCR
+FR,1,prtvtfr,5,LO (Lutte ouvrière),617,LO
+FR,1,prtvtfr,6,MDC (Mouvement des citoyens),3156,MDC/PR
+FR,1,prtvtfr,7,MNR (Mouvement National Républicain),1634,MNR
+FR,1,prtvtfr,8,MPF (Mouvement pour la France),364,MF
+FR,1,prtvtfr,9,PC (Parti communiste),1251,PCF
+FR,1,prtvtfr,10,PS (Parti Socialiste),1478,PS
+FR,1,prtvtfr,11,RPF (Rassemblement du Peuple Français),2689,unknown
+FR,1,prtvtfr,12,UMP (Union de la Majorité Présidentielle),1595,UMP
+FR,1,prtvtfr,13,UDF (Union pour la Démocratie Française),213,UDF
+FR,1,prtvtfr,14,Les Verts,1108,V
+FR,1,prtvtfr,15,Autres mouvements écologistes,1898,etc
+FR,1,prtvtfr,16,Autre,1898,etc
+FR,1,prtvtfr,17,Not applicable,,
+FR,1,prtvtfr,18,Refusal,,
+FR,1,prtvtfr,19,Don't know,,
+FR,1,prtvtfr,20,No answer,,
+FR,2,prtvtfr,1,CPNT (Chasse - Pêche - Nature et Traditions),1313,CPNT
+FR,2,prtvtfr,2,DL (Démocratie Libérale),4364,DL
+FR,2,prtvtfr,3,FN (Front National),433,FN
+FR,2,prtvtfr,4,LCR (ligue communiste révolutionnaire),1506,LCR
+FR,2,prtvtfr,5,LO (Lutte ouvrière),617,LO
+FR,2,prtvtfr,6,MDC (Mouvement des citoyens),3156,MDC/PR
+FR,2,prtvtfr,7,MNR (Mouvement National Républicain),1634,MNR
+FR,2,prtvtfr,8,MPF (Mouvement pour la France),364,MF
+FR,2,prtvtfr,9,PC (Parti communiste),1251,PCF
+FR,2,prtvtfr,10,PS (Parti Socialiste),1478,PS
+FR,2,prtvtfr,11,RPF (Rassemblement du Peuple Français),2689,unknown
+FR,2,prtvtfr,12,UMP (Union de la Majorité Présidentielle),1595,UMP
+FR,2,prtvtfr,13,UDF (Union pour la Démocratie Française),213,UDF
+FR,2,prtvtfr,14,Les Verts,1108,V
+FR,2,prtvtfr,15,Autres mouvements écologistes,1898,etc
+FR,2,prtvtfr,16,Autre,1898,etc
+FR,2,prtvtfr,17,Not applicable,,
+FR,2,prtvtfr,18,Refusal,,
+FR,2,prtvtfr,19,Don't know,,
+FR,3,prtvtafr,1,CPNT (Chasse - pêche - nature et traditions),1313,CPNT
+FR,3,prtvtafr,2,DL (Démocratie libérale),4364,DL
+FR,3,prtvtafr,3,FN (Front national),433,FN
+FR,3,prtvtafr,4,LCR (Ligue communiste révolutionnaire),1506,LCR
+FR,3,prtvtafr,5,LO (Lutte ouvrière),617,LO
+FR,3,prtvtafr,6,MDC (Mouvement des citoyens),3156,MDC/PR
+FR,3,prtvtafr,7,MNR (Mouvement national républicain),1634,MNR
+FR,3,prtvtafr,8,MPF (Mouvement pour la France),364,MF
+FR,3,prtvtafr,9,PC (Parti communiste),1251,PCF
+FR,3,prtvtafr,10,PS (Parti socialiste),1478,PS
+FR,3,prtvtafr,11,RPF (Rassemblement du peuple français),2689,unknown
+FR,3,prtvtafr,12,UMP (Union pour la majorité présidentielle),1595,UMP
+FR,3,prtvtafr,13,UDF (Union pour la démocratie française),213,UDF
+FR,3,prtvtafr,14,Les Verts,1108,V
+FR,3,prtvtafr,15,Autres mouvements écologistes,1898,etc
+FR,3,prtvtafr,16,Autre,1898,etc
+FR,3,prtvtafr,17,Blanc,3024,tech
+FR,3,prtvtafr,18,Not applicable,,
+FR,3,prtvtafr,19,Refusal,,
+FR,3,prtvtafr,20,Don't know,,
+FR,4,prtvtbfr,1,CPNT (Chasse - Pêche - Nature et Traditions),1313,CPNT
+FR,4,prtvtbfr,2,FN (Front National),433,FN
+FR,4,prtvtbfr,3,LCR (Ligue Communiste Révolutionnaire),1506,LCR
+FR,4,prtvtbfr,4,LO (Lutte Ouvrière),617,LO
+FR,4,prtvtbfr,5,MPF (Mouvement pour la France),364,MF
+FR,4,prtvtbfr,6,Nouveau Centre,1255,NC
+FR,4,prtvtbfr,7,PC (Parti Communiste),1251,PCF
+FR,4,prtvtbfr,8,PS (Parti Socialiste),1478,PS
+FR,4,prtvtbfr,9,PRG (Parti Radical de Gauche),1783,PRG
+FR,4,prtvtbfr,10,UDF-MoDem (Mouvement Democrate),213,MoDem
+FR,4,prtvtbfr,11,UMP (Union pour la Majorité Présidentielle),1595,UMP
+FR,4,prtvtbfr,12,Les Verts,1108,V
+FR,4,prtvtbfr,13,Autres mouvements écologistes,1898,etc
+FR,4,prtvtbfr,14,Divers gauche,126,gauche
+FR,4,prtvtbfr,15,Divers droite,1776,droite
+FR,4,prtvtbfr,16,Autre,1898,etc
+FR,4,prtvtbfr,17,Blanc,3024,tech
+FR,4,prtvtbfr,18,Nul,,
+FR,4,prtvtbfr,19,Not applicable,,
+FR,4,prtvtbfr,20,Refusal,,
+FR,4,prtvtbfr,21,Don't know,,
+FR,5,prtvtbfr,1,CPNT (Chasse - Pêche - Nature et Traditions),1313,CPNT
+FR,5,prtvtbfr,2,FN (Front National),433,FN
+FR,5,prtvtbfr,3,LCR (Ligue Communiste Révolutionnaire),1506,LCR
+FR,5,prtvtbfr,4,LO (Lutte Ouvrière),617,LO
+FR,5,prtvtbfr,5,MPF (Mouvement pour la France),364,MF
+FR,5,prtvtbfr,6,Nouveau Centre,1255,NC
+FR,5,prtvtbfr,7,PC (Parti Communiste),1251,PCF
+FR,5,prtvtbfr,8,PS (Parti Socialiste),1478,PS
+FR,5,prtvtbfr,9,PRG (Parti Radical de Gauche),1783,PRG
+FR,5,prtvtbfr,10,UDF-MoDem (Mouvement Democrate),213,MoDem
+FR,5,prtvtbfr,11,UMP (Union pour la Majorité Présidentielle),1595,UMP
+FR,5,prtvtbfr,12,Les Verts,1108,V
+FR,5,prtvtbfr,13,Autres mouvements écologistes,1898,etc
+FR,5,prtvtbfr,14,Divers gauche,126,gauche
+FR,5,prtvtbfr,15,Divers droite,1776,droite
+FR,5,prtvtbfr,16,Autre,1898,etc
+FR,5,prtvtbfr,17,Blanc,3024,tech
+FR,5,prtvtbfr,18,Nul,,
+FR,5,prtvtbfr,19,Not applicable,,
+FR,5,prtvtbfr,20,Refusal,,
+FR,5,prtvtbfr,21,Don't know,,
+FR,6,prtvtcfr,1,Nouveau Centre,1255,NC
+FR,6,prtvtcfr,2,FN (Front National),433,FN
+FR,6,prtvtcfr,3,PR (Parti Radical Valoisien),14,PR
+FR,6,prtvtcfr,4,NPA (Nouveau Parti Anti-Capitaliste),2536,1-perc
+FR,6,prtvtcfr,5,LO (Lutte Ouvrière),617,LO
+FR,6,prtvtcfr,6,FDG (Front de Gauche),4363,FDG
+FR,6,prtvtcfr,7,Parti Radical de Gauche,1783,PRG
+FR,6,prtvtcfr,8,MPF (Mouvement pour la France),364,MF
+FR,6,prtvtcfr,9,PS (Parti Socialiste),1478,PS
+FR,6,prtvtcfr,10,UMP (Union pour un Mouvement Populaire),1595,UMP
+FR,6,prtvtcfr,11,MODEM (Mouvement Démocrate),213,MoDem
+FR,6,prtvtcfr,12,EELV (Europe Ecologie Les Verts),1108,V
+FR,6,prtvtcfr,13,Autres mouvements écologistes,1898,etc
+FR,6,prtvtcfr,14,Autre,1898,etc
+FR,6,prtvtcfr,15,Blanc,3024,tech
+FR,6,prtvtcfr,16,Nul,,
+FR,6,prtvtcfr,17,Not applicable,,
+FR,6,prtvtcfr,18,Refusal,,
+FR,6,prtvtcfr,19,Don't know,,
+FR,7,prtvtcfr,1,Nouveau Centre,1255,NC
+FR,7,prtvtcfr,2,FN (Front National),433,FN
+FR,7,prtvtcfr,3,PR (Parti Radical Valoisien),14,PR
+FR,7,prtvtcfr,4,NPA (Nouveau Parti Anti-Capitaliste),2536,1-perc
+FR,7,prtvtcfr,5,LO (Lutte Ouvrière),617,LO
+FR,7,prtvtcfr,6,FDG (Front de Gauche),4363,FDG
+FR,7,prtvtcfr,7,Parti Radical de Gauche,1783,PRG
+FR,7,prtvtcfr,8,MPF (Mouvement pour la France),364,MF
+FR,7,prtvtcfr,9,PS (Parti Socialiste),1478,PS
+FR,7,prtvtcfr,10,UMP (Union pour un Mouvement Populaire),1595,UMP
+FR,7,prtvtcfr,11,MODEM (Mouvement Démocrate),213,MoDem
+FR,7,prtvtcfr,12,EELV (Europe Ecologie Les Verts),1108,V
+FR,7,prtvtcfr,13,Autres mouvements écologistes,1898,etc
+FR,7,prtvtcfr,14,Autre,1898,etc
+FR,7,prtvtcfr,15,Blanc,3024,tech
+FR,7,prtvtcfr,16,Nul,,
+FR,7,prtvtcfr,17,Not applicable,,
+FR,7,prtvtcfr,18,Refusal,,
+FR,7,prtvtcfr,19,Don't know,,
+FR,8,prtvtcfr,1,Nouveau Centre,1255,NC
+FR,8,prtvtcfr,2,FN (Front National),433,FN
+FR,8,prtvtcfr,3,PR (Parti Radical Valoisien),14,PR
+FR,8,prtvtcfr,4,NPA (Nouveau Parti Anti-Capitaliste),2536,1-perc
+FR,8,prtvtcfr,5,LO (Lutte Ouvrière),617,LO
+FR,8,prtvtcfr,6,FDG (Front de Gauche),4363,FDG
+FR,8,prtvtcfr,7,Parti Radical de Gauche,1783,PRG
+FR,8,prtvtcfr,8,MPF (Mouvement pour la France),364,MF
+FR,8,prtvtcfr,9,PS (Parti Socialiste),1478,PS
+FR,8,prtvtcfr,10,UMP (Union pour un Mouvement Populaire),1595,UMP
+FR,8,prtvtcfr,11,MODEM (Mouvement Démocrate),213,MoDem
+FR,8,prtvtcfr,12,EELV (Europe Ecologie Les Verts),1108,V
+FR,8,prtvtcfr,13,Autres mouvements écologistes,1898,etc
+FR,8,prtvtcfr,14,Autre,1898,etc
+FR,8,prtvtcfr,15,Blanc,3024,tech
+FR,8,prtvtcfr,16,Nul,,
+FR,8,prtvtcfr,17,Not applicable,,
+FR,8,prtvtcfr,18,Refusal,,
+FR,8,prtvtcfr,19,Don't know,,
+FR,9,prtvtdfr,1,LO (Lutte Ouvrière),617,LO
+FR,9,prtvtdfr,2,NPA (Nouveau Parti Anti-Capitaliste),6684,NPA
+FR,9,prtvtdfr,3,PCF (PARTI COMMUNISTE FRANÇAIS),1251,PCF
+FR,9,prtvtdfr,4,FI (LA FRANCE INSOUMISE),5858,FI
+FR,9,prtvtdfr,5,PS (Parti Socialiste),1478,PS
+FR,9,prtvtdfr,6,EELV (Europe Ecologie Les Verts),1108,EELV
+FR,9,prtvtdfr,7,LREM (LA RÉPUBLIQUE EN MARCHE),5857,LaREM
+FR,9,prtvtdfr,8,MODEM (Mouvement Démocrate),213,MoDem
+FR,9,prtvtdfr,9,LR (LES RÉPUBLICAINS),1595,LR
+FR,9,prtvtdfr,10,DEBOUT LA FRANCE,3207,DLF
+FR,9,prtvtdfr,11,FN (Front National),433,FN
+FR,9,prtvtdfr,12,Autre,1898,DIV
+FR,10,prtvtefr,1,LO (Lutte Ouvrière),617,LO
+FR,10,prtvtefr,2,NPA (Nouveau Parti Anti-Capitaliste),6684,NPA
+FR,10,prtvtefr,3,PCF (PARTI COMMUNISTE FRANÇAIS),1251,PCF
+FR,10,prtvtefr,4,FI (LA FRANCE INSOUMISE),5858,FI
+FR,10,prtvtefr,5,PS (Parti Socialiste),1478,PS
+FR,10,prtvtefr,6,EELV (Europe Ecologie Les Verts),1108,EELV
+FR,10,prtvtefr,7,LREM (LA RÉPUBLIQUE EN MARCHE),5857,LaREM
+FR,10,prtvtefr,8,MODEM (Mouvement Démocrate),213,MoDem
+FR,10,prtvtefr,9,LR (LES RÉPUBLICAINS),1595,LR
+FR,10,prtvtefr,10,DEBOUT LA FRANCE,3207,DLF
+FR,10,prtvtefr,11,FN (Front National),433,FN
+FR,10,prtvtefr,12,Autre,1898,DIV
+FR,10,prtvtefr,13,Blanc,3024,tech
+FR,11,prtvtffr,1,LO (Lutte Ouvrière),617,LO
+FR,11,prtvtffr,2,NPA (Nouveau Parti Anti-Capitaliste),6684,NPA
+FR,11,prtvtffr,3,NUPES (Nouvelle Union Populaire Ecologique et Sociale: FI EELV PCF PS),5858,FI
+FR,11,prtvtffr,4,Un candidat divers gauche0,,
+FR,11,prtvtffr,5,Ensemble ! (LREM  MODEM et Horizons),5857,LREM
+FR,11,prtvtffr,6,Les Républicains et l’UDI0,1595,UMP
+FR,11,prtvtffr,7,l’Union pour la France,,
+FR,11,prtvtffr,8,Le Rassemblement national (ex Front National)0,433,FN
+FR,11,prtvtffr,9,Reconquête !0,,
+FR,11,prtvtffr,10,Blanc,3024,tech
+FR,11,prtvtffr,31,Autre,1898,DIV
+GB,1,prtvtgb,1,Conservative,1567,Con
+GB,1,prtvtgb,2,Labour,1516,Lab
+GB,1,prtvtgb,3,Liberal Democrat,1388,LD
+GB,1,prtvtgb,4,Scottish National Party,986,SNP
+GB,1,prtvtgb,5,Plaid Cymru,1002,PC
+GB,1,prtvtgb,6,Green Party,1794,GP
+GB,1,prtvtgb,8,Ulster Unionist Party (nir),1366,UUP
+GB,1,prtvtgb,9,Democratic Unionist Party (nir),335,DUP
+GB,1,prtvtgb,10,Sinn Fein (nir),963,SF
+GB,1,prtvtgb,11,Ulster Unionist Party (nir),1366,UUP
+GB,1,prtvtgb,12,Democratic Unionist Party (nir),335,DUP
+GB,1,prtvtgb,13,Sinn Féin (nir),963,SF
+GB,1,prtvtgb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,1,prtvtgb,15,Alliance Party (nir),3257,
+GB,1,prtvtgb,18,Women's Coalition (nir),427,
+GB,1,prtvtgb,20,Not applicable,,
+GB,1,prtvtgb,21,Refusal,,
+GB,1,prtvtgb,22,Don't know,,
+GB,2,prtvtgb,1,Conservative,1567,Con
+GB,2,prtvtgb,2,Labour,1516,Lab
+GB,2,prtvtgb,3,Liberal Democrat,1388,LD
+GB,2,prtvtgb,4,Scottish National Party,986,SNP
+GB,2,prtvtgb,5,Plaid Cymru,1002,Plaid
+GB,2,prtvtgb,6,Green Party,1794,GP
+GB,2,prtvtgb,7,Other,,
+GB,2,prtvtgb,8,Ulster Unionist Party (nir),1366,UUP
+GB,2,prtvtgb,9,Democratic Unionist Party (nir),335,DUP
+GB,2,prtvtgb,10,Sinn Fein (nir),963,SF
+GB,2,prtvtgb,11,Social Democratic and Labour Party (nir),1366,UUP
+GB,2,prtvtgb,12,Democratic Unionist Party (nir),335,DUP
+GB,2,prtvtgb,13,Sinn Féin (nir),963,SF
+GB,2,prtvtgb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,2,prtvtgb,19,Other (nir),,
+GB,2,prtvtgb,20,Not applicable,,
+GB,2,prtvtgb,21,Refusal,,
+GB,2,prtvtgb,22,Don't know,,
+GB,3,prtvtagb,1,Conservative,1567,Con
+GB,3,prtvtagb,2,Labour,1516,Lab
+GB,3,prtvtagb,3,Liberal Democrat,1388,LD
+GB,3,prtvtagb,4,Scottish National Party,986,SNP
+GB,3,prtvtagb,5,Plaid Cymru,1002,PC
+GB,3,prtvtagb,6,Green Party,1794,GP
+GB,3,prtvtagb,7,British National Party,855,BNP
+GB,3,prtvtagb,8,UK Independence Party,601,UKIP
+GB,3,prtvtagb,10,Ulster Unionist Party,1366,UUP
+GB,3,prtvtagb,11,Ulster Unionist Party (nir),1366,UUP
+GB,3,prtvtagb,12,Democratic Unionist Party (nir),335,DUP
+GB,3,prtvtagb,13,Sinn Féin (nir),963,SF
+GB,3,prtvtagb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,3,prtvtagb,15,Alliance Party (nir),3257,
+GB,3,prtvtagb,21,Other,,
+GB,3,prtvtagb,23,Refusal,,
+GB,3,prtvtagb,24,Don't know,,
+GB,4,prtvtgb,1,Conservative,1567,Con
+GB,4,prtvtgb,2,Labour,1516,Lab
+GB,4,prtvtgb,3,Liberal Democrat,1388,LD
+GB,4,prtvtgb,4,Scottish National Party,986,SNP
+GB,4,prtvtgb,5,Plaid Cymru,1002,Plaid
+GB,4,prtvtgb,6,Green Party,1794,GP
+GB,4,prtvtgb,7,Other,,
+GB,4,prtvtgb,8,Ulster Unionist Party (nir),1366,UUP
+GB,4,prtvtgb,9,Democratic Unionist Party (nir),335,DUP
+GB,4,prtvtgb,10,Sinn Fein (nir),963,SF
+GB,4,prtvtgb,11,Social Democratic and Labour Party (nir),1366,UUP
+GB,4,prtvtgb,12,Alliance Party (nir),335,DUP
+GB,4,prtvtgb,13,Sinn Féin (nir),963,SF
+GB,4,prtvtgb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,4,prtvtgb,15,Alliance Party (nir),3257,
+GB,4,prtvtgb,20,Not applicable,,
+GB,4,prtvtgb,21,Refusal,,
+GB,4,prtvtgb,22,Don't know,,
+GB,5,prtvtgb,1,Conservative,1567,Con
+GB,5,prtvtgb,2,Labour,1516,Lab
+GB,5,prtvtgb,3,Liberal Democrat,1388,LD
+GB,5,prtvtgb,4,Scottish National Party,986,SNP
+GB,5,prtvtgb,5,Plaid Cymru,1002,Plaid
+GB,5,prtvtgb,6,Green Party,1794,GP
+GB,5,prtvtgb,7,Other,,
+GB,5,prtvtgb,8,Ulster Unionist Party (nir),1366,UUP
+GB,5,prtvtgb,9,Democratic Unionist Party (nir),335,DUP
+GB,5,prtvtgb,10,Sinn Fein (nir),963,SF
+GB,5,prtvtgb,11,Social Democratic and Labour Party (nir),1366,UUP
+GB,5,prtvtgb,12,Alliance Party (nir),335,DUP
+GB,5,prtvtgb,13,Sinn Féin (nir),963,SF
+GB,5,prtvtgb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,5,prtvtgb,15,Alliance Party (nir),3257,
+GB,5,prtvtgb,20,Not applicable,,
+GB,5,prtvtgb,21,Refusal,,
+GB,5,prtvtgb,22,Don't know,,
+GB,6,prtvtgb,1,Conservative,1567,Con
+GB,6,prtvtgb,2,Labour,1516,Lab
+GB,6,prtvtgb,3,Liberal Democrat,1388,LD
+GB,6,prtvtgb,4,Scottish National Party,986,SNP
+GB,6,prtvtgb,5,Plaid Cymru,1002,Plaid
+GB,6,prtvtgb,6,Green Party,1794,GP
+GB,6,prtvtgb,7,Other,,
+GB,6,prtvtgb,8,Ulster Unionist Party (nir),1366,UUP
+GB,6,prtvtgb,9,Democratic Unionist Party (nir),335,DUP
+GB,6,prtvtgb,10,Sinn Fein (nir),963,SF
+GB,6,prtvtgb,11,Social Democratic and Labour Party (nir),1366,UUP
+GB,6,prtvtgb,12,Alliance Party (nir),335,DUP
+GB,6,prtvtgb,13,Sinn Féin (nir),963,SF
+GB,6,prtvtgb,14,Social Democratic and Labour Party (nir),762,SDLP
+GB,6,prtvtgb,15,Alliance Party (nir),3257,
+GB,6,prtvtgb,19,Other (nir),,
+GB,6,prtvtgb,20,Not applicable,,
+GB,6,prtvtgb,21,Refusal,,
+GB,6,prtvtgb,22,Don't know,,
+GB,7,prtvtbgb,1,Conservative,1567,Con
+GB,7,prtvtbgb,2,Labour,1516,Lab
+GB,7,prtvtbgb,3,Liberal Democrat,1388,LD
+GB,7,prtvtbgb,4,Scottish National Party,986,SNP
+GB,7,prtvtbgb,5,Plaid Cymru,1002,Plaid
+GB,7,prtvtbgb,6,Green Party,1794,GP
+GB,7,prtvtbgb,7,UK Independence Party,601,UKIP
+GB,7,prtvtbgb,8,Other,,
+GB,7,prtvtbgb,9,Ulster Unionist Party (nir),1366,UUP
+GB,7,prtvtbgb,10,Democratic Unionist Party (nir),335,DUP
+GB,7,prtvtbgb,11,Sinn Fein (nir),963,SF
+GB,7,prtvtbgb,12,Social Democratic and Labour Party (nir),762,SDLP
+GB,7,prtvtbgb,13,Alliance Party (nir),3257,APNI
+GB,7,prtvtbgb,16,Independent(s) (nir),,
+GB,7,prtvtbgb,18,Other (nir),,
+GB,7,prtvtbgb,19,Not applicable,,
+GB,7,prtvtbgb,20,Refusal,,
+GB,7,prtvtbgb,21,Don't know,,
+GB,8,prtvtbgb,1,Conservative,1567,Con
+GB,8,prtvtbgb,2,Labour,1516,Lab
+GB,8,prtvtbgb,3,Liberal Democrat,1388,LD
+GB,8,prtvtbgb,4,Scottish National Party,986,SNP
+GB,8,prtvtbgb,5,Plaid Cymru,1002,Plaid
+GB,8,prtvtbgb,6,Green Party,1794,GP
+GB,8,prtvtbgb,7,UK Independence Party,601,UKIP
+GB,8,prtvtbgb,8,Other,,
+GB,8,prtvtbgb,9,Ulster Unionist Party (nir),1366,UUP
+GB,8,prtvtbgb,10,Democratic Unionist Party (nir),335,DUP
+GB,8,prtvtbgb,11,Sinn Fein (nir),963,SF
+GB,8,prtvtbgb,12,Social Democratic and Labour Party (nir),762,SDLP
+GB,8,prtvtbgb,13,Alliance Party (nir),3257,APNI
+GB,9,prtvtcgb,1,Conservative,1567,Con
+GB,9,prtvtcgb,2,Labour,1516,Lab
+GB,9,prtvtcgb,3,Liberal Democrat,1388,LD
+GB,9,prtvtcgb,4,Scottish National Party,986,SNP
+GB,9,prtvtcgb,5,Plaid Cymru,1002,Plaid
+GB,9,prtvtcgb,6,Green Party,1794,GP
+GB,9,prtvtcgb,7,UK Independence Party,601,UKIP
+GB,9,prtvtcgb,8,Other,,
+GB,9,prtvtcgb,9,Ulster Unionist Party (nir),1366,UUP
+GB,9,prtvtcgb,10,Democratic Unionist Party (nir),335,DUP
+GB,9,prtvtcgb,11,Sinn Fein (nir),963,SF
+GB,9,prtvtcgb,12,Social Democratic and Labour Party (nir),762,SDLP
+GB,9,prtvtcgb,13,Alliance Party (nir),3257,APNI
+GB,9,prtvtcgb,15,Green Party (nir),8240,GP-NI
+GB,10,prtvtdgb,1,Conservative,1567,Con
+GB,10,prtvtdgb,2,Labour,1516,Lab
+GB,10,prtvtdgb,3,Liberal Democrat,1388,LD
+GB,10,prtvtdgb,4,Scottish National Party,986,SNP
+GB,10,prtvtdgb,5,Plaid Cymru,1002,Plaid
+GB,10,prtvtdgb,6,Green Party,1794,GP
+GB,10,prtvtdgb,7,UK Independence Party,601,UKIP
+GB,10,prtvtdgb,8,Brexit Party,7364,BP
+GB,10,prtvtdgb,9,Other,,
+GB,10,prtvtdgb,10,Ulster Unionist Party (nir),1366,UUP
+GB,10,prtvtdgb,11,Democratic Unionist Party (nir),335,DUP
+GB,10,prtvtdgb,12,Sinn Fein (nir),963,SF
+GB,10,prtvtdgb,13,Social Democratic and Labour Party (nir),762,SDLP
+GB,10,prtvtdgb,14,Alliance Party (nir),3257,APNI
+GB,10,prtvtdgb,15,Traditional Unionist (nir)0,,
+GB,10,prtvtdgb,16,Green Party (nir),8240,GPNI
+GB,10,prtvtdgb,17,Independent(s) (nir)0,,
+GB,10,prtvtdgb,18,People Before Profit Alliance (nir)0,,
+GB,10,prtvtdgb,19,Progressive Unionist Party,8758,PUP
+GB,10,prtvtdgb,20,Aontú (nir)0,,
+GB,10,prtvtdgb,21,Northern Ireland Conservatives (nir)0,,
+GB,10,prtvtdgb,22,Other (nir)0,,
+GB,10,prtvtdgb,23,Independent candidate0,,
+GB,10,prtvtdgb,66,Not applicable,,
+GB,10,prtvtdgb,77,Refusal,,
+GB,10,prtvtdgb,88,Don't know,,
+GB,10,prtvtdgb,99,No answer,,
+GB,11,prtvtdgb,1,Conservative,1567,Con
+GB,11,prtvtdgb,2,Labour,1516,Lab
+GB,11,prtvtdgb,3,Liberal Democrat,1388,LD
+GB,11,prtvtdgb,4,Scottish National Party,986,SNP
+GB,11,prtvtdgb,5,Plaid Cymru,1002,PC
+GB,11,prtvtdgb,6,Green Party,1794,GP
+GB,11,prtvtdgb,7,UK Independence Party,601,UKIP
+GB,11,prtvtdgb,8,Brexit Party,7364,BP
+GB,11,prtvtdgb,11,Democratic Unionist Party (nir),335,DUP
+GB,11,prtvtdgb,12,Sinn Féin (nir),963,SF
+GB,11,prtvtdgb,13,Social Democratic and Labour Party (nir),762,SDLP
+GB,11,prtvtdgb,14,Alliance Party (nir),3257,
+GR,1,prtvtgr,1,PASOK (Panhellenic Socialist Movement),1468,PASOK
+GR,1,prtvtgr,2,ND (New Democracy),794,ND
+GR,1,prtvtgr,3,KKE (Communist party),48,KKE
+GR,1,prtvtgr,4,SYN (Left Wing Coalition),516,SYN
+GR,1,prtvtgr,5,DIKKI (Democratic Social Movement),1682,DIKKI
+GR,1,prtvtgr,6,Other parties,,
+GR,1,prtvtgr,7,Not applicable,,
+GR,1,prtvtgr,8,Refusal,,
+GR,1,prtvtgr,9,Don't know,,
+GR,2,prtvtagr,1,PASOK (Panhellenic Socialist Movement),1468,PASOK
+GR,2,prtvtagr,2,ND (New Democracy),794,ND
+GR,2,prtvtagr,3,KKE Communist Party),48,KKE
+GR,2,prtvtagr,4,SYN (Left Wing Coalition),516,SYN
+GR,2,prtvtagr,5,DIKKI (Democratic Social Movement),1682,DIKKI
+GR,2,prtvtagr,6,LAOS (Popular Orthodox Party),965,LAOS
+GR,2,prtvtagr,7,Other,,
+GR,2,prtvtagr,8,Not applicable,,
+GR,2,prtvtagr,9,Refusal,,
+GR,2,prtvtagr,10,Don't know,,
+GR,4,prtvtbgr,1,Panhellenic Socialist Movement – PASOK,1468,PASOK
+GR,4,prtvtbgr,2,New Democracy - ND,794,ND
+GR,4,prtvtbgr,3,Communist Party - KKE,48,KKE
+GR,4,prtvtbgr,4,Coalition of the Radical Left - SYRIZA,301,SYRIZA
+GR,4,prtvtbgr,5,Popular Orthodox Rally - LAOS,965,LAOS
+GR,4,prtvtbgr,6,Greens,378,OP
+GR,4,prtvtbgr,7,Other,,
+GR,4,prtvtbgr,8,Not applicable,,
+GR,4,prtvtbgr,9,Refusal,,
+GR,4,prtvtbgr,10,Don't know,,
+GR,5,prtvtcgr,1,The Panhellenic Socialist Movement (PASOK),1468,PASOK
+GR,5,prtvtcgr,2,New Democracy (ND),794,ND
+GR,5,prtvtcgr,3,The Communist Party of Greece (KKE),48,KKE
+GR,5,prtvtcgr,4,The Popular Orthodox Rally (LAOS),965,LAOS
+GR,5,prtvtcgr,5,The Coalition of the Radical Left (SYRIZA),301,SYRIZA
+GR,5,prtvtcgr,6,The Ecologist Greens (OP),378,OP
+GR,5,prtvtcgr,7,Null,,
+GR,5,prtvtcgr,8,No one,,
+GR,5,prtvtcgr,9,Invalid,,
+GR,5,prtvtcgr,10,Golden Dawn (Xrusi Augi),1660,LS/CA
+GR,5,prtvtcgr,11,The Liberal Alliance (FS),1130,D-FS
+GR,5,prtvtcgr,12,The Anticapitalist Left Cooperation for the Overthrow (ANTAR,95,ANT/AP
+GR,5,prtvtcgr,13,Smokers' Groups for Art and Visual Formation (KOTES),2710,1-perc
+GR,5,prtvtcgr,14,Independent Citizens' Movement (SPITHA),2710,1-perc
+GR,5,prtvtcgr,15,Not applicable,,
+GR,5,prtvtcgr,16,Refusal,,
+GR,5,prtvtcgr,17,Don't know,,
+GR,10,prtvtdgr,1,ΝΔ,794,ND
+GR,10,prtvtdgr,2,ΣΥΡΙΖΑ,301,SYRIZA
+GR,10,prtvtdgr,3,ΚΙΝ.ΑΛ.,7909,KINAL
+GR,10,prtvtdgr,4,ΚΚΕ,48,KKE
+GR,10,prtvtdgr,5,Ελληνική Λύση,7347,EL
+GR,10,prtvtdgr,6,ΜέΡΑ25,7348,MeRA
+GR,10,prtvtdgr,7,Χρυσή Αυγή,1660,LSCA
+GR,10,prtvtdgr,8,Πλεύση Ελευθερίας,9088,PE
+GR,10,prtvtdgr,9,Ένωση Κεντρώων,2510,EK
+GR,10,prtvtdgr,31,Other,,
+GR,10,prtvtdgr,66,Not applicable,,
+GR,10,prtvtdgr,77,Refusal,,
+GR,10,prtvtdgr,88,Don't know,,
+GR,10,prtvtdgr,99,No answer,,
+GR,11,prtvtdgr,1,ΝΔ,794,ND
+GR,11,prtvtdgr,2,ΣΥΡΙΖΑ,301,SYRIZA
+GR,11,prtvtdgr,3,ΚΙΝ.ΑΛ.,7909,KINAL
+GR,11,prtvtdgr,4,ΚΚΕ,48,KKE
+GR,11,prtvtdgr,5,Ελληνική Λύση,7347,EL
+GR,11,prtvtdgr,6,Σπαρτιάτες,9129,Sp
+GR,11,prtvtdgr,7,Νίκη,9126,Niki
+GR,11,prtvtdgr,8,Πλεύση Ελευθερίας,9088,PE
+GR,11,prtvtdgr,9,Ανταρσία,95,Antarsya
+GR,11,prtvtdgr,10,Νεά Αριστερά0,,
+GR,11,prtvtdgr,11,ΜέΡΑ25,7348,MeRA
+GR,11,prtvtdgr,12,ΛΑΟΣ,965,LAOS
+GR,11,prtvtdgr,13,Οικολόγοι Πράσινοι,378,OP
+GR,11,prtvtdgr,14,Δημιουργία Ξανά,1660,LSCA
+GR,11,prtvtdgr,15,Ένωση Κεντρώων,2510,EK
+GR,11,prtvtdgr,32,Invalid,,
+GR,11,prtvtdgr,33,Blank,,
+GR,11,prtvtdgr,66,Not applicable,,
+GR,11,prtvtdgr,77,Refusal,,
+GR,11,prtvtdgr,88,Don't know,,
+GR,11,prtvtdgr,99,No answer,,
+HR,4,prtvthr,1,Hrvatska demokratska zajednica (HDZ),1431,HDZ
+HR,4,prtvthr,2,Socijaldemokratska partija Hrvatske (SDP),1475,SDP
+HR,4,prtvthr,3,Hrvatska narodna stranka - Liberalni demokrati (HNS),,
+HR,4,prtvthr,4,Hrvatska seljacka stranka (HSS),72,HSS
+HR,4,prtvthr,5,Hrvatsko socijalno-liberalna stranka (HSLS),214,HSLS
+HR,4,prtvthr,6,Istarski demokratski sabor (IDS),513,IDS
+HR,4,prtvthr,7,Hrvatski demokratski savez Slavonije i Baranje (HDSSB),2347,HDSSB
+HR,4,prtvthr,8,Samostalna demokratska Srpska stranka (SDSS),2348,SDSS
+HR,4,prtvthr,9,Hrvatska stranka prava (HSP),253,HSP
+HR,4,prtvthr,10,Hrvatska stranka umirovljenika (HSU),2062,HSU
+HR,4,prtvthr,11,Other,,
+HR,4,prtvthr,12,Not applicable,,
+HR,4,prtvthr,13,Refusal,,
+HR,4,prtvthr,14,Don't know,,
+HR,4,prtvthr,15,No answer,,
+HR,5,prtvthr,1,Hrvatska demokratska zajednica (HDZ),1431,HDZ
+HR,5,prtvthr,2,Socijaldemokratska partija Hrvatske (SDP),1475,SDP
+HR,5,prtvthr,3,Hrvatska narodna stranka - Liberalni demokrati (HNS),,
+HR,5,prtvthr,4,Hrvatska seljacka stranka (HSS),72,HSS
+HR,5,prtvthr,5,Hrvatsko socijalno-liberalna stranka (HSLS),214,HSLS
+HR,5,prtvthr,6,Istarski demokratski sabor (IDS),513,IDS
+HR,5,prtvthr,7,Hrvatski demokratski savez Slavonije i Baranje (HDSSB),2347,HDSSB
+HR,5,prtvthr,8,Samostalna demokratska Srpska stranka (SDSS),2348,SDSS
+HR,5,prtvthr,9,Hrvatska stranka prava (HSP),253,HSP
+HR,5,prtvthr,10,Hrvatska stranka umirovljenika (HSU),2062,HSU
+HR,5,prtvthr,11,Other,,
+HR,5,prtvthr,12,Not applicable,,
+HR,5,prtvthr,13,Refusal,,
+HR,5,prtvthr,14,Don't know,,
+HR,5,prtvthr,15,No answer,,
+HR,10,prtvtbhr,1,HDZ - HSLS,1431,HDZ
+HR,10,prtvtbhr,2,SDP - HSS - HSU - ,8842,HSLS SPD
+HR,10,prtvtbhr,3,DP - HS -  Blok za Hrvatsku - HKS - Hrast,8981,DP
+HR,10,prtvtbhr,4,Most,4865,Most
+HR,10,prtvtbhr,5,Možemo -  Zagreb je naš - NLJ - RF - Orah,3201,ORaH
+HR,10,prtvtbhr,6,SiP - Pametno - Fokus,7336,P
+HR,10,prtvtbhr,7,Reformisti,4866,NS R
+HR,10,prtvtbhr,8,HNS,799,HNS LD
+HR,10,prtvtbhr,9,SDSS,2348,SDSS
+HR,10,prtvtbhr,10,Other,,
+HR,10,prtvtbhr,66,Not applicable,,
+HR,10,prtvtbhr,77,Refusal,,
+HR,10,prtvtbhr,88,Don't know,,
+HR,10,prtvtbhr,99,No answer,,
+HR,11,prtvtchr,1,HDZ - HSLS,1431,HDZ
+HR,11,prtvtchr,2,Restart koalicija – SDP - HSS -   HSU - SNAGA - GLAS - IDS - PGS,8842,HSLS SPD
+HR,11,prtvtchr,3,DP Miroslava Škore -  Hrvatski suverenisti -  Blok za Hrvatsku - HKS - Hrast - SU - Zelena Lista,8981,DP
+HR,11,prtvtchr,4,Most,4865,Most
+HR,11,prtvtchr,5,Možemo! - politička platforma -  Zageb je naš - NL - RF - ORAH - Za Grad,3201,ORaH
+HR,11,prtvtchr,6,SiP -  Pametno - Fokus,7336,P
+HR,11,prtvtchr,7,Narodna stranka - Reformisti - Hrvatska seljačka stranka braće Radić -  Stranka hrvatskih umirovljenika,4866,NS R
+HR,11,prtvtchr,8,HNS,799,HNS LD
+HR,11,prtvtchr,9,SDSS,2348,SDSS
+HR,11,prtvtchr,10,Other,,
+HR,11,prtvtchr,66,Not applicable,,
+HR,11,prtvtchr,77,Refusal,,
+HR,11,prtvtchr,88,Don't know,,
+HR,11,prtvtchr,99,No answer,,
+HU,1,prtvthu,1,Center Party,1779,CP
+HU,1,prtvthu,2,FYD-HDF Fed.of Young Democrats&Hungarian Dem.Forum,1697,MDF
+HU,1,prtvthu,3,ISHP-Independent Small Holders,1294,FKgP
+HU,1,prtvthu,4,HTJP-Hungarian Truth,42,Jobbik
+HU,1,prtvthu,5,HSP-Hungarian Socialist Party,1408,MSZP
+HU,1,prtvthu,6,WP-Workers Party,859,MM
+HU,1,prtvthu,7,FFD-Free Democrats,910,SzDSz
+HU,1,prtvthu,8,None of them,,
+HU,1,prtvthu,9,Not applicable,,
+HU,1,prtvthu,10,Refusal,,
+HU,1,prtvthu,11,Don't know,,
+HU,1,prtvthu,12,No answer,,
+HU,2,prtvthu,1,Center Party,1779,CP
+HU,2,prtvthu,2,FYD-HDF Fed.of Young Democrats&Hungarian Dem.Forum,1697,MDF
+HU,2,prtvthu,3,ISHP-Independent Small Holders,1294,FKgP
+HU,2,prtvthu,4,HTJP-Hungarian Truth,42,Jobbik
+HU,2,prtvthu,5,HSP-Hungarian Socialist Party,1408,MSZP
+HU,2,prtvthu,6,WP-Workers Party,859,MM
+HU,2,prtvthu,7,FFD-Free Democrats,910,SzDSz
+HU,2,prtvthu,8,None of them,,
+HU,2,prtvthu,9,Not applicable,,
+HU,2,prtvthu,10,Refusal,,
+HU,2,prtvthu,11,Don't know,,
+HU,2,prtvthu,12,No answer,,
+HU,3,prtvtahu,1,Fidesz - KDNP,1691,Fidesz
+HU,3,prtvtahu,2,MDF,1697,MDF
+HU,3,prtvtahu,3,Harmadik Út (MIÉP - Jobbik Magyarországért),42,Jobbik
+HU,3,prtvtahu,4,MSZP,1408,MSZP
+HU,3,prtvtahu,5,Munkáspárt,859,MM
+HU,3,prtvtahu,6,SZDSZ,910,SzDSz
+HU,3,prtvtahu,7,Centrumpárt,1779,CP
+HU,3,prtvtahu,8,Other party,,
+HU,3,prtvtahu,10,Not applicable,,
+HU,3,prtvtahu,11,Refusal,,
+HU,3,prtvtahu,12,Don't know,,
+HU,4,prtvtbhu,1,Fidesz - KDNP,1691,Fidesz
+HU,4,prtvtbhu,2,MDF,1697,MDF
+HU,4,prtvtbhu,3,MIÉP - Jobbik a Harmadik Út,42,Jobbik
+HU,4,prtvtbhu,4,MSZP,1408,MSZP
+HU,4,prtvtbhu,5,Munkáspárt,859,MM
+HU,4,prtvtbhu,6,SZDSZ,910,SzDSz
+HU,4,prtvtbhu,7,Centrumpárt,1779,CP
+HU,4,prtvtbhu,8,Kereszténydemokrata Párt - Keresztény Centrum Összefogás,1412,KDNP
+HU,4,prtvtbhu,9,Magyar Vidék és Polgári Párt,2721,1-perc
+HU,4,prtvtbhu,13,Not applicable,,
+HU,4,prtvtbhu,14,Refusal,,
+HU,4,prtvtbhu,15,Don't know,,
+HU,5,prtvtchu,1,Fidesz - KDNP,1691,Fidesz
+HU,5,prtvtchu,2,MDF,1697,MDF
+HU,5,prtvtchu,4,MSZP,1408,MSZP
+HU,5,prtvtchu,5,Munkaspart,859,MM
+HU,5,prtvtchu,6,SZDSZ,910,SzDSz
+HU,5,prtvtchu,7,Centrum Part,1779,CP
+HU,5,prtvtchu,9,Magyar Videk es Polgari Part,2721,1-perc
+HU,5,prtvtchu,11,Jobbik Magyarorszagert Mozgalom,42,Jobbik
+HU,5,prtvtchu,12,Magyarorszagi Szocialdemokrata Part,1726,MSzDP
+HU,5,prtvtchu,13,Lehet Mas a Politika (LMP),1650,LMP
+HU,5,prtvtchu,14,Not applicable,,
+HU,5,prtvtchu,15,Refusal,,
+HU,5,prtvtchu,16,Other party,,
+HU,5,prtvtchu,18,Don't know,,
+HU,6,prtvtdhu,1,Centrum Párt (Centrum Összefogás Magyarországért),1779,CP
+HU,6,prtvtdhu,2,CM (Civil Mozgalom),2721,1-perc
+HU,6,prtvtdhu,3,Fidesz - KDNP (Fidesz – Magyar Polgári Szövetség Keresztényd,1691,Fidesz
+HU,6,prtvtdhu,4,Jobbik (Jobbik Magyarországért Mozgalom),42,Jobbik
+HU,6,prtvtdhu,5,LMP (Lehet Más A Politika),1650,LMP
+HU,6,prtvtdhu,6,MDF (Magyar Demokrata Fórum),1697,MDF
+HU,6,prtvtdhu,7,MIÉP (Magyar Igazság És Élet Pártja),1597,MIEP
+HU,6,prtvtdhu,8,MSZP (Magyar Szocialista Párt),1408,MSZP
+HU,6,prtvtdhu,9,MSZDP (Magyar Szociáldemokrata Párt),1726,MSzDP
+HU,6,prtvtdhu,10,Munkáspárt (Magyar Kommunista Munkáspárt),859,MM
+HU,6,prtvtdhu,13,SZDSZ (Szabad Demokraták Szövetsége - A Magyar Liberális Pár,910,SzDSz
+HU,6,prtvtdhu,14,Other,,
+HU,6,prtvtdhu,15,Not applicable,,
+HU,6,prtvtdhu,16,Refusal,,
+HU,6,prtvtdhu,17,Don't know,,
+HU,7,prtvtehu,1,Fidesz - KDNP (Fidesz – Magyar Polgári Szövetség Keresztényd,1691,Fidesz
+HU,7,prtvtehu,2,Jobbik (Jobbik Magyarországért Mozgalom),42,Jobbik
+HU,7,prtvtehu,3,LMP (Lehet Más A Politika),1650,LMP
+HU,7,prtvtehu,4,MSZP-Együtt-DK-PM-MLP (Kormányváltók),1408,MSZP
+HU,7,prtvtehu,5,Munkáspárt (Magyar Kommunista Munkáspárt),859,MM
+HU,7,prtvtehu,6,Other,,
+HU,7,prtvtehu,7,Not applicable,,
+HU,7,prtvtehu,8,Refusal,,
+HU,7,prtvtehu,9,Don't know,,
+HU,8,prtvtehu,1,Fidesz - KDNP (Fidesz – Magyar Polgári Szövetség Keresztényd,1691,Fidesz
+HU,8,prtvtehu,2,Jobbik (Jobbik Magyarországért Mozgalom),42,Jobbik
+HU,8,prtvtehu,3,LMP (Lehet Más A Politika),1650,LMP
+HU,8,prtvtehu,4,MSZP-Együtt-DK-PM-MLP (Kormányváltók),1408,MSZP
+HU,8,prtvtehu,5,Munkáspárt (Magyar Kommunista Munkáspárt),859,MM
+HU,8,prtvtehu,6,Other,,
+HU,8,prtvtehu,7,Not applicable,,
+HU,8,prtvtehu,8,Refusal,,
+HU,8,prtvtehu,9,Don't know,,
+HU,9,prtvtfhu,1,DK (Demokratikus Koalíció),469,DK
+HU,9,prtvtfhu,2,Együtt2014 Mozgalom,2458,Egyutt
+HU,9,prtvtfhu,3,Fidesz (Fidesz Magyar Polgári Párt),1691,Fidesz
+HU,9,prtvtfhu,4,Jobbik (Jobbik Magyarországért Mozgalom),42,Jobbik
+HU,9,prtvtfhu,5,KDNP (Kereszténydemokrata Néppárt),1412,KDNP
+HU,9,prtvtfhu,6,LMP (Lehet Más A Politika),1650,LMP
+HU,9,prtvtfhu,7,MSZP (Magyar Szocialista Párt),1408,MSZP
+HU,9,prtvtfhu,8,Munkáspárt (Magyar Kommunista Munkáspárt),859,MM
+HU,9,prtvtfhu,9,Momentum Mozgalom,8249,MM
+HU,9,prtvtfhu,10,Párbeszéd (Párbeszéd Magyarországért Párt),3115,PM
+HU,9,prtvtfhu,11,MKKP (Magyar Kétfarkú Kutya Párt),6129,MKKP
+HU,10,prtvtghu,1,DK (Demokratikus Koalíció),469,DK
+HU,10,prtvtghu,2,Együtt2014 Mozgalom,2458,Egyutt
+HU,10,prtvtghu,3,Fidesz (Fidesz Magyar Polgári Párt),1691,Fidesz
+HU,10,prtvtghu,4,Jobbik (Jobbik Magyarországért Mozgalom),42,Jobbik
+HU,10,prtvtghu,5,KDNP (Kereszténydemokrata Néppárt),1412,KDNP
+HU,10,prtvtghu,6,LMP (Lehet Más A Politika),1650,LMP
+HU,10,prtvtghu,7,MSZP (Magyar Szocialista Párt),1408,MSZP
+HU,10,prtvtghu,8,Munkáspárt (Magyar Kommunista Munkáspárt),859,MM
+HU,10,prtvtghu,9,Momentum Mozgalom,8249,MM
+HU,10,prtvtghu,10,MKKP (Magyar Kétfarkú Kutya Párt),6129,MKKP
+HU,10,prtvtghu,55,Other,,
+HU,10,prtvtghu,66,Not applicable,,
+HU,10,prtvtghu,77,Refusal,,
+HU,10,prtvtghu,88,Don't know,,
+HU,10,prtvtghu,99,No answer,,
+HU,11,prtvthhu,1,Ellenzéki Összefogás (DK-JOBBIK-LMP-MOMENTUM-MSZP-LMP-PÁRBESZÉD),469,DK
+HU,11,prtvthhu,2,NÉP (Normális Élet Pártja),2458,Egyutt
+HU,11,prtvthhu,3,MKKP (Magyar Kétfarkú Kutya Párt),6129,MKKP
+HU,11,prtvthhu,4,Momentum Mozgalom,8249,MM
+HU,11,prtvthhu,5,Mi Hazánk,7349,MHM
+HU,11,prtvthhu,6,FIDESZ-KDNP (Fidesz Magyar Polgári Szövetség-Kereszténydemokrata Néppárt),1691,Fidesz KDNP
+HU,11,prtvthhu,55,Other,,
+HU,11,prtvthhu,66,Not applicable,,
+HU,11,prtvthhu,77,Refusal,,
+HU,11,prtvthhu,88,Don't know,,
+HU,11,prtvthhu,99,No answer,,
+IE,1,prtvtie,1,Fianna Fail,1055,FF
+IE,1,prtvtie,2,Fine Gael,1288,FG
+IE,1,prtvtie,3,Labour,562,Lab
+IE,1,prtvtie,4,Progressive Democrats,924,PD
+IE,1,prtvtie,5,Green Party,1775,Greens
+IE,1,prtvtie,6,Sinn Fein,4,SF
+IE,1,prtvtie,7,Independent,,
+IE,1,prtvtie,8,Other,,
+IE,1,prtvtie,9,Not applicable,,
+IE,1,prtvtie,10,Refusal,,
+IE,1,prtvtie,11,Don't know,,
+IE,1,prtvtie,12,No answer,,
+IE,2,prtvtie,1,Fianna Fail,1055,FF
+IE,2,prtvtie,2,Fine Gael,1288,FG
+IE,2,prtvtie,3,Labour,562,Lab
+IE,2,prtvtie,4,Progressive Democrats,924,PD
+IE,2,prtvtie,5,Green Party,1775,Greens
+IE,2,prtvtie,6,Sinn Fein,4,SF
+IE,2,prtvtie,7,Independent,,
+IE,2,prtvtie,8,Other,,
+IE,2,prtvtie,9,Not applicable,,
+IE,2,prtvtie,10,Refusal,,
+IE,2,prtvtie,11,Don't know,,
+IE,2,prtvtie,12,No answer,,
+IE,3,prtvtie,1,Fianna Fail,1055,FF
+IE,3,prtvtie,2,Fine Gael,1288,FG
+IE,3,prtvtie,3,Labour,562,Lab
+IE,3,prtvtie,4,Progressive Democrats,924,PD
+IE,3,prtvtie,5,Green Party,1775,Greens
+IE,3,prtvtie,6,Sinn Fein,4,SF
+IE,3,prtvtie,7,Independent,,
+IE,3,prtvtie,8,Other,,
+IE,3,prtvtie,9,Not applicable,,
+IE,3,prtvtie,10,Refusal,,
+IE,3,prtvtie,11,Don't know,,
+IE,3,prtvtie,12,No answer,,
+IE,4,prtvtie,1,Fianna Fail,1055,FF
+IE,4,prtvtie,2,Fine Gael,1288,FG
+IE,4,prtvtie,3,Labour,562,Lab
+IE,4,prtvtie,4,Progressive Democrats,924,PD
+IE,4,prtvtie,5,Green Party,1775,Greens
+IE,4,prtvtie,6,Sinn Fein,4,SF
+IE,4,prtvtie,7,Independent,,
+IE,4,prtvtie,8,Other,,
+IE,4,prtvtie,9,Not applicable,,
+IE,4,prtvtie,10,Refusal,,
+IE,4,prtvtie,11,Don't know,,
+IE,5,prtvtaie,1,Fianna Fáil,1055,FF
+IE,5,prtvtaie,2,Fine Gael,1288,FG
+IE,5,prtvtaie,3,Green Party,1775,Greens
+IE,5,prtvtaie,4,Independent,,
+IE,5,prtvtaie,5,Labour,562,Lab
+IE,5,prtvtaie,6,People Before Profit,242,PBPA
+IE,5,prtvtaie,7,Sinn Féin,4,SF
+IE,5,prtvtaie,8,Socialist Party,2737,1-perc
+IE,5,prtvtaie,9,United Left Alliance,1978,ULA
+IE,5,prtvtaie,10,Other,,
+IE,5,prtvtaie,11,Not applicable,,
+IE,5,prtvtaie,12,Refusal,,
+IE,5,prtvtaie,13,Don't know,,
+IE,6,prtvtaie,1,Fianna Fáil,1055,FF
+IE,6,prtvtaie,2,Fine Gael,1288,FG
+IE,6,prtvtaie,3,Green Party,1775,Greens
+IE,6,prtvtaie,4,Independent,,
+IE,6,prtvtaie,5,Labour,562,Lab
+IE,6,prtvtaie,6,People Before Profit,242,PBPA
+IE,6,prtvtaie,7,Sinn Féin,4,SF
+IE,6,prtvtaie,8,Socialist Party,2737,1-perc
+IE,6,prtvtaie,10,Other,,
+IE,6,prtvtaie,11,Not applicable,,
+IE,6,prtvtaie,12,Refusal,,
+IE,6,prtvtaie,13,Don't know,,
+IE,7,prtvtaie,1,Fianna Fáil,1055,FF
+IE,7,prtvtaie,2,Fine Gael,1288,FG
+IE,7,prtvtaie,3,Green Party,1775,Greens
+IE,7,prtvtaie,4,Independent,,
+IE,7,prtvtaie,5,Labour,562,Lab
+IE,7,prtvtaie,6,People Before Profit,242,PBPA
+IE,7,prtvtaie,7,Sinn Féin,4,SF
+IE,7,prtvtaie,8,Socialist Party,2737,1-perc
+IE,7,prtvtaie,9,United Left Alliance,1978,ULA
+IE,7,prtvtaie,10,Other,,
+IE,7,prtvtaie,11,Not applicable,,
+IE,7,prtvtaie,12,Refusal,,
+IE,7,prtvtaie,13,Don't know,,
+IE,8,prtvtbie,1,Anti-Austerity Alliance - People Before Profit,8242,AAA S
+IE,8,prtvtbie,2,Fianna Fáil,1055,FF
+IE,8,prtvtbie,3,Fine Gael,1288,FG
+IE,8,prtvtbie,4,Green Party,1775,Greens
+IE,8,prtvtbie,5,Independents,,
+IE,8,prtvtbie,6,Labour,562,Lab
+IE,8,prtvtbie,7,Sinn Féin,4,SF
+IE,8,prtvtbie,8,Social Democrats,4870,DS
+IE,8,prtvtbie,9,Socialist Party - United Left Alliance,1448,SP
+IE,9,prtvtcie,1,Anti-Austerity Alliance - People Before Profit,8242,AAA S
+IE,9,prtvtcie,2,Fianna Fáil,1055,FF
+IE,9,prtvtcie,3,Fine Gael,1288,FG
+IE,9,prtvtcie,4,Green Party,1775,Greens
+IE,9,prtvtcie,5,Independent,,
+IE,9,prtvtcie,6,Labour,562,Lab
+IE,9,prtvtcie,7,Sinn Féin,4,SF
+IE,9,prtvtcie,8,Social Democrats,4870,DS
+IE,9,prtvtcie,9,Socialist Party - United Left Alliance,1448,SP
+IE,10,prtvtdie,1,Fianna Fáil,1055,FF
+IE,10,prtvtdie,2,Fine Gael,1288,FG
+IE,10,prtvtdie,3,Labour,562,Lab
+IE,10,prtvtdie,4,Sinn Féin,4,SF
+IE,10,prtvtdie,5,Independent,,
+IE,10,prtvtdie,6,Green Party,1775,Greens
+IE,10,prtvtdie,7,Socialist Party - United Left Alliance,1448,SP
+IE,10,prtvtdie,8,Solidarity/People Before Profit (Solidarity/PBP),8241,S PBP
+IE,10,prtvtdie,9,RENUA Ireland,4869,RI
+IE,10,prtvtdie,10,Aontu,8642,A
+IE,10,prtvtdie,11,Independents4Change,8181,IC
+IE,10,prtvtdie,12,Social Democrats,4870,DS
+IE,10,prtvtdie,13,Workers' Party,208,WP
+IE,10,prtvtdie,14,Other,,
+IE,10,prtvtdie,66,Not applicable,,
+IE,10,prtvtdie,77,Refusal,,
+IE,10,prtvtdie,88,Don't know,,
+IE,10,prtvtdie,99,No answer,,
+IE,11,prtvteie,1,Fianna Fáil,1055,FF
+IE,11,prtvteie,2,Fine Gael,1288,FG
+IE,11,prtvteie,3,Labour,562,Lab
+IE,11,prtvteie,4,Sinn Féin,4,SF
+IE,11,prtvteie,5,Independent,,
+IE,11,prtvteie,6,Green Party,1775,Greens
+IE,11,prtvteie,7,Socialist Party - United Left Alliance,1448,SP
+IE,11,prtvteie,8,Solidarity/People Before Profit (Solidarity/PBP),8241,S PBP
+IE,11,prtvteie,9,RENUA Ireland,4869,RI
+IE,11,prtvteie,10,Aontu,8642,A
+IE,11,prtvteie,11,Social Democrats,4870,DS
+IE,11,prtvteie,12,Other,,
+IE,11,prtvteie,66,Not applicable,,
+IE,11,prtvteie,77,Refusal,,
+IE,11,prtvteie,88,Don't know,,
+IE,11,prtvteie,99,No answer,,
+IL,1,prtvtil,1,Israel ahat,1314,YA
+IL,1,prtvtil,2,Likud,1036,L
+IL,1,prtvtil,3,Shase,455,SHAS
+IL,1,prtvtil,4,Meretz,3131,Meretz
+IL,1,prtvtil,5,Mafdal,1447,Mafdal
+IL,1,prtvtil,6,Yahadut-hatora - Agudat-Isarel - Degel-hatora,1075,YH
+IL,1,prtvtil,7,Am ehad,640,AE
+IL,1,prtvtil,8,Shinuy,557,Shinui
+IL,1,prtvtil,9,Haehud haleumi,953,HH
+IL,1,prtvtil,10,The center party,1061,MiHa/CP
+IL,1,prtvtil,11,Israel baliya,1053,YB
+IL,1,prtvtil,12,Israel byteno,235,YB
+IL,1,prtvtil,13,Hadereh hashlishit,729,HH
+IL,1,prtvtil,14,Pnina Rozenblum,3190,Tnufa
+IL,1,prtvtil,15,Tzomet,745,Tzomet
+IL,1,prtvtil,16,Gimlaim,1648,Dor/Gil
+IL,1,prtvtil,17,Hadash,421,Hadash
+IL,1,prtvtil,18,Balad,1663,Balad
+IL,1,prtvtil,19,Hatnua Harabit Hameauhedet,1337,Raam
+IL,1,prtvtil,20,Haravi Hahadash,2739,unknown
+IL,1,prtvtil,21,Other party,,
+IL,1,prtvtil,22,White Ballot,3037,tech
+IL,1,prtvtil,23,Not applicable,,
+IL,1,prtvtil,24,Refusal,,
+IL,1,prtvtil,25,Don't know,,
+IL,1,prtvtil,26,No answer,,
+IL,4,prtvtail,1,HaAvoda- the Israeli Labor Party,1436,Labor
+IL,4,prtvtail,2,Likud,1036,L
+IL,4,prtvtail,3,Kadima,484,Kadima
+IL,4,prtvtail,4,Shas,455,SHAS
+IL,4,prtvtail,5,Meretz,3131,Meretz
+IL,4,prtvtail,6,National Religious Party,1447,Mafdal
+IL,4,prtvtail,7,United Torah Judaism,1075,YH
+IL,4,prtvtail,8,Pensioners of Israel to the Knesset,1648,Dor/Gil
+IL,4,prtvtail,9,Yisrael Beiteinu,235,YB
+IL,4,prtvtail,10,Hadash,421,Hadash
+IL,4,prtvtail,11,Balad,1663,Balad
+IL,4,prtvtail,12,Ra'am- Ta'al,1047,RT
+IL,4,prtvtail,14,Shinui,557,Shinui
+IL,4,prtvtail,15,Ale Yarok,3129,AlYa
+IL,4,prtvtail,16,HaYerukim,3700,HY
+IL,4,prtvtail,17,Other,,
+IL,4,prtvtail,18,blank ballot,3037,tech
+IL,4,prtvtail,20,Not applicable,,
+IL,4,prtvtail,21,Refusal,,
+IL,4,prtvtail,23,No answer,,
+IL,5,prtvtbil,1,Mifleget Ha' Avoda,1436,Labor
+IL,5,prtvtbil,2,Ha' Likud,1036,L
+IL,5,prtvtbil,3,Kadima,484,Kadima
+IL,5,prtvtbil,4,Shas,455,SHAS
+IL,5,prtvtbil,5,Meretz,3131,Meretz
+IL,5,prtvtbil,6,The Jewish House,1447,Mafdal
+IL,5,prtvtbil,7,Ya'Hadut Ha'Tora,1075,YH
+IL,5,prtvtbil,8,Gil- Gimlaey Israeli la' Knesset,1648,Dor/Gil
+IL,5,prtvtbil,9,Israel Beiteinu,235,YB
+IL,5,prtvtbil,10,Ha'ihud HaLeumi,953,HH
+IL,5,prtvtbil,11,HaTnu`a HaYeruqa,2740,1-perc
+IL,5,prtvtbil,12,Ale Yarok,3129,AlYa
+IL,5,prtvtbil,13,HaYerukim,3700,HY
+IL,5,prtvtbil,14,Hadash,421,Hadash
+IL,5,prtvtbil,15,Balad,1663,Balad
+IL,5,prtvtbil,16,Ra'am- Ta'al,1047,RT
+IL,5,prtvtbil,17,Other,,
+IL,5,prtvtbil,18,A white ballot (empty ballot note),3037,tech
+IL,5,prtvtbil,19,Did not vote,3037,tech
+IL,5,prtvtbil,20,Not applicable,,
+IL,5,prtvtbil,21,Refusal,,
+IL,5,prtvtbil,22,Don't know,,
+IL,5,prtvtbil,23,No answer,,
+IL,6,prtvtbil,1,Mifleget Ha' Avoda,1436,Labor
+IL,6,prtvtbil,2,Ha' Likud,1036,L
+IL,6,prtvtbil,3,Kadima,484,Kadima
+IL,6,prtvtbil,4,Shas,455,SHAS
+IL,6,prtvtbil,5,Meretz,3131,Meretz
+IL,6,prtvtbil,6,The Jewish House,1447,Mafdal
+IL,6,prtvtbil,7,Ya'Hadut Ha'Tora,1075,YH
+IL,6,prtvtbil,8,Gil- Gimlaey Israeli la' Knesset,1648,Dor/Gil
+IL,6,prtvtbil,9,Israel Beiteinu,235,YB
+IL,6,prtvtbil,10,Ha'ihud HaLeumi,953,HH
+IL,6,prtvtbil,11,HaTnu`a HaYeruqa,2740,1-perc
+IL,6,prtvtbil,12,Ale Yarok,3129,AlYa
+IL,6,prtvtbil,13,HaYerukim,3700,HY
+IL,6,prtvtbil,14,Hadash,421,Hadash
+IL,6,prtvtbil,15,Balad,1663,Balad
+IL,6,prtvtbil,16,Ra'am- Ta'al,1047,RT
+IL,6,prtvtbil,17,Other,,
+IL,6,prtvtbil,18,A white ballot (empty ballot note),3037,tech
+IL,6,prtvtbil,20,Not applicable,,
+IL,6,prtvtbil,21,Refusal,,
+IL,6,prtvtbil,22,Don't know,,
+IL,7,prtvtcil,1,HaMahane HaTzioni,3955,ally
+IL,7,prtvtcil,2,HaLikud,1036,L
+IL,7,prtvtcil,3,Yisrael Beiteinu,235,YB
+IL,7,prtvtcil,4,Shas,455,SHAS
+IL,7,prtvtcil,5,Meretz,3131,Meretz
+IL,7,prtvtcil,6,HaBayit HaYehudi,3677,HH
+IL,7,prtvtcil,7,Yahadut HaTora,1075,YH
+IL,7,prtvtcil,8,Yesh Atid,3128,Yesh
+IL,7,prtvtcil,9,Kulanu,3273,Kulanu
+IL,7,prtvtcil,10,Yachad,3274,Yachad
+IL,7,prtvtcil,11,HaReshima HaMeshutefet,1337,Raam
+IL,7,prtvtcil,12,HaReshima HaArvit,1337,Raam
+IL,7,prtvtcil,13,Ale Yarok,3129,AlYa
+IL,7,prtvtcil,14,Other,,
+IL,7,prtvtcil,15,White ballot,3037,tech
+IL,7,prtvtcil,16,Not applicable,,
+IL,7,prtvtcil,17,Refusal,,
+IL,8,prtvtcil,1,HaMahane HaTzioni,3955,ally
+IL,8,prtvtcil,2,HaLikud,1036,L
+IL,8,prtvtcil,3,Yisrael Beiteinu,235,YB
+IL,8,prtvtcil,4,Shas,455,SHAS
+IL,8,prtvtcil,5,Meretz,3131,Meretz
+IL,8,prtvtcil,6,HaBayit HaYehudi,3677,HH
+IL,8,prtvtcil,7,Yahadut HaTora,1075,YH
+IL,8,prtvtcil,8,Yesh Atid,3128,Yesh
+IL,8,prtvtcil,9,Kulanu,3273,Kulanu
+IL,8,prtvtcil,10,Yachad,3274,Yachad
+IL,8,prtvtcil,11,HaReshima HaMeshutefet,1337,Raam
+IL,8,prtvtcil,12,HaReshima HaArvit,1337,Raam
+IL,8,prtvtcil,13,Ale Yarok,3129,AlYa
+IL,8,prtvtcil,14,Other,,
+IL,8,prtvtcil,15,White ballot,3037,tech
+IL,8,prtvtcil,16,Not applicable,,
+IL,8,prtvtcil,17,Refusal,,
+IS,2,prtvtis,1,Progressive Party,964,F
+IS,2,prtvtis,2,Liberal Party,1224,Ff
+IS,2,prtvtis,3,Social Democratic Alliance,1396,Sam
+IS,2,prtvtis,4,Independence Party,363,Sj
+IS,2,prtvtis,5,The Left Green Movement,457,Graen
+IS,2,prtvtis,6,Blank vote,3033,tech
+IS,2,prtvtis,7,Other parties,1844,etc
+IS,2,prtvtis,8,Not applicable,,
+IS,2,prtvtis,9,Refusal,,
+IS,2,prtvtis,10,Don't know,,
+IS,2,prtvtis,11,No answer,,
+IS,6,prtvtais,1,Samfylkinguna,1396,Sam
+IS,6,prtvtais,2,Framsóknarflokkinn,964,F
+IS,6,prtvtais,3,Sjálfstæðisflokkinn,363,Sj
+IS,6,prtvtais,4,Vinstri hreyfinguna-Grænt framboð,457,Graen
+IS,6,prtvtais,5,Frjálslynda flokkinn,1224,Ff
+IS,6,prtvtais,6,Borgarahreyfinguna,224,B
+IS,6,prtvtais,8,Skilaði auðu/ógildu,3033,tech
+IS,6,prtvtais,9,Not applicable,,
+IS,6,prtvtais,10,Refusal,,
+IS,6,prtvtais,11,Don't know,,
+IS,6,prtvtais,12,No answer,,
+IS,8,prtvtbis,1,Bjarta framtíð,2517,BF
+IS,8,prtvtbis,2,Framsóknarflokkinn,964,F
+IS,8,prtvtbis,3,Sjálfstæðisflokkinn,363,Sj
+IS,8,prtvtbis,4,Flokk fólksins,5852,FlF
+IS,8,prtvtbis,5,Húmanistaflokkinn,,
+IS,8,prtvtbis,6,Flokk heimilanna,2519,FH
+IS,8,prtvtbis,7,Alþýðufylkinguna,,
+IS,8,prtvtbis,8,Samfylkinguna,1396,Sam
+IS,8,prtvtbis,9,Dögun,2518,Dawn
+IS,8,prtvtbis,10,Vinstri hreyfinguna - grænt framboð,457,Graen
+IS,8,prtvtbis,11,Pírata,2048,Pi
+IS,8,prtvtbis,12,Viðreisn,5454,V
+IS,10,prtvteis,1,Alþýðufylkinguna0,,
+IS,10,prtvteis,2,Bjarta framtíð,2517,BF
+IS,10,prtvteis,3,Dögun,2518,Dawn
+IS,10,prtvteis,4,Flokk fólksins,5852,FlF
+IS,10,prtvteis,5,Framsóknarflokkinn,964,F
+IS,10,prtvteis,6,Miðflokkinn,7565,CP
+IS,10,prtvteis,7,Pírata,2048,Pi
+IS,10,prtvteis,8,Samfylkinguna,1396,Sam
+IS,10,prtvteis,9,Sjálfstæðisflokkinn,363,Sj
+IS,10,prtvteis,10,Viðreisn,5454,V
+IS,10,prtvteis,11,Vinstri hreyfinguna - grænt framboð,457,Graen
+IS,10,prtvteis,13,Sósíalistaflokkurinn,9004,SFI
+IS,10,prtvteis,14,Frjálslynda lýðræðisflokkinn0,,
+IS,10,prtvteis,15,Ábyrga framtíð0,,
+IS,10,prtvteis,55,Blank vote,,
+IS,10,prtvteis,66,Not applicable,,
+IS,10,prtvteis,77,Refusal,,
+IS,10,prtvteis,88,Don't know,,
+IS,10,prtvteis,99,No answer,,
+IS,11,prtvteis,1,Ábyrga framtíð0,,
+IS,11,prtvteis,2,Flokk fólksins,5852,FlF
+IS,11,prtvteis,3,Framsóknarflokkinn,964,F
+IS,11,prtvteis,4,Frjálslynda lýðræðisflokkinn0,,
+IS,11,prtvteis,5,Miðflokkinn0,,
+IS,11,prtvteis,6,Pírata,2048,Pi
+IS,11,prtvteis,7,Samfylkinguna,1396,Sam
+IS,11,prtvteis,8,Sjálfstæðisflokkinn0,,
+IS,11,prtvteis,9,Sjálfstæðisflokkinn,363,Sj
+IS,11,prtvteis,10,Viðreisn,5454,V
+IS,11,prtvteis,11,Vinstri hreyfinguna - grænt framboð,457,Graen
+IT,1,prtvtit,1,Democratici di Sinistra,8054,PDS
+IT,1,prtvtit,2,La Margherita,279,DL — M
+IT,1,prtvtit,3,Comunisti Italiani,1635,PdCI
+IT,1,prtvtit,4,Verdi e Sdi (Girasole),1782,Giras
+IT,1,prtvtit,6,Rifondazione Comunista,1404,PRC
+IT,1,prtvtit,7,Rifondazione Comunista,1404,PRC
+IT,1,prtvtit,8,Forza Italia,1626,FI
+IT,1,prtvtit,9,Alleanza Nazionale,1696,MSI
+IT,1,prtvtit,10,CCD-CDU (Biancofiore),962,CCD/CDU
+IT,1,prtvtit,11,Lega Nord,1221,LN
+IT,1,prtvtit,12,Nuovo PSI,888,NPSI
+IT,1,prtvtit,13,Lista Di Pietro,768,IdV
+IT,1,prtvtit,14,Democrazia Europea,1327,DE
+IT,1,prtvtit,15,Pannella-Bonino,2134,LB
+IT,1,prtvtit,16,Fiamma Tricolore,1101,MSFT
+IT,1,prtvtit,18,Not applicable,,
+IT,1,prtvtit,19,Refusal,,
+IT,1,prtvtit,20,Don t know,,
+IT,2,prtvtait,1,Democratici di sinistra,8054,DS
+IT,2,prtvtait,2,La Margherita,279,DL-M
+IT,2,prtvtait,3,Comunisti Italiani,1635,PdCI
+IT,2,prtvtait,4,Verdi e SDI (Girasole),1782,Giras
+IT,2,prtvtait,5,SVP (Sudtirol Volkspartei - Partito Popolare Sudtirolese),1369,SVP
+IT,2,prtvtait,6,Rifondazione Comunista,1404,PRC
+IT,2,prtvtait,7,Forza Italia,1626,FI
+IT,2,prtvtait,8,Alleanza Nazionale,1696,AN
+IT,2,prtvtait,9,CCD-CDU,962,CCD/CDU
+IT,2,prtvtait,10,Lega Nord,1221,LN
+IT,2,prtvtait,11,Nuovo PSI,888,NPSI
+IT,2,prtvtait,12,Lista di Pietro,768,IdV
+IT,2,prtvtait,13,Democrazia Europea,1327,DE
+IT,2,prtvtait,14,Pannella-Bonino,2134,LB
+IT,2,prtvtait,15,Fiamma Tricolore,1101,MSFT
+IT,2,prtvtait,16,Other,,
+IT,2,prtvtait,17,Scheda bianca,,
+IT,2,prtvtait,18,Ulivo,1737,Ulivo
+IT,2,prtvtait,19,Ha votato solo al maggioritario,3038,tech
+IT,2,prtvtait,20,Not applicable,,
+IT,2,prtvtait,21,Refusal,,
+IT,2,prtvtait,22,Don't know,,
+IT,6,prtvtbit,1,Partido Democratico (PD),802,PD
+IT,6,prtvtbit,2,Sinistra Ecologia e Libertà (SEL),1212,SI
+IT,6,prtvtbit,3,Rivoluzione Civile (Ingroia),2277,RC
+IT,6,prtvtbit,4,Movimento 5 Stelle,2046,M5S
+IT,6,prtvtbit,5,Scelta Civica (con Monti),2281,SC
+IT,6,prtvtbit,6,UDC,201,UdC
+IT,6,prtvtbit,7,FLI,1179,FLI
+IT,6,prtvtbit,8,Popolo delle Libertà (PDL),365,IPdL
+IT,6,prtvtbit,9,Lega Nord,1221,LN
+IT,6,prtvtbit,10,Fratelli d'Italia,2280,FdI
+IT,6,prtvtbit,11,Radicali Italiani (Amnistia giustizia e libertà),259,RI
+IT,6,prtvtbit,12,FARE - Giannino,2279,FiD
+IT,6,prtvtbit,13,La destra,2415,LD
+IT,6,prtvtbit,14,Altro,,
+IT,6,prtvtbit,15,Not applicable,,
+IT,6,prtvtbit,16,Refusal,,
+IT,6,prtvtbit,17,Don't know,,
+IT,6,prtvtbit,18,No answer,,
+IT,8,prtvtbit,1,Partido Democratico (PD),802,PD
+IT,8,prtvtbit,2,Sinistra Ecologia e Libertà (SEL),1212,SI
+IT,8,prtvtbit,3,Rivoluzione Civile (Ingroia),2277,RC
+IT,8,prtvtbit,4,Movimento 5 Stelle,2046,M5S
+IT,8,prtvtbit,5,Scelta Civica (con Monti),2281,SC
+IT,8,prtvtbit,6,UDC,201,UdC
+IT,8,prtvtbit,7,FLI,1179,FLI
+IT,8,prtvtbit,8,Popolo delle Libertà (PDL),365,IPdL
+IT,8,prtvtbit,9,Lega Nord,1221,LN
+IT,8,prtvtbit,10,Fratelli d'Italia,2280,FdI
+IT,8,prtvtbit,11,Radicali Italiani (Amnistia giustizia e libertà),259,RI
+IT,8,prtvtbit,12,FARE - Giannino,2279,FiD
+IT,8,prtvtbit,13,La destra,2415,LD
+IT,9,prtvtcit,1,Partido Democratico (PD),802,PD
+IT,9,prtvtcit,2,#¿NOMBRE?,6155,E
+IT,9,prtvtcit,3,Italia Europa Insieme,7671,IEI
+IT,9,prtvtcit,4,Civia Popolare Lorenzin,7670,CP
+IT,9,prtvtcit,5,SVP-PATT,3956,SVPPATT
+IT,9,prtvtcit,6,Liberi e Uguali,8246,LeU
+IT,9,prtvtcit,7,Movimento 5 Stelle,2046,M5S
+IT,9,prtvtcit,8,Forza Italia,1626,FI
+IT,9,prtvtcit,9,Lega Nord,1221,LN
+IT,9,prtvtcit,10,Fratelli d'Italia,2280,FdI
+IT,9,prtvtcit,11,Noi con l'Italia - UDC,6158,NcI
+IT,9,prtvtcit,12,Potere al popolo,8247,PaP
+IT,9,prtvtcit,13,Casapound Italia,8244,CPI
+IT,10,prtvtcit,1,Movimento 5 Stelle,2046,M5S
+IT,10,prtvtcit,2,Partido Democratico (PD),802,PD
+IT,10,prtvtcit,3,Lega Nord,1221,LN
+IT,10,prtvtcit,4,Forza Italia,1626,FI
+IT,10,prtvtcit,5,Fratelli d'Italia,2280,FdI
+IT,10,prtvtcit,6,Liberi e Uguali,8246,LeU
+IT,10,prtvtcit,7,Piu Europa,6155,E
+IT,10,prtvtcit,8,Noi con l'Italia - UDC,6158,NcI
+IT,10,prtvtcit,9,Potere al popolo,8247,PaP
+IT,10,prtvtcit,10,Casapound Italia,8244,CPI
+IT,10,prtvtcit,11,Italia Europa Insieme,7671,IEI
+IT,10,prtvtcit,12,Il popolo della famiglia0,,
+IT,10,prtvtcit,13,Civia Popolare Lorenzin,7670,CP
+IT,10,prtvtcit,14,SVP-PATT,3956,SVPPATT
+IT,11,prtvteit,1,Fratelli d'Italia,2280,FdI
+IT,11,prtvteit,2,Partido Democratico (PD),802,PD
+IT,11,prtvteit,3,Movimento 5 Stelle,2046,M5S
+IT,11,prtvteit,4,Lega Nord,1221,LN
+IT,11,prtvteit,5,Forza Italia,1626,FI
+IT,11,prtvteit,6,Terzo Polo (Azione-Italia Viva)0,,
+IT,11,prtvteit,7,Alleanza Verdi e Sinistra0,,
+IT,11,prtvteit,8,Piu Europa,6155,E
+IT,11,prtvteit,9,Italexit,9081,Italexit
+IT,11,prtvteit,10,Unione Popolare0,,
+IT,11,prtvteit,11,Italia Sovrana e Popolare,9127,ISP
+IT,11,prtvteit,31,Altro,,
+IT,11,prtvteit,66,Not applicable,,
+IT,11,prtvteit,77,Refusal,,
+IT,11,prtvteit,88,Don't know,,
+IT,11,prtvteit,99,No answer,,
+LT,5,prtvlt1,1,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,5,prtvlt1,2,Union of Russians of Lithuania (LRS),168,LRS
+LT,5,prtvlt1,3,Party 'Front' (Frontas),1250,F/SLF
+LT,5,prtvlt1,4,Lithuanian Centre Party (LCP),5455,LCP
+LT,5,prtvlt1,5,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,5,prtvlt1,6,New Union (Social Liberals) (NS),1800,NS
+LT,5,prtvlt1,7,Party of Civic Democracy (PDP),105,PDP
+LT,5,prtvlt1,8,Electoral Action of Poles in Lithuania (LLRA),556,LLRA
+LT,5,prtvlt1,9,National Resurrection Party (TPP),347,TPP
+LT,5,prtvlt1,10,The Coalition Labour Party + Youth,8279,KDJ
+LT,5,prtvlt1,11,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,5,prtvlt1,12,Lithuanian Peasant Popular Union (LVLS),1490,LVLS
+LT,5,prtvlt1,13,Party Order and Justice (TT),237,TT
+LT,5,prtvlt1,14,Liberal and Centre Union (LiCS),1193,LiCS
+LT,5,prtvlt1,15,Party 'Young Lithuania' (JL),1026,JL
+LT,5,prtvlt1,16,Lithuanian Social Democratic Union (LSDS),8258,LSDS
+LT,6,prtvalt1,1,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,6,prtvalt1,3,Labour Party (DP),102,DP
+LT,6,prtvalt1,5,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,6,prtvalt1,6,Political Party 'The Way of Courage' (DK),74,DK
+LT,6,prtvalt1,7,Electoral Action of Poles in Lithuania (LLRA),556,LLRA
+LT,6,prtvalt1,8,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,6,prtvalt1,9,Party Order and Justice (TT),237,TT
+LT,6,prtvalt1,10,National Association 'For Lithuania in Lithuania' (ULL),8257,ULL
+LT,6,prtvalt1,11,Christian Party (KP),8254,KP
+LT,6,prtvalt1,13,Socialist People's Front (SLF),1250,F/SLF
+LT,6,prtvalt1,14,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,6,prtvalt1,15,Party 'Young Lithuania' (JL),1026,JL
+LT,6,prtvalt1,16,Liberal and Centre Union (LiCS),1193,LiCS
+LT,6,prtvalt1,18,Political Party 'Union Yes' (ST),1806,TAIP
+LT,7,prtvalt1,1,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,7,prtvalt1,3,Labour Party (DP),102,DP
+LT,7,prtvalt1,5,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,7,prtvalt1,6,Political Party 'The Way of Courage' (DK),74,DK
+LT,7,prtvalt1,7,Electoral Action of Poles in Lithuania (LLRA),556,LLRA
+LT,7,prtvalt1,8,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,7,prtvalt1,9,Party Order and Justice (TT),237,TT
+LT,7,prtvalt1,10,National Association 'For Lithuania in Lithuania' (ULL),8257,ULL
+LT,7,prtvalt1,11,Christian Party (KP),8254,KP
+LT,7,prtvalt1,12,Lithuanian People's Party (LZP),8256,LLP
+LT,7,prtvalt1,13,Socialist People's Front (SLF),1250,F/SLF
+LT,7,prtvalt1,14,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,7,prtvalt1,15,Party 'Young Lithuania' (JL),1026,JL
+LT,7,prtvalt1,16,Liberal and Centre Union (LiCS),1193,LiCS
+LT,7,prtvalt1,18,Political Party 'Union Yes' (ST),1806,TAIP
+LT,8,prtvblt1,1,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,8,prtvblt1,2,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,8,prtvblt1,3,Lithuanian Freedom Union (Liberals) (LLSL),5456,LLSL
+LT,8,prtvblt1,5,Party Order and Justice (TT),237,TT
+LT,8,prtvblt1,6,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,8,prtvblt1,7,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,8,prtvblt1,8,Labour Party (DP),102,DP
+LT,8,prtvblt1,9,Political Party 'The Way of Courage' (DK),74,DK
+LT,8,prtvblt1,11,Electoral Action of Poles in Lithuania-Christian Families Alliance (LLRA-KSS),556,LLRA
+LT,8,prtvblt1,12,Lithuanian Greens Party (LZP),1407,LZP
+LT,8,prtvblt1,13,Political Party 'List of Lithuania' (LS),6738,List
+LT,8,prtvblt1,14,"Anti-corruption coalition of K. Krivickas and N. Puteikis (Lithuanian Centre Party, Lithuanian Pensioners' Party) (APKK)",3971,ally
+LT,9,prtvblt1,1,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,9,prtvblt1,2,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,9,prtvblt1,3,Lithuanian Freedom Union (Liberals) (LLSL),5456,LLSL
+LT,9,prtvblt1,5,Party Order and Justice (TT),237,TT
+LT,9,prtvblt1,6,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,9,prtvblt1,7,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,9,prtvblt1,8,Labour Party (DP),102,DP
+LT,9,prtvblt1,9,Political Party 'The Way of Courage' (DK),74,DK
+LT,9,prtvblt1,10,Lithuanian People's Party (LLP),8256,LLP
+LT,9,prtvblt1,11,Electoral Action of Poles in Lithuania-Christian Families Alliance (LLRA-KSS),556,LLRA
+LT,9,prtvblt1,12,Lithuanian Greens Party (LZP),1407,LZP
+LT,9,prtvblt1,13,Political Party 'List of Lithuania' (LS),6738,List
+LT,9,prtvblt1,14,"Anti-corruption coalition of K. Krivickas and N. Puteikis (Lithuanian Centre Party, Lithuanian Pensioners' Party) (APKK)",3971,ally
+LT,10,prtvclt1,1,Political Party 'The Way of Courage' (DK),74,DK
+LT,10,prtvclt1,3,Freedom Party (LP),8982,LP
+LT,10,prtvclt1,4,Lithuanian People's Party (LLP),8256,LLP
+LT,10,prtvclt1,5,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,10,prtvclt1,6,Centre Party - Nationalists (CPT),5455,LCP
+LT,10,prtvclt1,7,National Alliance (NS),9096,NS
+LT,10,prtvclt1,8,Electoral Action of Poles in Lithuania-Christian Families Alliance (LLRA-KSS),556,LLRA
+LT,10,prtvclt1,9,Social Democratic Labour Party of Lithuania (LSDDP),7352,LSDDP
+LT,10,prtvclt1,12,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,10,prtvclt1,13,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,10,prtvclt1,14,Lithuanian Greens Party (LZP),1407,LZP
+LT,10,prtvclt1,16,Labour Party (DP),102,DP
+LT,10,prtvclt1,17,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LT,11,prtvclt1,1,Political Party 'The Way of Courage' (DK),74,DK
+LT,11,prtvclt1,3,Freedom Party (LP),8982,LP
+LT,11,prtvclt1,4,Lithuanian People's Party (LLP),8256,LLP
+LT,11,prtvclt1,5,Homeland Union - Lithuanian Christian Democrats (TS-LKD),193,TS-LKD
+LT,11,prtvclt1,6,Centre Party - Nationalists (CPT),5455,LCP
+LT,11,prtvclt1,7,National Alliance (NS),9096,NS
+LT,11,prtvclt1,8,Electoral Action of Poles in Lithuania-Christian Families Alliance (LLRA-KSS),556,LLRA
+LT,11,prtvclt1,9,Social Democratic Labour Party of Lithuania (LSDDP),7352,LSDDP
+LT,11,prtvclt1,12,Liberals' Movement of the Republic of Lithuania (LRLS),1744,LRLS
+LT,11,prtvclt1,13,Lithuanian Peasant and Greens Union (LVZS),1490,LVLS
+LT,11,prtvclt1,14,Lithuanian Greens Party (LZP),1407,LZP
+LT,11,prtvclt1,16,Labour Party (DP),102,DP
+LT,11,prtvclt1,17,Lithuanian Social Democratic Party (LSDP),64,LSDP
+LU,1,prtvtlu,1,Parti Chrétien Social (PCS),539,CSV
+LU,1,prtvtlu,2,Parti Socialiste Ouvrier Luxembourgeois (PSOL),186,LSAP
+LU,1,prtvtlu,3,Parti Démocrate (PD),300,DP
+LU,1,prtvtlu,4,Les Verts,1138,Greng/GAP
+LU,1,prtvtlu,5,La Gauche,271,DL
+LU,1,prtvtlu,6,Comité d'action pour la Démocracie et la Justice Sociale,1114,AR/ADR
+LU,1,prtvtlu,7,Autres,1847,etc
+LU,1,prtvtlu,8,Not applicable,,
+LU,1,prtvtlu,9,Refusal,,
+LU,1,prtvtlu,10,Don't know,,
+LU,1,prtvtlu,11,No answer,,
+LU,2,prtvtlu,1,Parti Chrétien Social (PCS),539,CSV
+LU,2,prtvtlu,2,Parti Socialiste Ouvrier Luxembourgeois (PSOL),186,LSAP
+LU,2,prtvtlu,3,Parti Démocrate (PD),300,DP
+LU,2,prtvtlu,4,Les Verts,1138,Greng/GAP
+LU,2,prtvtlu,5,La Gauche,271,DL
+LU,2,prtvtlu,6,Comité d'action pour la Démocracie et la Justice Sociale,1114,AR/ADR
+LU,2,prtvtlu,7,Autres,1847,etc
+LU,2,prtvtlu,8,Not applicable,,
+LU,2,prtvtlu,9,Refusal,,
+LU,2,prtvtlu,10,Don't know,,
+LU,2,prtvtlu,11,No answer,,
+LV,4,prtvtlv,1,The People's Party,1755,TP
+LV,4,prtvtlv,2,Greens and Farmers Union,701,ZZS
+LV,4,prtvtlv,3,New Era,1531,JL
+LV,4,prtvtlv,4,Concord Centre,1056,SC
+LV,4,prtvtlv,5,Latvia's First party/Latvia's Way,461,LPP/LC
+LV,4,prtvtlv,6,For Fatherland and Freedom/ LNNK,1704,TB/LNNK
+LV,4,prtvtlv,7,For Human Rights in a United Latvia,176,PCTVL
+LV,9,prtvtalv,1,Latvijas Krievu savienība,5657,LKS
+LV,9,prtvtalv,2,Jaunā konservatīvā partija,6355,JKP
+LV,9,prtvtalv,4,Nacionālā apvienība 'Visu Latvijai!' - 'Tēvzemei un Brīvībai/LNNK',506,VL
+LV,9,prtvtalv,5,Progresīvie,6357,P
+LV,9,prtvtalv,8,No sirds Latvijai,3193,NsL
+LV,9,prtvtalv,9,Sociāldemokrātiskā partija 'Saskaņa',5976,SDPS
+LV,9,prtvtalv,10,Attīstībai/Par!,8393,AP!
+LV,9,prtvtalv,11,Latvijas Reģionu Apvienība,3194,LRA
+LV,9,prtvtalv,13,Jaunā Vienotība,852,V
+LV,9,prtvtalv,15,Politiskā partija KPV LV,6356,KPV LV
+LV,9,prtvtalv,16,Zaļo un Zemnieku savienība,701,ZZS
+LV,10,prtvtalv,1,Latvijas Krievu savienība,5657,LKS
+LV,10,prtvtalv,2,Jaunā konservatīvā partija,6355,JKP
+LV,10,prtvtalv,4,Nacionālā apvienība 'Visu Latvijai!' - 'Tēvzemei un Brīvībai/LNNK',506,VL
+LV,10,prtvtalv,5,Progresīvie,6357,P
+LV,10,prtvtalv,8,No sirds Latvijai,3193,NsL
+LV,10,prtvtalv,9,Sociāldemokrātiskā partija 'Saskaņa',5976,SDPS
+LV,10,prtvtalv,10,Attīstībai/Par!,8393,AP!
+LV,10,prtvtalv,11,Latvijas Reģionu Apvienība,3194,LRA
+LV,10,prtvtalv,13,Jaunā Vienotība,852,V
+LV,10,prtvtalv,15,Politiskā partija KPV LV,6356,KPV LV
+LV,10,prtvtalv,16,Zaļo un Zemnieku savienība,701,ZZS
+NL,1,prtvtnl,1,Christian Democratic Party,1157,CDA
+NL,1,prtvtnl,2,Labour Party,1234,PvdA
+NL,1,prtvtnl,3,Party for Freedom and Democracy,828,VVD
+NL,1,prtvtnl,4,List Pim Fortuyn,1528,LPF
+NL,1,prtvtnl,5,Democrats `66,45,D66
+NL,1,prtvtnl,6,Green Left,1537,GL
+NL,1,prtvtnl,7,Socialist Party,1363,SP
+NL,1,prtvtnl,8,Christian Union,1459,CU
+NL,1,prtvtnl,9,Liveable Netherlands,1420,LN
+NL,1,prtvtnl,10,Social Reformed Party,1178,SGP
+NL,1,prtvtnl,11,Other,,
+NL,1,prtvtnl,12,Not applicable,,
+NL,1,prtvtnl,13,Refusal,,
+NL,1,prtvtnl,14,Don't know,,
+NL,2,prtvtanl,1,Christian Democratic Party,1157,CDA
+NL,2,prtvtanl,2,Labour Party,1234,PvdA
+NL,2,prtvtanl,3,People's Party for Freedom and Democracy,828,VVD
+NL,2,prtvtanl,4,List Pim Fortuyn,1528,LPF
+NL,2,prtvtanl,5,Democrats 66,45,D66
+NL,2,prtvtanl,6,Green Left,1537,GL
+NL,2,prtvtanl,7,Socialist Party,1363,SP
+NL,2,prtvtanl,8,Christian Union,1459,CU
+NL,2,prtvtanl,9,Liveable Netherlands,1420,LN
+NL,2,prtvtanl,10,Political Reformed Party,1178,SGP
+NL,2,prtvtanl,11,Party for the Animals,1467,PvdD
+NL,2,prtvtanl,12,Other,,
+NL,2,prtvtanl,13,Blanc,3061,tech
+NL,2,prtvtanl,14,Not applicable,,
+NL,2,prtvtanl,15,Refusal,,
+NL,2,prtvtanl,16,Don't know,,
+NL,2,prtvtanl,17,No answer,,
+NL,3,prtvtbnl,1,Christian Democratic Party,1157,CDA
+NL,3,prtvtbnl,2,Labour Party,1234,PvdA
+NL,3,prtvtbnl,3,Party for Freedom and Democracy,828,VVD
+NL,3,prtvtbnl,4,List Pim Fortuyn,1528,LPF
+NL,3,prtvtbnl,5,Democrats `66,45,D66
+NL,3,prtvtbnl,6,Green Left,1537,GL
+NL,3,prtvtbnl,7,Socialistic Party,1363,SP
+NL,3,prtvtbnl,8,Christian Union,1459,CU
+NL,3,prtvtbnl,9,Liveable Netherlands,1420,LN
+NL,3,prtvtbnl,10,Social Reformed Party,1178,SGP
+NL,3,prtvtbnl,11,Other,,
+NL,3,prtvtbnl,12,Blanc,3061,tech
+NL,3,prtvtbnl,13,Not applicable,,
+NL,3,prtvtbnl,14,Refusal,,
+NL,3,prtvtbnl,15,Don't know,,
+NL,4,prtvtcnl,1,Christian Democratic Party,1157,CDA
+NL,4,prtvtcnl,2,Labour Party,1234,PvdA
+NL,4,prtvtcnl,3,Party for Freedom and Democracy,828,VVD
+NL,4,prtvtcnl,4,List Pim Fortuyn,1528,LPF
+NL,4,prtvtcnl,5,Democrats `66,45,D66
+NL,4,prtvtcnl,6,Green Left,1537,GL
+NL,4,prtvtcnl,7,Socialistic Party,1363,SP
+NL,4,prtvtcnl,8,Christian Union,1459,CU
+NL,4,prtvtcnl,9,Liveable Netherlands,1420,LN
+NL,4,prtvtcnl,10,Social Reformed Party,1178,SGP
+NL,4,prtvtcnl,11,PVV (List Wilders),298,PVV
+NL,4,prtvtcnl,12,Party for the Animals,1467,PvdD
+NL,4,prtvtcnl,13,Other,,
+NL,4,prtvtcnl,14,Blanc,3061,tech
+NL,4,prtvtcnl,15,Not applicable,,
+NL,4,prtvtcnl,16,Refusal,,
+NL,4,prtvtcnl,17,Don't know,,
+NL,5,prtvtdnl,1,Party for Freedom and Democracy,828,VVD
+NL,5,prtvtdnl,2,Labour Party,1234,PvdA
+NL,5,prtvtdnl,3,PVV (List Wilders),298,PVV
+NL,5,prtvtdnl,4,Christian Democratic Party,1157,CDA
+NL,5,prtvtdnl,5,Socialistic Party,1363,SP
+NL,5,prtvtdnl,6,Democrats `66,45,D66
+NL,5,prtvtdnl,7,Green Left,1537,GL
+NL,5,prtvtdnl,8,Christian Union,1459,CU
+NL,5,prtvtdnl,9,Social Reformed Party,1178,SGP
+NL,5,prtvtdnl,10,Party for the Animals,1467,PvdD
+NL,5,prtvtdnl,11,TON (List Verdonk),1656,TOP
+NL,5,prtvtdnl,12,Other,,
+NL,5,prtvtdnl,13,Blanc,3061,tech
+NL,5,prtvtdnl,14,Not applicable,,
+NL,5,prtvtdnl,15,Refusal,,
+NL,5,prtvtdnl,16,Don't know,,
+NL,6,prtvtenl,1,Party for Freedom and Democracy,828,VVD
+NL,6,prtvtenl,2,Labour Party,1234,PvdA
+NL,6,prtvtenl,3,PVV (List Wilders),298,PVV
+NL,6,prtvtenl,4,Christian Democratic Party,1157,CDA
+NL,6,prtvtenl,5,Socialistic Party,1363,SP
+NL,6,prtvtenl,6,Democrats `66,45,D66
+NL,6,prtvtenl,7,Green Left,1537,GL
+NL,6,prtvtenl,8,Christian Union,1459,CU
+NL,6,prtvtenl,9,Social Reformed Party,1178,SGP
+NL,6,prtvtenl,10,Party for the Animals,1467,PvdD
+NL,6,prtvtenl,11,Pirate Party,2841,1-perc
+NL,6,prtvtenl,12,50Plus,714,50
+NL,6,prtvtenl,13,Other,,
+NL,6,prtvtenl,14,Blanc,3061,tech
+NL,6,prtvtenl,15,Not applicable,,
+NL,6,prtvtenl,16,Refusal,,
+NL,6,prtvtenl,17,Don't know,,
+NL,7,prtvtfnl,1,People's Party for Freedom and Democracy,828,VVD
+NL,7,prtvtfnl,2,Labour Party,1234,PvdA
+NL,7,prtvtfnl,3,Party for Freedom,298,PVV
+NL,7,prtvtfnl,4,Socialist Party,1363,SP
+NL,7,prtvtfnl,5,Christian Democratic Appeal,1157,CDA
+NL,7,prtvtfnl,6,Democrats 66,45,D66
+NL,7,prtvtfnl,7,Christian Union,1459,CU
+NL,7,prtvtfnl,8,Green Left,1537,GL
+NL,7,prtvtfnl,9,Reformed Political Party,1178,SGP
+NL,7,prtvtfnl,10,Party for the Animals,1467,PvdD
+NL,7,prtvtfnl,11,50PLUS,714,50
+NL,7,prtvtfnl,12,Other,,
+NL,7,prtvtfnl,13,Blanc,3061,tech
+NL,7,prtvtfnl,14,Not applicable,,
+NL,7,prtvtfnl,15,Refusal,,
+NL,7,prtvtfnl,16,Don't know,,
+NL,7,prtvtfnl,17,No answer,,
+NL,8,prtvtfnl,1,People's Party for Freedom and Democracy,828,VVD
+NL,8,prtvtfnl,2,Labour Party,1234,PvdA
+NL,8,prtvtfnl,3,Party for Freedom,298,PVV
+NL,8,prtvtfnl,4,Socialist Party,1363,SP
+NL,8,prtvtfnl,5,Christian Democratic Appeal,1157,CDA
+NL,8,prtvtfnl,6,Democrats 66,45,D66
+NL,8,prtvtfnl,7,Christian Union,1459,CU
+NL,8,prtvtfnl,8,Green Left,1537,GL
+NL,8,prtvtfnl,9,Reformed Political Party,1178,SGP
+NL,8,prtvtfnl,10,Party for the Animals,1467,PvdD
+NL,8,prtvtfnl,11,50PLUS,714,50
+NL,9,prtvtgnl,1,People's Party for Freedom and Democracy,828,VVD
+NL,9,prtvtgnl,2,Labour Party,1234,PvdA
+NL,9,prtvtgnl,3,Party for Freedom,298,PVV
+NL,9,prtvtgnl,4,Socialist Party,1363,SP
+NL,9,prtvtgnl,5,Christian Democratic Appeal,1157,CDA
+NL,9,prtvtgnl,6,Democrats 66,45,D66
+NL,9,prtvtgnl,7,Christian Union,1459,CU
+NL,9,prtvtgnl,8,Green Left,1537,GL
+NL,9,prtvtgnl,9,Reformed Political Party,1178,SGP
+NL,9,prtvtgnl,10,Party for the Animals,1467,PvdD
+NL,9,prtvtgnl,11,50PLUS,714,50
+NL,9,prtvtgnl,12,DENK,5856,DENK
+NL,9,prtvtgnl,13,Forum for Democracy,5855,FvD
+NL,9,prtvtgnl,14,Article 1,,
+NL,9,prtvtgnl,17,Blanc,3061,tech
+NL,10,prtvthnl,1,People's Party for Freedom and Democracy,828,VVD
+NL,10,prtvthnl,2,Labour Party,1234,PvdA
+NL,10,prtvthnl,3,Party for Freedom,298,PVV
+NL,10,prtvthnl,4,Socialist Party,1363,SP
+NL,10,prtvthnl,5,Christian Democratic Appeal,1157,CDA
+NL,10,prtvthnl,6,Democrats 66,45,D66
+NL,10,prtvthnl,7,Christian Union,1459,CU
+NL,10,prtvthnl,8,Green Left,1537,GL
+NL,10,prtvthnl,9,Reformed Political Party,1178,SGP
+NL,10,prtvthnl,10,Party for the Animals,1467,PvdD
+NL,10,prtvthnl,11,50PLUS,714,50
+NL,10,prtvthnl,12,DENK,5856,DENK
+NL,10,prtvthnl,13,Forum for Democracy,5855,FvD
+NL,10,prtvthnl,14,Article 10,,
+NL,10,prtvthnl,15,Volt,7355,VN
+NL,10,prtvthnl,16,JA21,9011,JA
+NL,10,prtvthnl,17,BoerBurgerBeweging,9010,BBB
+NL,10,prtvthnl,18,Blanc,,
+NL,10,prtvthnl,31,Other,,
+NL,10,prtvthnl,66,Not applicable,,
+NL,10,prtvthnl,77,Refusal,,
+NL,10,prtvthnl,88,Don't know,,
+NL,10,prtvthnl,99,No answer,,
+NL,11,prtvtinl,1,People's Party for Freedom and Democracy,828,VVD
+NL,11,prtvtinl,2,Labour Party,1234,PvdA
+NL,11,prtvtinl,3,Party for Freedom,298,PVV
+NL,11,prtvtinl,4,Socialist Party,1363,SP
+NL,11,prtvtinl,5,Christian Democratic Appeal,1157,CDA
+NL,11,prtvtinl,6,Democrats 66,45,D66
+NL,11,prtvtinl,7,Christian Union,1459,CU
+NL,11,prtvtinl,8,Green Left,1537,GL
+NL,11,prtvtinl,9,Reformed Political Party,1178,SGP
+NL,11,prtvtinl,10,Party for the Animals,1467,PvdD
+NL,11,prtvtinl,11,50PLUS,714,50
+NL,11,prtvtinl,12,DENK,5856,DENK
+NL,11,prtvtinl,13,Forum for Democracy,5855,FvD
+NL,11,prtvtinl,14,Article 10,,
+NL,11,prtvtinl,15,Volt,7355,VN
+NL,11,prtvtinl,16,JA21,9011,JA
+NL,11,prtvtinl,17,BoerBurgerBeweging,9010,BBB
+NL,11,prtvtinl,18,Blanc,,
+NL,11,prtvtinl,31,Other,,
+NL,11,prtvtinl,66,Not applicable,,
+NL,11,prtvtinl,77,Refusal,,
+NL,11,prtvtinl,88,Don't know,,
+NL,11,prtvtinl,99,No answer,,
+NO,1,prtvtno,1,Red Electoral Alliance (RV),44,RV
+NO,1,prtvtno,2,Socialist left party (SV),719,SV
+NO,1,prtvtno,3,Labour Party (A),448,DNA
+NO,1,prtvtno,4,Liberal Party (V),1173,V
+NO,1,prtvtno,5,Christian Democratic Party (Krf),705,KrF
+NO,1,prtvtno,6,Centre Party (Sp),1072,Sp/Bp
+NO,1,prtvtno,7,Conservative Party (H),503,H
+NO,1,prtvtno,8,Progress Party (FrP),101,FrP
+NO,1,prtvtno,9,Coast Party (KYST),677,Kp
+NO,1,prtvtno,10,Other,,
+NO,1,prtvtno,11,Not applicable,,
+NO,1,prtvtno,12,Refusal,,
+NO,1,prtvtno,13,Don't know,,
+NO,2,prtvtno,1,Red Electoral Alliance (RV),44,RV
+NO,2,prtvtno,2,Socialist left party (SV),719,SV
+NO,2,prtvtno,3,Labour Party (A),448,DNA
+NO,2,prtvtno,4,Liberal Party (V),1173,V
+NO,2,prtvtno,5,Christian Democratic Party (Krf),705,KrF
+NO,2,prtvtno,6,Centre Party (Sp),1072,Sp/Bp
+NO,2,prtvtno,7,Conservative Party (H),503,H
+NO,2,prtvtno,8,Progress Party (FrP),101,FrP
+NO,2,prtvtno,9,Coast Party (KYST),677,Kp
+NO,2,prtvtno,10,Other,,
+NO,2,prtvtno,11,Not applicable,,
+NO,2,prtvtno,12,Refusal,,
+NO,2,prtvtno,13,Don't know,,
+NO,3,prtvtno,1,Red Electoral Alliance (RV),44,RV
+NO,3,prtvtno,2,Socialist left party (SV),719,SV
+NO,3,prtvtno,3,Labour Party (A),448,DNA
+NO,3,prtvtno,4,Liberal Party (V),1173,V
+NO,3,prtvtno,5,Christian Democratic Party (Krf),705,KrF
+NO,3,prtvtno,6,Centre Party (Sp),1072,Sp/Bp
+NO,3,prtvtno,7,Conservative Party (H),503,H
+NO,3,prtvtno,8,Progress Party (FrP),101,FrP
+NO,3,prtvtno,9,Coast Party (KYST),677,Kp
+NO,3,prtvtno,10,Other,,
+NO,3,prtvtno,11,Not applicable,,
+NO,3,prtvtno,12,Refusal,,
+NO,3,prtvtno,13,Don't know,,
+NO,4,prtvtno,1,Red Electoral Alliance (RV),44,RV
+NO,4,prtvtno,2,Socialist left party (SV),719,SV
+NO,4,prtvtno,3,Labour Party (A),448,DNA
+NO,4,prtvtno,4,Liberal Party (V),1173,V
+NO,4,prtvtno,5,Christian Democratic Party (Krf),705,KrF
+NO,4,prtvtno,6,Centre Party (Sp),1072,Sp/Bp
+NO,4,prtvtno,7,Conservative Party (H),503,H
+NO,4,prtvtno,8,Progress Party (FrP),101,FrP
+NO,4,prtvtno,9,Coast Party (KYST),677,Kp
+NO,4,prtvtno,10,Other,,
+NO,4,prtvtno,11,Not applicable,,
+NO,4,prtvtno,12,Refusal,,
+NO,4,prtvtno,13,Don't know,,
+NO,5,prtvtano,1,The Party Red (RØDT),3698,DT
+NO,5,prtvtano,2,Socialist Left Party (SV),719,SV
+NO,5,prtvtano,3,Labour Party (A),448,DNA
+NO,5,prtvtano,4,Liberal party (V),1173,V
+NO,5,prtvtano,5,Christian Democratic Party (KRF),705,KrF
+NO,5,prtvtano,6,Centre Party (SP),1072,Sp/Bp
+NO,5,prtvtano,7,Conservative Party (H),503,H
+NO,5,prtvtano,8,Progress Party (FRP),101,FrP
+NO,5,prtvtano,9,Coastal Party (KYST),677,Kp
+NO,5,prtvtano,10,Other,,
+NO,5,prtvtano,11,Not applicable,,
+NO,5,prtvtano,12,Refusal,,
+NO,5,prtvtano,13,Don't know,,
+NO,6,prtvtano,1,The Party Red (RØDT),3698,DT
+NO,6,prtvtano,2,Socialist Left Party (SV),719,SV
+NO,6,prtvtano,3,Labour Party (A),448,DNA
+NO,6,prtvtano,4,Liberal party (V),1173,V
+NO,6,prtvtano,5,Christian Democratic Party (KRF),705,KrF
+NO,6,prtvtano,6,Centre Party (SP),1072,Sp/Bp
+NO,6,prtvtano,7,Conservative Party (H),503,H
+NO,6,prtvtano,8,Progress Party (FRP),101,FrP
+NO,6,prtvtano,9,Coastal Party (KYST),677,Kp
+NO,6,prtvtano,10,Other,,
+NO,6,prtvtano,11,Not applicable,,
+NO,6,prtvtano,12,Refusal,,
+NO,6,prtvtano,13,Don't know,,
+NO,7,prtvtbno,1,The Party Red (RØDT),3698,DT
+NO,7,prtvtbno,2,Socialist Left Party (SV),719,SV
+NO,7,prtvtbno,3,Labour Party (A),448,DNA
+NO,7,prtvtbno,4,Liberal party (V),1173,V
+NO,7,prtvtbno,5,Christian Democratic Party (KRF),705,KrF
+NO,7,prtvtbno,6,Centre Party (SP),1072,Sp/Bp
+NO,7,prtvtbno,7,Conservative Party (H),503,H
+NO,7,prtvtbno,8,Progress Party (FRP),101,FrP
+NO,7,prtvtbno,9,Coastal Party (KYST),677,Kp
+NO,7,prtvtbno,10,Green Party (MDG),1963,MDG
+NO,7,prtvtbno,11,Other,,
+NO,7,prtvtbno,12,Not applicable,,
+NO,7,prtvtbno,13,Refusal,,
+NO,7,prtvtbno,14,Don't know,,
+NO,8,prtvtbno,1,The Party Red (RØDT),3698,DT
+NO,8,prtvtbno,2,Socialist Left Party (SV),719,SV
+NO,8,prtvtbno,3,Labour Party (A),448,DNA
+NO,8,prtvtbno,4,Liberal party (V),1173,V
+NO,8,prtvtbno,5,Christian Democratic Party (KRF),705,KrF
+NO,8,prtvtbno,6,Centre Party (SP),1072,Sp/Bp
+NO,8,prtvtbno,7,Conservative Party (H),503,H
+NO,8,prtvtbno,8,Progress Party (FRP),101,FrP
+NO,8,prtvtbno,9,Coastal Party (KYST),677,Kp
+NO,8,prtvtbno,10,Green Party (MDG),1963,MDG
+NO,8,prtvtbno,11,Other,,
+NO,8,prtvtbno,12,Not applicable,,
+NO,8,prtvtbno,13,Refusal,,
+NO,8,prtvtbno,14,Don't know,,
+NO,9,prtvtbno,1,The Party Red (RØDT),3698,DT
+NO,9,prtvtbno,2,Socialist Left Party (SV),719,SV
+NO,9,prtvtbno,3,Labour Party (A),448,DNA
+NO,9,prtvtbno,4,Liberal party (V),1173,V
+NO,9,prtvtbno,5,Christian Democratic Party (KRF),705,KrF
+NO,9,prtvtbno,6,Centre Party (SP),1072,Sp/Bp
+NO,9,prtvtbno,7,Conservative Party (H),503,H
+NO,9,prtvtbno,8,Progress Party (FRP),101,FrP
+NO,9,prtvtbno,9,Coastal Party (KYST),677,Kp
+NO,9,prtvtbno,10,Green Party (MDG),1963,MDG
+NO,10,prtvtbno,1,The Party Red (RØDT),3698,DT
+NO,10,prtvtbno,2,Socialist Left Party (SV),719,SV
+NO,10,prtvtbno,3,Labour Party (A),448,DNA
+NO,10,prtvtbno,4,Liberal party (V),1173,V
+NO,10,prtvtbno,5,Christian Democratic Party (KRF),705,KrF
+NO,10,prtvtbno,6,Centre Party (SP),1072,Sp/Bp
+NO,10,prtvtbno,7,Conservative Party (H),503,H
+NO,10,prtvtbno,8,Progress Party (FRP),101,FrP
+NO,10,prtvtbno,9,Coastal Party (KYST),677,Kp
+NO,10,prtvtbno,10,Green Party (MDG),1963,MDG
+NO,10,prtvtbno,11,Other,,
+NO,10,prtvtbno,66,Not applicable,,
+NO,10,prtvtbno,77,Refusal,,
+NO,10,prtvtbno,88,Don't know,,
+NO,10,prtvtbno,99,No answer,,
+NO,11,prtvtbno,1,The Party Red (RØDT),3698,DT
+NO,11,prtvtbno,2,Socialist Left Party (SV),719,SV
+NO,11,prtvtbno,3,Labour Party (A),448,DNA
+NO,11,prtvtbno,4,Liberal party (V),1173,V
+NO,11,prtvtbno,5,Christian Democratic Party (KRF),705,KrF
+NO,11,prtvtbno,6,Centre Party (SP),1072,Sp/Bp
+NO,11,prtvtbno,7,Conservative Party (H),503,H
+NO,11,prtvtbno,8,Progress Party (FRP),101,FrP
+NO,11,prtvtbno,9,Green Party (MDG),1963,MDG
+NO,11,prtvtbno,10,Pasientfokus0,,
+NO,11,prtvtbno,11,Other,,
+NO,11,prtvtbno,66,Not applicable,,
+NO,11,prtvtbno,77,Refusal,,
+NO,11,prtvtbno,88,Don't know,,
+NO,11,prtvtbno,99,No answer,,
+PL,1,prtvtpl,1,Sojusz Lewicy Demokratycznej/Unia Pracy,57,SLD
+PL,1,prtvtpl,2,Akcja Wyborcza Solidarnosc Prawicy,863,AWS
+PL,1,prtvtpl,3,Unia Wolnosci,8268,UW-PD
+PL,1,prtvtpl,4,Samoobrona Rzeczypospolitej Polskiej,727,SRP
+PL,1,prtvtpl,5,Prawo i Sprawiedliwosc,1565,PiS
+PL,1,prtvtpl,6,Polskie Stronnictwo Ludowe,602,PSL
+PL,1,prtvtpl,7,Platforma Obywatelska,1117,PO
+PL,1,prtvtpl,8,Alternatywa Ruch Spoleczny,2890,1-perc
+PL,1,prtvtpl,10,Liga Polskich Rodzin,1768,LPR
+PL,1,prtvtpl,11,Mniejszosc Niemiecka,1439,MN
+PL,1,prtvtpl,13,Polska Partia Socjalistyczna,4354,PPS
+PL,1,prtvtpl,15,Not applicable,,
+PL,1,prtvtpl,16,Refusal,,
+PL,1,prtvtpl,17,Don't know,,
+PL,2,prtvtpl,1,Sojusz Lewicy Demokratycznej/Unia Pracy,57,SLD
+PL,2,prtvtpl,2,Akcja Wyborcza Solidarnosc Prawicy,863,AWS
+PL,2,prtvtpl,3,Unia Wolnosci,8268,UW-PD
+PL,2,prtvtpl,4,Samoobrona Rzeczypospolitej Polskiej,727,SRP
+PL,2,prtvtpl,5,Prawo i Sprawiedliwosc,1565,PiS
+PL,2,prtvtpl,6,Polskie Stronnictwo Ludowe,602,PSL
+PL,2,prtvtpl,7,Platforma Obywatelska,1117,PO
+PL,2,prtvtpl,9,Polska Wspolnota Narodowa,2890,1-perc
+PL,2,prtvtpl,10,Liga Polskich Rodzin,1768,LPR
+PL,2,prtvtpl,15,Not applicable,,
+PL,2,prtvtpl,16,Refusal,,
+PL,2,prtvtpl,17,Don't know,,
+PL,3,prtvtapl,2,Dom Ojczysty,2890,1-perc
+PL,3,prtvtapl,3,Liga Polskich Rodzin,1768,LPR
+PL,3,prtvtapl,5,Ogolnopolska Koalicja Obywatelska,1117,PO
+PL,3,prtvtapl,6,Partia Demokratyczna demokraci.pl,8268,UW-PD
+PL,3,prtvtapl,8,Platforma Janusza Korwin-Mikke,913,PJKM
+PL,3,prtvtapl,9,Platforma Obywatelska,1117,PO
+PL,3,prtvtapl,13,Polskie Stronnictwo Ludowe,602,PSL
+PL,3,prtvtapl,14,Prawo i Sprawiedliwosc,1565,PiS
+PL,3,prtvtapl,16,Samoobrona Rzeczypospolitej Polskiej,727,SRP
+PL,3,prtvtapl,17,Socjaldemokracja Polska,1328,SDPL
+PL,3,prtvtapl,18,Sojusz Lewicy Demokratycznej,57,SLD
+PL,3,prtvtapl,19,Other party,1852,etc
+PL,3,prtvtapl,20,Not applicable,,
+PL,3,prtvtapl,21,Refusal,,
+PL,3,prtvtapl,22,Don't know,,
+PL,3,prtvtapl,23,No answer,,
+PL,4,prtvtbpl,1,Left and Democrats,1588,LiD
+PL,4,prtvtbpl,2,League of Polish Families,1768,LPR
+PL,4,prtvtbpl,3,Civic Platform,1117,PO
+PL,4,prtvtbpl,4,Polish Labour Party,3699,PPP
+PL,4,prtvtbpl,5,Polish Peasants Party,602,PSL
+PL,4,prtvtbpl,6,Law and Justice,1565,PiS
+PL,4,prtvtbpl,7,Self-defence,727,SRP
+PL,4,prtvtbpl,8,Other party,1852,etc
+PL,4,prtvtbpl,9,Not applicable,,
+PL,4,prtvtbpl,10,Refusal,,
+PL,4,prtvtbpl,11,Don't know,,
+PL,4,prtvtbpl,12,No answer,,
+PL,5,prtvtbpl,1,Left and Democrats,1588,LiD
+PL,5,prtvtbpl,2,League of Polish Families,1768,LPR
+PL,5,prtvtbpl,3,Civic Platform,1117,PO
+PL,5,prtvtbpl,4,Polish Labour Party,3699,PPP
+PL,5,prtvtbpl,5,Polish Peasants Party,602,PSL
+PL,5,prtvtbpl,6,Law and Justice,1565,PiS
+PL,5,prtvtbpl,7,Self-defence,727,SRP
+PL,5,prtvtbpl,8,Other party,1852,etc
+PL,5,prtvtbpl,9,Not applicable,,
+PL,5,prtvtbpl,10,Refusal,,
+PL,5,prtvtbpl,11,Don't know,,
+PL,6,prtvtcpl,1,Congress of the New Right,913,PJKM
+PL,6,prtvtcpl,2,Civic Platform,1117,PO
+PL,6,prtvtcpl,3,Poland Comes First,41,PjN
+PL,6,prtvtcpl,4,Polish Labour Party-August '80,3699,PPP
+PL,6,prtvtcpl,5,Polish Peasants Party,602,PSL
+PL,6,prtvtcpl,6,Law and Justice,1565,PiS
+PL,6,prtvtcpl,7,Palikot Movement,731,RP
+PL,6,prtvtcpl,8,Democratic Left Alliance,57,SLD
+PL,6,prtvtcpl,9,Other,,
+PL,6,prtvtcpl,10,Not applicable,,
+PL,6,prtvtcpl,11,Refusal,,
+PL,6,prtvtcpl,12,Don't know,,
+PL,6,prtvtcpl,13,No answer,,
+PL,7,prtvtcpl,1,Congress of the New Right,913,PJKM
+PL,7,prtvtcpl,2,Civic Platform,1117,PO
+PL,7,prtvtcpl,3,Poland Comes First,41,PjN
+PL,7,prtvtcpl,4,Polish Labour Party-August '80,3699,PPP
+PL,7,prtvtcpl,5,Polish Peasants Party,602,PSL
+PL,7,prtvtcpl,6,Law and Justice,1565,PiS
+PL,7,prtvtcpl,7,Palikot Movement,731,RP
+PL,7,prtvtcpl,8,Democratic Left Alliance,57,SLD
+PL,7,prtvtcpl,9,Other,,
+PL,7,prtvtcpl,10,Not applicable,,
+PL,7,prtvtcpl,11,Refusal,,
+PL,7,prtvtcpl,12,Don't know,,
+PL,8,prtvtdpl,1,KORWIN,4629,KORWIN
+PL,8,prtvtdpl,2,Kukiz'15,4631,K
+PL,8,prtvtdpl,3,Modern Poland,4630,N
+PL,8,prtvtdpl,4,Civic Platform,1117,PO
+PL,8,prtvtdpl,5,Polish Peasants’ Party,602,PSL
+PL,8,prtvtdpl,6,Law and Justice,1565,PiS
+PL,8,prtvtdpl,7,Together Party,4871,Razem
+PL,8,prtvtdpl,8,United Left,57,SLD
+PL,8,prtvtdpl,9,Other,1852,etc
+PL,9,prtvtdpl,1,KORWIN,4629,KORWIN
+PL,9,prtvtdpl,2,Kukiz'15,4631,K
+PL,9,prtvtdpl,3,Modern Poland,4630,N
+PL,9,prtvtdpl,4,Civic Platform,1117,PO
+PL,9,prtvtdpl,5,Polish Peasants’ Party,602,PSL
+PL,9,prtvtdpl,6,Law and Justice,1565,PiS
+PL,9,prtvtdpl,7,Together Party,4871,Razem
+PL,9,prtvtdpl,8,United Left,57,SLD
+PL,9,prtvtdpl,9,Other,1852,etc
+PL,10,prtvtepl,1,Koalicja Bezpartyjni i Samorządowcy0,,
+PL,10,prtvtepl,2,Koalicja Obywatelska,9122,KO
+PL,10,prtvtepl,3,Konfederacja Wolność i Niepodległość,9026,Konf
+PL,10,prtvtepl,4,Polskie Stronnictwo Ludowe,602,PSL
+PL,10,prtvtepl,5,Prawo i Sprawiedliwość,1565,PiS
+PL,10,prtvtepl,6,Sojusz Lewicy Demokratycznej,57,SLD
+PL,10,prtvtepl,7,Other,,
+PL,10,prtvtepl,66,Not applicable,,
+PL,10,prtvtepl,77,Refusal,,
+PL,10,prtvtepl,88,Don't know,,
+PL,10,prtvtepl,99,No answer,,
+PL,11,prtvtept,1,Koalicja Obywatelska,9122,KO
+PL,11,prtvtept,2,Prawo i Sprawiedliwość,1565,PiS
+PL,11,prtvtept,3,Trzecia Droga0,,
+PL,11,prtvtept,4,Nowa Lewica0,57,SLD
+PL,11,prtvtept,5,Konfederacja Wolność i Niepodległość,9026,Konf
+PL,11,prtvtept,6,Other,,
+PL,11,prtvtept,66,Not applicable,,
+PL,11,prtvtept,77,Refusal,,
+PL,11,prtvtept,88,Don't know,,
+PL,11,prtvtept,99,No answer,,
+PT,1,prtvtpt,1,B.E. -  Bloco de Esquerda,1310,BE
+PT,1,prtvtpt,2,CDS/PP - Centro Democrático Social / Partido Popular,1308,CDS/PP
+PT,1,prtvtpt,3,MPT - Movimento Partido da Terra,3226,MPT
+PT,1,prtvtpt,5,PCP/PEV - Partido Comunista Português  Partido Ecolo,310,PCP
+PT,1,prtvtpt,6,PCTP/MRPP - Partido Comunista dos Trabalhadores Po,857,PCTP/MRPP
+PT,1,prtvtpt,10,PS - Partido Socialista,655,PS
+PT,1,prtvtpt,11,PSD - Partido Social Democrata,1359,PPD/PSD
+PT,1,prtvtpt,12,Other,,
+PT,1,prtvtpt,13,Blank vote,3074,tech
+PT,1,prtvtpt,14,Not applicable,,
+PT,1,prtvtpt,15,Refusal,,
+PT,1,prtvtpt,16,Don't know,,
+PT,1,prtvtpt,17,No answer,,
+PT,2,prtvtpt,1,B.E. -  Bloco de Esquerda,1310,BE
+PT,2,prtvtpt,2,CDS/PP - Centro Democrático Social / Partido Popular,1308,CDS/PP
+PT,2,prtvtpt,4,P.H. - Partido Humanista,2893,1-perc
+PT,2,prtvtpt,5,PCP/PEV - Partido Comunista Português  Partido Ecolo,310,PCP
+PT,2,prtvtpt,6,PCTP/MRPP - Partido Comunista dos Trabalhadores Po,857,PCTP/MRPP
+PT,2,prtvtpt,9,PPM - Partido Popular Monárquico,1480,PPM
+PT,2,prtvtpt,10,PS - Partido Socialista,655,PS
+PT,2,prtvtpt,11,PSD - Partido Social Democrata,1359,PPD/PSD
+PT,2,prtvtpt,12,Other,,
+PT,2,prtvtpt,13,Blank vote,3074,tech
+PT,2,prtvtpt,14,Not applicable,,
+PT,2,prtvtpt,15,Refusal,,
+PT,2,prtvtpt,16,Don't know,,
+PT,2,prtvtpt,17,No answer,,
+PT,3,prtvtapt,1,BE - Bloco de Esquerda,1310,BE
+PT,3,prtvtapt,2,CDS/PP - Centro Democrático Social/Partido Popular,1308,CDS/PP
+PT,3,prtvtapt,3,PCP-PEV - Partido Comunista Português - Partido Ecologista o,310,PCP
+PT,3,prtvtapt,4,PCTP-MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTP/MRPP
+PT,3,prtvtapt,6,PH - Partido Humanista,2893,1-perc
+PT,3,prtvtapt,7,PND - Partido da Nova Democracia,1095,PND
+PT,3,prtvtapt,10,PSD - Partido Social Democrata,1359,PPD/PSD
+PT,3,prtvtapt,11,PS - Partido Socialista,655,PS
+PT,3,prtvtapt,12,Votou em branco / nulo,3074,tech
+PT,3,prtvtapt,14,Not applicable,,
+PT,3,prtvtapt,15,Refusal,,
+PT,3,prtvtapt,16,Don't know,,
+PT,4,prtvtapt,1,BE - Bloco de Esquerda,1310,BE
+PT,4,prtvtapt,2,CDS/PP - Centro Democrático Social/Partido Popular,1308,CDS/PP
+PT,4,prtvtapt,3,PCP-PEV - Partido Comunista Português - Partido Ecologista o,310,PCP
+PT,4,prtvtapt,4,PCTP-MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTP/MRPP
+PT,4,prtvtapt,6,PH - Partido Humanista,2893,1-perc
+PT,4,prtvtapt,7,PND - Partido da Nova Democracia,1095,PND
+PT,4,prtvtapt,8,PNR - Partido Nacional Renovador,2893,1-perc
+PT,4,prtvtapt,10,PSD - Partido Social Democrata,1359,PPD/PSD
+PT,4,prtvtapt,11,PS - Partido Socialista,655,PS
+PT,4,prtvtapt,12,Votou em branco / nulo,3074,tech
+PT,4,prtvtapt,14,Not applicable,,
+PT,4,prtvtapt,15,Refusal,,
+PT,4,prtvtapt,16,Don't know,,
+PT,5,prtvtbpt,1,Bloco de Esquerda (BE),1310,BE
+PT,5,prtvtbpt,2,Centro Democrático Social - Partido Popular (CDS-PP),1308,CDS/PP
+PT,5,prtvtbpt,3,Coligação Democrática Unitária (CDU),284,CDU
+PT,5,prtvtbpt,4,Partido Comunista dos Trabalhadores Portugueses/Movimento Re,310,PCP
+PT,5,prtvtbpt,6,Partido Humanista (PH),2893,1-perc
+PT,5,prtvtbpt,7,Nova democracia (PND),1095,PND
+PT,5,prtvtbpt,8,Partido Nacional Renovador (PNR),2893,1-perc
+PT,5,prtvtbpt,9,Partido Operário de Unidade Socialista (POUS),1106,POUS/PST
+PT,5,prtvtbpt,10,Partido Social Democrata (PSD),1359,PPD/PSD
+PT,5,prtvtbpt,11,Partido Socialista (PS),655,PS
+PT,5,prtvtbpt,12,Votou em branco / nulo,3074,tech
+PT,5,prtvtbpt,13,Outro,,
+PT,5,prtvtbpt,14,Not applicable,,
+PT,5,prtvtbpt,15,Refusal,,
+PT,5,prtvtbpt,16,Don't know,,
+PT,6,prtvtbpt,1,Bloco de Esquerda (BE),1310,BE
+PT,6,prtvtbpt,2,Centro Democrático Social - Partido Popular (CDS-PP),1308,CDS/PP
+PT,6,prtvtbpt,3,Coligação Democrática Unitária (CDU),284,CDU
+PT,6,prtvtbpt,4,Partido Comunista dos Trabalhadores Portugueses/Movimento Re,310,PCP
+PT,6,prtvtbpt,5,Partido Democrático do Atlântico (PDA),2893,1-perc
+PT,6,prtvtbpt,7,Nova democracia (PND),1095,PND
+PT,6,prtvtbpt,8,Partido Nacional Renovador (PNR),2893,1-perc
+PT,6,prtvtbpt,10,Partido Social Democrata (PSD),1359,PPD/PSD
+PT,6,prtvtbpt,11,Partido Socialista (PS),655,PS
+PT,6,prtvtbpt,12,Votou em branco / nulo,3074,tech
+PT,6,prtvtbpt,13,Outro,,
+PT,6,prtvtbpt,14,Not applicable,,
+PT,6,prtvtbpt,15,Refusal,,
+PT,6,prtvtbpt,16,Don't know,,
+PT,7,prtvtbpt,1,Bloco de Esquerda (BE),1310,BE
+PT,7,prtvtbpt,2,Centro Democrático Social - Partido Popular (CDS-PP),1308,CDS/PP
+PT,7,prtvtbpt,3,Coligação Democrática Unitária (CDU),284,CDU
+PT,7,prtvtbpt,4,Partido Comunista dos Trabalhadores Portugueses/Movimento Re,310,PCP
+PT,7,prtvtbpt,7,Nova democracia (PND),1095,PND
+PT,7,prtvtbpt,8,Partido Nacional Renovador (PNR),2893,1-perc
+PT,7,prtvtbpt,10,Partido Social Democrata (PSD),1359,PPD/PSD
+PT,7,prtvtbpt,11,Partido Socialista (PS),655,PS
+PT,7,prtvtbpt,12,Votou em branco / nulo,3074,tech
+PT,7,prtvtbpt,13,Outro,,
+PT,7,prtvtbpt,14,Not applicable,,
+PT,7,prtvtbpt,15,Refusal,,
+PT,7,prtvtbpt,16,Don't know,,
+PT,8,prtvtcpt,1,PTP-MAS - Agir,,
+PT,8,prtvtcpt,2,B.E. - Bloco de Esquerda,1310,BE
+PT,8,prtvtcpt,3,PCP-PEV - CDU - Coligação Democrática Unitária,284,CDU
+PT,8,prtvtcpt,4,JPP - Juntos pelo Povo,,
+PT,8,prtvtcpt,5,L/TDA - LIVRE/Tempo de Avançar,3225,L
+PT,8,prtvtcpt,6,NC - Nós - Cidadãos!,7358,NC
+PT,8,prtvtcpt,7,PPV/CDC - Partido Cidadania e Democracia Cristã,,
+PT,8,prtvtcpt,8,PCTP/MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTPMRPP
+PT,8,prtvtcpt,9,MPT - Partido da Terra,3226,MPT PT
+PT,8,prtvtcpt,10,PDR - Partido Democrático Republicano,4513,PDR
+PT,8,prtvtcpt,11,PNR - Partido Nacional Renovador,,
+PT,8,prtvtcpt,12,PPM - Partido Popular Monárquico,1480,PPM
+PT,8,prtvtcpt,13,PS - Partido Socialista,655,PS
+PT,8,prtvtcpt,14,PURP - Partido Unido dos Reformados e Pensionistas,,
+PT,8,prtvtcpt,15,PAN - Pessoas-Animais-Natureza,97,PAN
+PT,8,prtvtcpt,16,PPD-PSD/CDS-PP - Portugal à Frente,5939,PF
+PT,8,prtvtcpt,17,Votou em branco/ nulo,3074,tech
+PT,9,prtvtcpt,2,B.E. - Bloco de Esquerda,1310,BE
+PT,9,prtvtcpt,3,PCP-PEV - CDU - Coligação Democrática Unitária,284,CDU
+PT,9,prtvtcpt,5,L/TDA - LIVRE/Tempo de Avançar,3225,L
+PT,9,prtvtcpt,8,PCTP/MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTP/MRPP
+PT,9,prtvtcpt,11,PNR - Partido Nacional Renovador,2893,1-perc
+PT,9,prtvtcpt,13,PS - Partido Socialista,655,PS
+PT,9,prtvtcpt,15,PAN - Pessoas-Animais-Natureza,97,PAN
+PT,9,prtvtcpt,16,PPD-PSD/CDS-PP - Portugal à Frente,5939,PàF
+PT,9,prtvtcpt,17,Votou em branco/ nulo,3074,tech
+PT,10,prtvtdpt,1,A - Aliança,7357,A
+PT,10,prtvtdpt,2,B.E. - Bloco de Esquerda,1310,BE
+PT,10,prtvtdpt,3,CDS-PP - CDS-Partido Popular,1308,CDSPP
+PT,10,prtvtdpt,4,CHEGA,8182,CH
+PT,10,prtvtdpt,5,IL - Iniciativa Liberal,8640,IL
+PT,10,prtvtdpt,6,JPP - Juntos pelo Povo0,,
+PT,10,prtvtdpt,7,L - LIVRE,3225,L
+PT,10,prtvtdpt,8,MAS - Movimento Alternativa Socialista0,,
+PT,10,prtvtdpt,9,MPT - Partido da Terra,3226,MPT PT
+PT,10,prtvtdpt,10,NC - Nós  Cidadãos!,7358,NC
+PT,10,prtvtdpt,11,PAN - Pessoas-Animais-Natureza,97,PAN
+PT,10,prtvtdpt,12,PCP-PEV - CDU - Coligação Democrática Unitária,284,CDU
+PT,10,prtvtdpt,13,PCTP/MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTPMRPP
+PT,10,prtvtdpt,14,PDR - Partido Democrático Republicano,4513,PDR
+PT,10,prtvtdpt,15,PNR - Partido Nacional Renovador,6313,PNR
+PT,10,prtvtdpt,16,PPD/PSD - Partido Social Democrata,1359,PPDPSD
+PT,10,prtvtdpt,17,PPM - Partido Popular Monárquico,1480,PPM
+PT,10,prtvtdpt,18,PS - Partido Socialista,655,PS
+PT,10,prtvtdpt,19,PTP - Partido Trabalhista Português0,,
+PT,10,prtvtdpt,20,PURP - Partido Unido dos Reformados e Pensionistas0,,
+PT,10,prtvtdpt,21,R.I.R. - Reagir Incluir Reciclar0,,
+PT,10,prtvtdpt,22,Votou em branco/ nulo,,
+PT,10,prtvtdpt,23,Other,,
+PT,10,prtvtdpt,66,Not applicable,,
+PT,10,prtvtdpt,77,Refusal,,
+PT,10,prtvtdpt,88,Don't know,,
+PT,10,prtvtdpt,99,No answer,,
+PT,11,prtvtept,1,A - Aliança,7357,A
+PT,11,prtvtept,2,ADN - Alternativa Democrática Nacional0,,
+PT,11,prtvtept,3,B.E. - Bloco de Esquerda,1310,BE
+PT,11,prtvtept,4,CDS-PP - CDS-Partido Popular,1308,CDSPP
+PT,11,prtvtept,5,CHEGA,8182,CH
+PT,11,prtvtept,6,E - Ergue-te0,,
+PT,11,prtvtept,7,IL - Iniciativa Liberal,8640,IL
+PT,11,prtvtept,8,JPP - Juntos pelo Povo0,,
+PT,11,prtvtept,9,L - LIVRE,3225,L
+PT,11,prtvtept,10,MAS - Movimento Alternativa Socialista0,,
+PT,11,prtvtept,11,MPT - Partido da Terra,3226,MPT PT
+PT,11,prtvtept,12,NC - Nós  Cidadãos!,7358,NC
+PT,11,prtvtept,13,PAN - Pessoas-Animais-Natureza,97,PAN
+PT,11,prtvtept,14,PCP-PEV - CDU - Coligação Democrática Unitária,284,CDU
+PT,11,prtvtept,15,PCTP/MRPP - Partido Comunista dos Trabalhadores Portugueses,857,PCTPMRPP
+PT,11,prtvtept,16,PPD/PSD - Partido Social Democrata,1359,PPDPSD
+PT,11,prtvtept,17,PPM - Partido Popular Monárquico,1480,PPM
+PT,11,prtvtept,18,PS - Partido Socialista,655,PS
+PT,11,prtvtept,19,PTP - Partido Trabalhista Português0,,
+PT,11,prtvtept,20,R.I.R. - Reagir Incluir Reciclar0,,
+PT,11,prtvtept,21,VP – Volt Portugal0,,
+PT,11,prtvtept,22,Votou em branco/ nulo,,
+PT,11,prtvtept,23,Other,,
+PT,11,prtvtept,66,Not applicable,,
+PT,11,prtvtept,77,Refusal,,
+PT,11,prtvtept,88,Don't know,,
+PT,11,prtvtept,99,No answer,,
+RS,10,prtvtbrs,1,Aleksandar Vučić — Zajedno možemo sve,,
+RS,10,prtvtbrs,2,Ivica Dačić — Premijer Srbije,,
+RS,10,prtvtbrs,3,Savez vojvođanskih Mađara — Ištvan Pastor,,
+RS,10,prtvtbrs,4,Dr Vojislav Šešelj - Srpska radikalna stranka,,
+RS,10,prtvtbrs,5,Marinika Tepić — Ujedinjeni za pobedu Srbije,,
+RS,10,prtvtbrs,6,Dr Miloš Jovanović – Nada za Srbiju – Srpska koalicija Nada – Nacionalno demokratska alternativa – Demokratska stranka Srbije – Za Kraljevinu Srbiju (Monarhisti) – Vojislav Mihailović,,
+RS,10,prtvtbrs,7,Milica Đurđević Stamenkovski - Srpska stranka Zavetnici,,
+RS,10,prtvtbrs,8,Muftijin amanet — Stranka pravde i pomirenja — Usame Zukorlić,,
+RS,10,prtvtbrs,9,Moramo — Akcija — Ekološki ustanak — Ćuta — Ne davimo Beograd — Nebojša Zelenović,,
+RS,10,prtvtbrs,10,Suverenisti — Saša Radulović — Milan Stamatović — dr Jovana Stojković,,
+RS,10,prtvtbrs,11,Boško Obradović – Srpski pokret Dveri – Poks – Miloš Parandilović – Patriotski blok za obnovu Kraljevine Srbije,,
+RS,10,prtvtbrs,12,,,
+RS,10,prtvtbrs,13,SDA Sandžaka - dr Sulejman Ugljanin SDA Sandžaka - dr. Sulejman Ugljanin,,
+RS,10,prtvtbrs,14,Boris Tadić – Ajmo Ljudi – Socijaldemokratska stranka – Nova stranka – 1 od 5 miliona – Tolerancija Srbije – „Ujedinjeni pokret zelenih Srbije“ – Bošnjaĉka graĊanska stranka – Stranka Crnogoraca,,
+RS,10,prtvtbrs,15,Alternativa za promene — Albanska demokratska alternativa,,
+RS,10,prtvtbrs,16,Koalicija Albanaca Preševske doline,,
+RS,10,prtvtbrs,17,Otete bebe — Ana Pejić,,
+RS,10,prtvtbrs,18,Romska partija — Srđan Šajn,,
+RS,10,prtvtbrs,19,,,
+RS,10,prtvtbrs,20,Other,,
+RS,10,prtvtbrs,21,Invalid ballot,,
+RS,10,prtvtbrs,31,Aleksandar Vučić — Srbija ne sme da stane,,
+RS,10,prtvtbrs,32,Ivica Dačić — Premijer Srbije,,
+RS,10,prtvtbrs,33,Dr Vojislav Šešelj - Srpska radikalna stranka,,
+RS,10,prtvtbrs,34,Milica Đurđević Stamenkovski — Boško Obradović — Nacionalno okupljanje — Državotvorna snaga — Srpska stranka Zavetnici — Srpski pokret Dveri,,
+RS,10,prtvtbrs,35,dr Miloš Jovanović — NADA za Srbiju — Srpska koalicija NADA — Nacionalno demokratska alternativa — Nova demokratska stranka Srbije (Novi DSS) — Pokret obnove Kraljevine Srbije (POKS) — Vojislav Mihailović,,
+RS,10,prtvtbrs,36,,,
+RS,10,prtvtbrs,37,Srbija protiv nasilja — Miroslav Miki Aleksić — Marinika Tepić,,
+RS,10,prtvtbrs,38,Usame Zukorlić — Ujedinjeni za pravdu — Stranka pravde i pomirenja — Bošnjaci Sandžaka — Tomislav Žigmanov — Demokratski savez Hrvata u Vojvodini,,
+RS,10,prtvtbrs,39,SDA Sandžaka - Dr. Sulejman Ugljanin,,
+RS,10,prtvtbrs,40,Zajedno za budućnost i razvoj — Koalicija za mir i toleranciju,,
+RS,10,prtvtbrs,41,,,
+RS,10,prtvtbrs,42,,,
+RS,10,prtvtbrs,43,Politička borba Albanaca se nastavlja — Šaip Kamberi,,
+RS,10,prtvtbrs,44,,,
+RS,10,prtvtbrs,45,Srbija na zapadu — Zoran Vuletić — Nemanja Milošević — Da se struka pita — Vladimir Kovačević,,
+RS,10,prtvtbrs,46,RUSKA STRANKA - SLOBODAN NIKOLIĆ,,
+RS,10,prtvtbrs,47,Čedomir Jovanović — Mora drugačije,,
+RS,10,prtvtbrs,48,Albanska demokratska alternativa — Ujedinjena dolina,,
+RS,10,prtvtbrs,49,Nothing,,
+RS,10,prtvtbrs,50,Other,,
+RS,10,prtvtbrs,51,Invalid ballot,,
+RS,10,prtvtbrs,66,Not applicable*,,
+RS,10,prtvtbrs,77,Refusal*,,
+RS,10,prtvtbrs,88,Don't know*,,
+RS,10,prtvtbrs,99,No answer,,
+RU,3,prtvtru,1,United Russia (ER),2256,ER
+RU,3,prtvtru,2,Communist Party of the Russian Federation (KPRF),2236,KPRF
+RU,3,prtvtru,3,Liberal Democratic Party of Russia (LDPR),2245,LDPR
+RU,3,prtvtru,4,Rodina,2246,Rodina
+RU,3,prtvtru,5,Union of Right Forces (SPS),2255,SPS
+RU,3,prtvtru,6,Yabloko,2252,Yabloko
+RU,3,prtvtru,7,Agrarian Party of Russia (APR),2235,APR
+RU,3,prtvtru,8,Russian party of pensioners and party of social justice,5823,RPPSS
+RU,3,prtvtru,10,Party of the development of entrepreneurship,2900,1-perc
+RU,3,prtvtru,20,Edinenie,2242,Y
+RU,3,prtvtru,21,Against all,,
+RU,3,prtvtru,22,Not applicable,,
+RU,3,prtvtru,23,Refusal,,
+RU,3,prtvtru,24,Don't know,,
+RU,4,prtvtaru,1,United Russia (ER),2256,ER
+RU,4,prtvtaru,2,Communist Party of the Russian Federation (KPRF),2236,KPRF
+RU,4,prtvtaru,3,Liberal Democratic Party of Russia (LDPR),2245,LDPR
+RU,4,prtvtaru,4,Union of Right Forces (SPS),2255,SPS
+RU,4,prtvtaru,5,Yabloko,2252,Yabloko
+RU,4,prtvtaru,6,Agrarian Party of Russia (APR),2235,APR
+RU,4,prtvtaru,7,Party of Revival of Russia – Russian Party of Life,2900,1-perc
+RU,4,prtvtaru,8,Fair Russia (SR),2244,SR
+RU,4,prtvtaru,9,Green Party,5822,REP-Z
+RU,4,prtvtaru,10,Not applicable,,
+RU,4,prtvtaru,11,Refusal,,
+RU,4,prtvtaru,12,Don't know,,
+RU,4,prtvtaru,13,No answer,,
+RU,5,prtvtbru,1,United Russia (ER),2256,ER
+RU,5,prtvtbru,2,Communist Party of the Russian Federation (KPRF),2236,KPRF
+RU,5,prtvtbru,3,Liberal Democratic Party of Russia (LDPR),2245,LDPR
+RU,5,prtvtbru,4,Union of Right Forces (SPS),2255,SPS
+RU,5,prtvtbru,5,Yabloko,2252,Yabloko
+RU,5,prtvtbru,6,Agrarian Party of Russia (APR),2235,APR
+RU,5,prtvtbru,7,Fair Russia (SR),2244,SR
+RU,5,prtvtbru,8,Not applicable,,
+RU,5,prtvtbru,9,Refusal,,
+RU,5,prtvtbru,10,Don't know,,
+RU,6,prtvtcru,1,United Russia (ER),2256,ER
+RU,6,prtvtcru,2,Communist Party of the Russian Federation (KPRF),2236,KPRF
+RU,6,prtvtcru,3,Liberal Democratic Party of Russia (LDPR),2245,LDPR
+RU,6,prtvtcru,4,Yabloko,2252,Yabloko
+RU,6,prtvtcru,5,Fair Russia (SR),2244,SR
+RU,6,prtvtcru,6,Just Cause,2244,SR
+RU,6,prtvtcru,7,Patriots of Russia,2900,1-perc
+RU,6,prtvtcru,8,Not applicable,,
+RU,6,prtvtcru,9,Refusal,,
+RU,6,prtvtcru,10,Don't know,,
+RU,8,prtvtdru,1,United Russia (ER),2256,ER
+RU,8,prtvtdru,2,Communist Party of the Russian Federation (KPRF),2236,KPRF
+RU,8,prtvtdru,4,Rodina,2246,Rodina
+RU,8,prtvtdru,6,Yabloko,2252,Yabloko
+RU,8,prtvtdru,8,Russian party of pensioners and party of social justice,5823,RPPSS
+RU,8,prtvtdru,11,Fair Russia (SR),2244,SR
+RU,8,prtvtdru,12,Party of Growth,6739,PoG
+RU,8,prtvtdru,13,LDPR,2245,LDPR
+RU,8,prtvtdru,15,Green Party,5822,REPZ
+RU,8,prtvtdru,16,Patriots of Russia,8362,PR
+RU,8,prtvtdru,17,PARNAS,2248,RPRPNS
+RU,8,prtvtdru,18,Civic Platform,,
+RU,8,prtvtdru,20,Communists of Russia,6759,CR
+SE,1,prtvtse,1,Centre party,199,B/C
+SE,1,prtvtse,2,Liberals,1274,Fpl / L
+SE,1,prtvtse,3,Christian democrats,651,KD
+SE,1,prtvtse,4,Green party,456,MP
+SE,1,prtvtse,5,Conservative,690,AV / H / HP / M
+SE,1,prtvtse,6,Social democrats,487,S
+SE,1,prtvtse,7,Left,830,V
+SE,1,prtvtse,8,Other,,
+SE,1,prtvtse,9,Not applicable,,
+SE,1,prtvtse,10,Refusal,,
+SE,1,prtvtse,11,Don't know,,
+SE,2,prtvtse,1,Centre party,199,B/C
+SE,2,prtvtse,2,Liberals,1274,Fpl / L
+SE,2,prtvtse,3,Christian democrats,651,KD
+SE,2,prtvtse,4,Green party,456,MP
+SE,2,prtvtse,5,Conservative,690,AV / H / HP / M
+SE,2,prtvtse,6,Social democrats,487,S
+SE,2,prtvtse,7,Left,830,V
+SE,2,prtvtse,8,Other,,
+SE,2,prtvtse,9,Not applicable,,
+SE,2,prtvtse,10,Refusal,,
+SE,2,prtvtse,11,Don't know,,
+SE,2,prtvtse,12,No answer,,
+SE,3,prtvtse,1,Centre party,199,B/C
+SE,3,prtvtse,2,Liberals,1274,Fpl / L
+SE,3,prtvtse,3,Christian democrats,651,KD
+SE,3,prtvtse,4,Green party,456,MP
+SE,3,prtvtse,5,Conservative,690,AV / H / HP / M
+SE,3,prtvtse,6,Social democrats,487,S
+SE,3,prtvtse,7,Left,830,V
+SE,3,prtvtse,8,Other,,
+SE,3,prtvtse,9,Not applicable,,
+SE,3,prtvtse,10,Refusal,,
+SE,3,prtvtse,11,Don't know,,
+SE,3,prtvtse,12,No answer,,
+SE,4,prtvtse,1,Centre party,199,B/C
+SE,4,prtvtse,2,Liberals,1274,Fpl / L
+SE,4,prtvtse,3,Christian democrats,651,KD
+SE,4,prtvtse,4,Green party,456,MP
+SE,4,prtvtse,5,Conservative,690,AV / H / HP / M
+SE,4,prtvtse,6,Social democrats,487,S
+SE,4,prtvtse,7,Left,830,V
+SE,4,prtvtse,8,Other,,
+SE,4,prtvtse,9,Not applicable,,
+SE,4,prtvtse,10,Refusal,,
+SE,4,prtvtse,11,Don't know,,
+SE,4,prtvtse,12,No answer,,
+SE,5,prtvtase,1,Centern,199,B/C
+SE,5,prtvtase,2,Folkpartiet liberalerna,1274,Fpl / L
+SE,5,prtvtase,3,Kristdemokraterna,651,KD
+SE,5,prtvtase,4,Miljöpartiet de gröna,456,MP
+SE,5,prtvtase,5,Moderata samlingspartiet,690,AV / H / HP / M
+SE,5,prtvtase,6,Socialdemokraterna,487,S
+SE,5,prtvtase,7,Vänsterpartiet,830,V
+SE,5,prtvtase,8,FI (Feministiskt initiativ),1240,Fi
+SE,5,prtvtase,9,Junilistan,1093,Jl
+SE,5,prtvtase,10,Sverigedemokraterna,409,SD
+SE,5,prtvtase,11,Annat parti,,
+SE,5,prtvtase,12,Not applicable,,
+SE,5,prtvtase,13,Refusal,,
+SE,5,prtvtase,14,Don't know,,
+SE,5,prtvtase,15,No answer,,
+SE,6,prtvtbse,1,Centern,199,B/C
+SE,6,prtvtbse,2,Folkpartiet liberalerna,1274,Fpl / L
+SE,6,prtvtbse,3,Kristdemokraterna,651,KD
+SE,6,prtvtbse,4,Miljöpartiet de gröna,456,MP
+SE,6,prtvtbse,5,Moderata samlingspartiet,690,AV / H / HP / M
+SE,6,prtvtbse,6,Socialdemokraterna,487,S
+SE,6,prtvtbse,7,Vänsterpartiet,830,V
+SE,6,prtvtbse,8,FI (Feministiskt initiativ),1240,Fi
+SE,6,prtvtbse,9,Piratpartiet,1485,PP
+SE,6,prtvtbse,10,Sverigedemokraterna,409,SD
+SE,6,prtvtbse,11,Annat parti,,
+SE,6,prtvtbse,12,Not applicable,,
+SE,6,prtvtbse,13,Refusal,,
+SE,6,prtvtbse,14,Don't know,,
+SE,7,prtvtbse,1,Centern,199,B/C
+SE,7,prtvtbse,2,Folkpartiet liberalerna,1274,Fpl / L
+SE,7,prtvtbse,3,Kristdemokraterna,651,KD
+SE,7,prtvtbse,4,Miljöpartiet de gröna,456,MP
+SE,7,prtvtbse,5,Moderata samlingspartiet,690,AV / H / HP / M
+SE,7,prtvtbse,6,Socialdemokraterna,487,S
+SE,7,prtvtbse,7,Vänsterpartiet,830,V
+SE,7,prtvtbse,8,FI (Feministiskt initiativ),1240,Fi
+SE,7,prtvtbse,9,Piratpartiet,1485,PP
+SE,7,prtvtbse,10,Sverigedemokraterna,409,SD
+SE,7,prtvtbse,11,Annat parti,,
+SE,7,prtvtbse,12,Not applicable,,
+SE,7,prtvtbse,13,Refusal,,
+SE,7,prtvtbse,14,Don't know,,
+SE,8,prtvtbse,1,Centern,199,B/C
+SE,8,prtvtbse,2,Folkpartiet liberalerna,1274,Fpl / L
+SE,8,prtvtbse,3,Kristdemokraterna,651,KD
+SE,8,prtvtbse,4,Miljöpartiet de gröna,456,MP
+SE,8,prtvtbse,5,Moderata samlingspartiet,690,AV / H / HP / M
+SE,8,prtvtbse,6,Socialdemokraterna,487,S
+SE,8,prtvtbse,7,Vänsterpartiet,830,V
+SE,8,prtvtbse,8,FI (Feministiskt initiativ),1240,Fi
+SE,8,prtvtbse,9,Piratpartiet,1485,PP
+SE,8,prtvtbse,10,Sverigedemokraterna,409,SD
+SE,8,prtvtbse,11,Annat parti,,
+SE,8,prtvtbse,12,Not applicable,,
+SE,8,prtvtbse,13,Refusal,,
+SE,8,prtvtbse,14,Don't know,,
+SE,9,prtvtcse,1,Centern,199,C
+SE,9,prtvtcse,2,Folkpartiet liberalerna,1274,FP
+SE,9,prtvtcse,3,Kristdemokraterna,651,KD
+SE,9,prtvtcse,4,Miljöpartiet de gröna,456,MP
+SE,9,prtvtcse,5,Moderata samlingspartiet,690,M
+SE,9,prtvtcse,6,Socialdemokraterna,487,S
+SE,9,prtvtcse,7,Vänsterpartiet,830,V
+SE,9,prtvtcse,8,FI (Feministiskt initiativ),1240,FI
+SE,9,prtvtcse,9,Sverigedemokraterna,409,SD
+SE,10,prtvtdse,1,Centern,199,B/C
+SE,10,prtvtdse,2,Kristdemokraterna,651,KD
+SE,10,prtvtdse,3,Liberalerna,1274,Fpl L
+SE,10,prtvtdse,4,Miljöpartiet de gröna,456,MP
+SE,10,prtvtdse,5,Moderata samlingspartiet,690,AV / H / HP / M
+SE,10,prtvtdse,6,Socialdemokraterna,487,S
+SE,10,prtvtdse,7,Sverigedemokraterna,409,SD
+SE,10,prtvtdse,8,Vänsterpartiet,830,V
+SE,10,prtvtdse,9,Annat parti,,
+SE,10,prtvtdse,66,Not applicable,,
+SE,10,prtvtdse,77,Refusal,,
+SE,10,prtvtdse,88,Don't know,,
+SE,10,prtvtdse,99,No answer,,
+SE,11,prtvtdse,1,Centern,199,C
+SE,11,prtvtdse,2,Kristdemokraterna,651,KD
+SE,11,prtvtdse,3,Liberalerna,1274,FP
+SE,11,prtvtdse,4,Miljöpartiet de gröna,456,MP
+SE,11,prtvtdse,5,Moderata samlingspartiet,690,M
+SE,11,prtvtdse,6,Socialdemokraterna,487,S
+SE,11,prtvtdse,7,Sverigedemokraterna,409,SD
+SE,11,prtvtdse,8,Vänsterpartiet,830,V
+SI,1,prtvtsi,1,Democratic Party of Pensioners of Slovenia (DESUS),467,DeSUS
+SI,1,prtvtsi,2,Liberal Democracy of Slovenia (LDS),975,LDS
+SI,1,prtvtsi,3,Slovene People's Party (SLS),764,SLS
+SI,1,prtvtsi,4,Slovene National Party (SNS),96,SNS
+SI,1,prtvtsi,5,Social Democratic Party of Slovenia (SDS),472,SDS
+SI,1,prtvtsi,6,New Slovenia - Christian People's Party (NSi),1618,NSi
+SI,1,prtvtsi,7,United List of Social Democrats (ZLSD),1403,SD/ZLSD
+SI,1,prtvtsi,8,Slovene Youth Party (SMS),1401,SMS
+SI,1,prtvtsi,9,Other,,
+SI,1,prtvtsi,10,Not applicable,,
+SI,1,prtvtsi,11,Refusal,,
+SI,1,prtvtsi,12,Don't know,,
+SI,1,prtvtsi,13,No answer,,
+SI,2,prtvtasi,1,Slovenian Democratic Party - SDS,472,SDS
+SI,2,prtvtasi,2,Liberal Democracy of Slovenia - LDS,975,LDS
+SI,2,prtvtasi,3,United List of Social Democrats - ZLSD,1403,SD/ZLSD
+SI,2,prtvtasi,4,New Slovenia - Christian Peoples Party - NSi,1618,NSi
+SI,2,prtvtasi,5,Slovene Peoples Party - SLS,764,SLS
+SI,2,prtvtasi,6,Slovene National Party - SNS,96,SNS
+SI,2,prtvtasi,7,Democratic Party of Pensioners of Slovenia - DESUS,467,DeSUS
+SI,2,prtvtasi,8,Other,,
+SI,2,prtvtasi,9,Not applicable,,
+SI,2,prtvtasi,10,Refusal,,
+SI,2,prtvtasi,11,Don't know,,
+SI,2,prtvtasi,12,No answer,,
+SI,3,prtvtbsi,1,Democratic Party of Pensioners of Slovenia - DESUS,467,DeSUS
+SI,3,prtvtbsi,2,Liberal Democracy of Slovenia - LDS,975,LDS
+SI,3,prtvtbsi,3,Slovene Peoples Party - SLS,764,SLS
+SI,3,prtvtbsi,4,Slovene National Party - SNS,96,SNS
+SI,3,prtvtbsi,5,Slovenian Democratic Party- SDS,472,SDS
+SI,3,prtvtbsi,6,New Slovenia - Christian Peoples Party - NSi,1618,NSi
+SI,3,prtvtbsi,7,Social Democrats - SD,1403,SD
+SI,3,prtvtbsi,8,Other,,
+SI,3,prtvtbsi,9,Not applicable,,
+SI,3,prtvtbsi,10,Refusal,,
+SI,3,prtvtbsi,11,Don't know,,
+SI,4,prtvtcsi,1,Democratic Party of Pensioners of Slovenia - DESUS,467,DeSUS
+SI,4,prtvtcsi,2,Liberal Democracy of Slovenia - LDS,975,LDS
+SI,4,prtvtcsi,3,LIPA  - Party,881,LIPA
+SI,4,prtvtcsi,4,New Slovenia - Christian Peoples Party - NSi,1618,NSi
+SI,4,prtvtcsi,5,Slovenian Democratic Party - SDS,472,SDS
+SI,4,prtvtcsi,6,Slovene Peoples Party - SLS,764,SLS
+SI,4,prtvtcsi,7,Slovene National Party - SNS,96,SNS
+SI,4,prtvtcsi,8,Social Democrats - SD,1403,SD
+SI,4,prtvtcsi,9,ZARES - New Politics,474,Zares
+SI,4,prtvtcsi,10,Other,,
+SI,4,prtvtcsi,11,Not applicable,,
+SI,4,prtvtcsi,12,Refusal,,
+SI,4,prtvtcsi,13,Don't know,,
+SI,4,prtvtcsi,14,No answer,,
+SI,5,prtvtcsi,1,Democratic Party of Pensioners of Slovenia - DESUS,467,DeSUS
+SI,5,prtvtcsi,2,Liberal Democracy of Slovenia - LDS,975,LDS
+SI,5,prtvtcsi,3,LIPA  - Party,881,LIPA
+SI,5,prtvtcsi,4,New Slovenia - Christian Peoples Party - NSi,1618,NSi
+SI,5,prtvtcsi,5,Slovenian Democratic Party - SDS,472,SDS
+SI,5,prtvtcsi,6,Slovene Peoples Party - SLS,764,SLS
+SI,5,prtvtcsi,7,Slovene National Party - SNS,96,SNS
+SI,5,prtvtcsi,8,Social Democrats - SD,1403,SD
+SI,5,prtvtcsi,9,ZARES - New Politics,474,Zares
+SI,5,prtvtcsi,10,Other,,
+SI,5,prtvtcsi,11,Not applicable,,
+SI,5,prtvtcsi,12,Refusal,,
+SI,5,prtvtcsi,13,Don't know,,
+SI,5,prtvtcsi,14,No answer,,
+SI,6,prtvtdsi,1,Democratic Party of Pensioners of Slovenia - DESUS,467,DeSUS
+SI,6,prtvtdsi,2,Liberal Democracy of Slovenia - LDS,975,LDS
+SI,6,prtvtdsi,3,New Slovenia - Christian Peoples Party - NSi,1618,NSi
+SI,6,prtvtdsi,4,Slovenian Democratic Party - SDS,472,SDS
+SI,6,prtvtdsi,5,Slovene Peoples Party - SLS,764,SLS
+SI,6,prtvtdsi,6,Social Democrats - SD,1403,SD
+SI,6,prtvtdsi,7,Positive Slovenia - PS,1773,LZJPS
+SI,6,prtvtdsi,8,Civic List - DL,98,DL
+SI,6,prtvtdsi,9,ZARES - New Politics,474,Zares
+SI,6,prtvtdsi,10,Slovene National Party - SNS,96,SNS
+SI,6,prtvtdsi,11,Party for Sustainable Development - TRS,1015,TRS
+SI,6,prtvtdsi,12,Other party,,
+SI,6,prtvtdsi,13,Not applicable,,
+SI,6,prtvtdsi,14,Refusal,,
+SI,6,prtvtdsi,15,Don't know,,
+SI,6,prtvtdsi,16,No answer,,
+SI,7,prtvtesi,1,DESUS - Demokraticna stranka upokojencev Slovenije,467,DeSUS
+SI,7,prtvtesi,2,DL - Državljanska lista,98,DL
+SI,7,prtvtesi,3,NSI - Nova Slovenija – Kršcanski demokrati,1618,NSi
+SI,7,prtvtesi,4,PS - Pozitivna Slovenija,1773,LZJPS
+SI,7,prtvtesi,5,SD - Socialni demokrati,1403,SD
+SI,7,prtvtesi,6,SDS - Slovenska demokratska stranka,472,SDS
+SI,7,prtvtesi,7,SLS  - Slovenska ljudska stranka,764,SLS
+SI,7,prtvtesi,8,SMC - Stranka Mira Cerarja,3098,SMC
+SI,7,prtvtesi,9,VERJAMEM - Stranka Igorja Šoltesa,3205,V
+SI,7,prtvtesi,10,ZAAB - Zavezništvo Alenke Bratušek,3114,ZaAB
+SI,7,prtvtesi,11,ZL - Združena levica (DSD - IDS in Stranka TRS),2276,ZL
+SI,7,prtvtesi,12,Other party,,
+SI,7,prtvtesi,13,Not applicable,,
+SI,7,prtvtesi,14,Refusal,,
+SI,7,prtvtesi,15,Don't know,,
+SI,7,prtvtesi,16,No answer,,
+SI,8,prtvtesi,1,DESUS - Demokraticna stranka upokojencev Slovenije,467,DeSUS
+SI,8,prtvtesi,2,DL - Državljanska lista,98,DL
+SI,8,prtvtesi,3,NSI - Nova Slovenija – Kršcanski demokrati,1618,NSi
+SI,8,prtvtesi,4,PS - Pozitivna Slovenija,1773,LZJPS
+SI,8,prtvtesi,5,SD - Socialni demokrati,1403,SD
+SI,8,prtvtesi,6,SDS - Slovenska demokratska stranka,472,SDS
+SI,8,prtvtesi,7,SLS  - Slovenska ljudska stranka,764,SLS
+SI,8,prtvtesi,8,SMC - Stranka Mira Cerarja,3098,SMC
+SI,8,prtvtesi,9,VERJAMEM - Stranka Igorja Šoltesa,3205,V
+SI,8,prtvtesi,10,ZAAB - Zavezništvo Alenke Bratušek,3114,ZaAB
+SI,8,prtvtesi,11,ZL - Združena levica (DSD - IDS in Stranka TRS),2276,ZL
+SI,9,prtvtfsi,1,DESUS - Demokraticna stranka upokojencev Slovenije,467,DeSUS
+SI,9,prtvtfsi,2,L - Levica,6131,L
+SI,9,prtvtfsi,3,LMŠ - Lista Marjana Šarca,6132,LMS
+SI,9,prtvtfsi,4,NSI - Nova Slovenija – Kršcanski demokrati,1618,NSi
+SI,9,prtvtfsi,5,PS - Pozitivna Slovenija,1773,LZJPS
+SI,9,prtvtfsi,6,SD - Socialni demokrati,1403,SD
+SI,9,prtvtfsi,7,SAB - Stranka Alenke Bratušek,3114,ZaAB SAB
+SI,9,prtvtfsi,8,SDS - Slovenska demokratska stranka,472,SDS
+SI,9,prtvtfsi,9,SLS - Slovenska ljudska stranka,764,SLS
+SI,9,prtvtfsi,10,SMC - Stranka modernega centra,3098,SMC
+SI,9,prtvtfsi,11,SNS - Slovenska nacionalna stranka,96,SNS
+SI,10,prtvtfsi,1,DESUS - Demokraticna stranka upokojencev Slovenije,467,DeSUS
+SI,10,prtvtfsi,2,L - Levica,6131,L
+SI,10,prtvtfsi,3,LMŠ - Lista Marjana Šarca,6132,LMS
+SI,10,prtvtfsi,4,NSI - Nova Slovenija – Kršcanski demokrati,1618,NSi
+SI,10,prtvtfsi,5,PS - Pozitivna Slovenija,1773,LZJPS
+SI,10,prtvtfsi,6,SD - Socialni demokrati,1403,SD
+SI,10,prtvtfsi,7,SAB - Stranka Alenke Bratušek,3114,ZaAB SAB
+SI,10,prtvtfsi,8,SDS - Slovenska demokratska stranka,472,SDS
+SI,10,prtvtfsi,9,SLS - Slovenska ljudska stranka,764,SLS
+SI,10,prtvtfsi,10,SMC - Stranka modernega centra,3098,SMC
+SI,10,prtvtfsi,11,SNS - Slovenska nacionalna stranka,96,SNS
+SI,11,prtvtgsi,1,DESUS - Demokraticna stranka upokojencev Slovenije,467,DeSUS
+SI,11,prtvtgsi,2,Državljansko gibanje Resni.ca0,,
+SI,11,prtvtgsi,3,Gibanje svoboda,9067,GS
+SI,11,prtvtgsi,4,L - Levica,6131,L
+SI,11,prtvtgsi,5,LMŠ - Lista Marjana Šarca,6132,LMS
+SI,11,prtvtgsi,6,NSI - Nova Slovenija – Kršcanski demokrati,1618,NSi
+SI,11,prtvtgsi,7,Povežimo Slovenijo (Konkretno -  Zeleni Slovenije - SLS - NLS - NS),,
+SI,11,prtvtgsi,8,SDS - Slovenska demokratska stranka,472,SDS
+SI,11,prtvtgsi,9,SNS - Slovenska nacionalna stranka,96,SNS
+SI,11,prtvtgsi,10,SD - Socialni demokrati,1403,SD
+SI,11,prtvtgsi,11,SAB - Stranka Alenke Bratušek,3114,ZaAB SAB
+SK,2,prtvtsk,1,HZDS Movement for a Democratic Slovakia,560,LS-HZDS
+SK,2,prtvtsk,2,SDKU Slovak Democratic Christian Union,1617,SDKU-DS
+SK,2,prtvtsk,3,SMER,311,Smer – SD
+SK,2,prtvtsk,4,SMK Party of Hungarian Coalition,349,SMK-MKP
+SK,2,prtvtsk,5,KDH Christian Democratic Movement,63,KDH
+SK,2,prtvtsk,6,ANO New Citizen's Alliance,217,ANO
+SK,2,prtvtsk,7,KSS Communist Party of Slovakia,340,KSS
+SK,2,prtvtsk,8,Other,,
+SK,2,prtvtsk,9,Not applicable,,
+SK,2,prtvtsk,10,Refusal,,
+SK,2,prtvtsk,11,Don't know,,
+SK,2,prtvtsk,12,No answer,,
+SK,3,prtvtask,1,Movement for a Democratic Slovakia (HZDS),560,LS-HZDS
+SK,3,prtvtask,2,Slovak Democratic Christian Union (SDKU),1617,SDKU-DS
+SK,3,prtvtask,3,SMER,311,Smer – SD
+SK,3,prtvtask,4,Party of Hungarian Coalition (SMK),349,SMK-MKP
+SK,3,prtvtask,5,Christian Democratic Movement (KDH),63,KDH
+SK,3,prtvtask,6,Slovak National Party (SNS),730,SNS
+SK,3,prtvtask,7,Other,,
+SK,3,prtvtask,8,Not applicable,,
+SK,3,prtvtask,9,Refusal,,
+SK,3,prtvtask,10,Don't know,,
+SK,3,prtvtask,11,No answer,,
+SK,4,prtvtask,1,Movement for a Democratic Slovakia (HZDS),560,LS-HZDS
+SK,4,prtvtask,2,Slovak Democratic Christian Union (SDKU),1617,SDKU-DS
+SK,4,prtvtask,3,SMER,311,Smer – SD
+SK,4,prtvtask,4,Party of Hungarian Coalition (SMK),349,SMK-MKP
+SK,4,prtvtask,5,Christian Democratic Movement (KDH),63,KDH
+SK,4,prtvtask,6,Slovak National Party (SNS),730,SNS
+SK,4,prtvtask,7,Other,,
+SK,4,prtvtask,8,Not applicable,,
+SK,4,prtvtask,9,Refusal,,
+SK,4,prtvtask,10,Don't know,,
+SK,4,prtvtask,11,No answer,,
+SK,5,prtvtbsk,1,Slovak National Party (SNS),730,SNS
+SK,5,prtvtbsk,2,Slovak Democratic Christian Union (SDKU),1617,SDKU-DS
+SK,5,prtvtbsk,3,SMER-Social Democracy,311,Smer – SD
+SK,5,prtvtbsk,4,Most-Híd,258,MH
+SK,5,prtvtbsk,5,Christian Democratic Movement (KDH),63,KDH
+SK,5,prtvtbsk,6,Freedom and Solidarity (SaS),1386,SaS
+SK,5,prtvtbsk,7,Other,,
+SK,5,prtvtbsk,8,Not applicable,,
+SK,5,prtvtbsk,9,Refusal,,
+SK,5,prtvtbsk,10,Don't know,,
+SK,5,prtvtbsk,11,No answer,,
+SK,6,prtvtcsk,1,Ordinary People and Independent Personalities (OLaNO),2130,OĽaNO
+SK,6,prtvtcsk,2,Slovak Democratic Christian Union (SDKU),1617,SDKU-DS
+SK,6,prtvtcsk,3,SMER-Social Democracy,311,Smer – SD
+SK,6,prtvtcsk,4,Most-Híd,258,MH
+SK,6,prtvtcsk,5,Christian Democratic Movement (KDH),63,KDH
+SK,6,prtvtcsk,6,Freedom and Solidarity (SaS),1386,SaS
+SK,6,prtvtcsk,7,Other,,
+SK,6,prtvtcsk,8,Not applicable,,
+SK,6,prtvtcsk,9,Refusal,,
+SK,6,prtvtcsk,10,Don't know,,
+SK,6,prtvtcsk,11,No answer,,
+SK,9,prtvtdsk,1,Obyčajní Ľudia a nezávislé osobnosti,2130,OLaNO
+SK,9,prtvtdsk,2,Slovenská národná strana (SNS),730,SNS
+SK,9,prtvtdsk,3,Smer – SD,311,Smer
+SK,9,prtvtdsk,4,Most–Híd,258,MH
+SK,9,prtvtdsk,5,ĽS Naše Slovensko,656,LsNS
+SK,9,prtvtdsk,6,Sloboda a Solidarita (SaS),1386,SaS
+SK,9,prtvtdsk,7,Sieť,4872,S
+SK,9,prtvtdsk,8,SME Rodina,4873,SR
+SK,10,prtvtesk,1,Obyčajní Ľudia a nezávislé osobnosti,2130,OLaNO
+SK,10,prtvtesk,2,Smer – SD,311,Smer SD
+SK,10,prtvtesk,3,SME Rodina,4873,SR
+SK,10,prtvtesk,4,ĽS Naše Slovensko,656,LsNS
+SK,10,prtvtesk,5,Pogresívne Slovensko - Spolu,7361,PS
+SK,10,prtvtesk,6,Sloboda a Solidarita (SaS),1386,SaS
+SK,10,prtvtesk,7,Za ľudí,8394,Za
+SK,10,prtvtesk,8,Other,,
+SK,10,prtvtesk,66,Not applicable,,
+SK,10,prtvtesk,77,Refusal,,
+SK,10,prtvtesk,88,Don't know,,
+SK,10,prtvtesk,99,No answer,,
+SK,11,prtvtesk,1,Obyčajní Ľudia a nezávislé osobnosti,2130,OLaNO
+SK,11,prtvtesk,2,Smer – SD,311,Smer
+SK,11,prtvtesk,3,SME Rodina,4873,SR
+SK,11,prtvtesk,4,ĽS Naše Slovensko,656,LsNS
+SK,11,prtvtesk,5,Pogresívne Slovensko - Spolu,7361,PS
+SK,11,prtvtesk,6,Sloboda a Solidarita (SaS),1386,SaS
+SK,11,prtvtesk,7,Za ľudí,8394,Za
+TR,2,prtvttr,1,AKP-Adalet ve Kalkinma Partisi,306,AKP
+TR,2,prtvttr,2,ANAP-Anavatan Partisi,1190,ANAP
+TR,2,prtvttr,3,BBP-Buyuk Birlik Partisi,1330,BBP
+TR,2,prtvttr,4,CHP-Cumhuriyet Halk Partisi,1060,CHP
+TR,2,prtvttr,5,DEHAP-DTH,1355,DEHAP
+TR,2,prtvttr,6,DSP-Demokratik Sol Parti,1740,DSP
+TR,2,prtvttr,7,DYP-Dogru Yol Partisi,351,DYP
+TR,2,prtvttr,8,GP-Genc Parti,159,GP
+TR,2,prtvttr,9,MHP-Milliyetci Hareket Partisi,1610,MHP
+TR,2,prtvttr,10,ODP- Ozgurluk ve Dayanisma Partisi,2958,1-perc
+TR,2,prtvttr,11,SP-Saadet Partisi,572,SP
+TR,2,prtvttr,12,SHP-Sosyal Demokrat Halkci Parti,1060,CHP
+TR,2,prtvttr,13,Other-minor parties,,
+TR,2,prtvttr,14,Cast blank/invalid ballot,3090,tech
+TR,2,prtvttr,15,Not applicable,,
+TR,2,prtvttr,17,Don't know,,
+TR,2,prtvttr,18,No answer,,
+TR,4,prtvtatr,1,Adalet Kalkinma Partisi (AKP),306,AKP
+TR,4,prtvtatr,2,Anavatan Partisi (ANAP),1190,ANAP
+TR,4,prtvtatr,3,Buyuk Birlik Partisi (BBP),1330,BBP
+TR,4,prtvtatr,4,Cumhuriyet Halk Partisi (CHP),1060,CHP
+TR,4,prtvtatr,5,Demokrat Parti (DP),899,DP
+TR,4,prtvtatr,6,Demokratik Toplum Partisi (DTP),1606,DTP
+TR,4,prtvtatr,7,Demokratik Sol Parti (DSP),1740,DSP
+TR,4,prtvtatr,9,Isci Partisi (IP),2958,1-perc
+TR,4,prtvtatr,10,Milliyetci Hareket Partisi (MHP),1610,MHP
+TR,4,prtvtatr,11,Ozgurluk Dayanisma Partisi (ODP),2958,1-perc
+TR,4,prtvtatr,12,Saadet Partisi (SP),572,SP
+TR,4,prtvtatr,13,Sosyal Demokrat Halkci Parti (SHP),1060,CHP
+TR,4,prtvtatr,14,T. Komunist Partisi (TKP),2958,1-perc
+TR,4,prtvtatr,15,Other party or independent candidate,,
+TR,4,prtvtatr,16,Cast invalid vote,3090,tech
+TR,4,prtvtatr,17,Not applicable,,
+TR,4,prtvtatr,18,Refusal,,
+TR,4,prtvtatr,19,Don't know,,
+UA,2,prtvtua,1,Communist Party of Ukraine,2220,KPU
+UA,2,prtvtua,2,Election bloc of Political Parties 'Victor Yushchenko Bloc ',2228,BYuT
+UA,2,prtvtua,3,Election bloc of Political Parties 'Democratic Party of Ukra,,
+UA,2,prtvtua,5,Election bloc of Political Parties 'Nataliya Vitrenko Bloc',2208,PSPU
+UA,2,prtvtua,6,The Green Party of Ukraine,2226,PZU
+UA,2,prtvtua,8,Communist Party of Workers and Peasants,,
+UA,2,prtvtua,9,All-Ukrainian Party 'New Power',,
+UA,2,prtvtua,10,Election bloc of Political Parties 'Juliya Tymoshenko electi,2228,BYuT
+UA,2,prtvtua,11,Party of Rehabilitation of Invalids of Ukraine,,
+UA,2,prtvtua,12,Communist Party of Ukraine (renew),,
+UA,2,prtvtua,13,Socialist Party of Ukraine,2211,SPU
+UA,2,prtvtua,14,Election bloc of Political Parties 'For One Ukraine!',2224,ZYU
+UA,2,prtvtua,15,Election bloc of Political Parties 'Unity',,
+UA,2,prtvtua,16,All-Ukrainian Labor Party,,
+UA,2,prtvtua,17,Liberal Party of Ukraine (renew),,
+UA,2,prtvtua,20,Election bloc of Political Parties 'Team of Winter Generatio,,
+UA,2,prtvtua,22,Peasant Party of Ukraine,,
+UA,2,prtvtua,23,Social-Democratic Party of Ukraine (united),2210,SDPU(O)
+UA,2,prtvtua,24,Election bloc of Political Parties 'People's Movement of Ukr,,
+UA,2,prtvtua,26,Election bloc of Political Parties 'ZUBR' (For Ukraine - Byel,,
+UA,2,prtvtua,27,Ukrainian Sea Party,,
+UA,2,prtvtua,28,Ukrainian Political Party 'Christian Movement',,
+UA,2,prtvtua,29,Social-democratic Party of Ukraine,,
+UA,2,prtvtua,30,Election bloc of Political Parties 'Ruses bloc',,
+UA,2,prtvtua,31,'Woman for the Future' All-Ukrainian Political Union,,
+UA,2,prtvtua,32,Political Party 'Apple',,
+UA,2,prtvtua,33,Party 'New Generation of Ukraine',,
+UA,2,prtvtua,34,Other (WRITE DOWN) ___,,
+UA,2,prtvtua,35,Not applicable,,
+UA,2,prtvtua,36,Refusal,,
+UA,2,prtvtua,37,Don't know,,
+UA,3,prtvtaua,1,Party of Regions,2234,PR
+UA,3,prtvtaua,2,Bloc of Yulia Tymoshenko,2228,BYuT
+UA,3,prtvtaua,3,Bloc 'Our Ukraine',2231,NUNS
+UA,3,prtvtaua,4,Socialist party of Ukraine,2211,SPU
+UA,3,prtvtaua,5,Communist party of Ukraine,2220,KPU
+UA,3,prtvtaua,6,Bloc of Natalya Vitrenko 'Peoples' opposition',,
+UA,3,prtvtaua,7,Peoples' bloc of Lytvyn,2230,LB
+UA,3,prtvtaua,8,Ukrainian Peoples' bloc of Kostenko and Plyusch,,
+UA,3,prtvtaua,9,Party 'Veche',,
+UA,3,prtvtaua,10,Civil bloc PORA-PRP,,
+UA,3,prtvtaua,11,Oppositional bloc 'NOT THIS WAY',,
+UA,3,prtvtaua,12,other,,
+UA,3,prtvtaua,13,against all,,
+UA,3,prtvtaua,14,Not applicable,,
+UA,3,prtvtaua,15,Refusal,,
+UA,3,prtvtaua,16,Don't know,,
+UA,4,prtvtbua,1,Block of Lytvyn,2230,LB
+UA,4,prtvtbua,2,Block of Yulia Tymoshenko,2228,BYuT
+UA,4,prtvtbua,3,Block 'Our Ukraine - People's self-defense',2231,NUNS
+UA,4,prtvtbua,4,Communist party of Ukraine,2220,KPU
+UA,4,prtvtbua,5,Party of regions,2234,PR
+UA,4,prtvtbua,6,Progressive socialist party of Ukraine,,
+UA,4,prtvtbua,7,Socialist party of Ukraine,2211,SPU
+UA,4,prtvtbua,8,Other,,
+UA,4,prtvtbua,9,Against all,,
+UA,4,prtvtbua,10,Not applicable,,
+UA,4,prtvtbua,11,Refusal,,
+UA,4,prtvtbua,12,Don't know,,
+UA,4,prtvtbua,13,No answer,,
+UA,5,prtvtbua,1,Block of Lytvyn,2230,LB
+UA,5,prtvtbua,2,Block of Yulia Tymoshenko,2228,BYuT
+UA,5,prtvtbua,3,Block 'Our Ukraine - People's self-defense',2231,NUNS
+UA,5,prtvtbua,4,Communist party of Ukraine,2220,KPU
+UA,5,prtvtbua,5,Party of regions,2234,PR
+UA,5,prtvtbua,6,Progressive socialist party of Ukraine,,
+UA,5,prtvtbua,7,Socialist party of Ukraine,2211,SPU
+UA,5,prtvtbua,8,Other,,
+UA,5,prtvtbua,9,Against all,,
+UA,5,prtvtbua,10,Not applicable,,
+UA,5,prtvtbua,11,Refusal,,
+UA,5,prtvtbua,12,Don't know,,
+UA,5,prtvtbua,13,No answer,,
+UA,6,prtvtcua,1,"All Ukrainian Union ""Fatherland""",3266,Fath
+UA,6,prtvtcua,2,"All Ukrainian Union ""Freedom""",3267,Fre
+UA,6,prtvtcua,3,Communist Party of Ukraine,2220,KPU
+UA,6,prtvtcua,4,UDAR (Ukrainian Democratic Alliance for Reform) of Vitali Kl,5825,UDAR-VK
+UA,6,prtvtcua,5,Party of Regions,2234,PR
+UA,6,prtvtcua,6,Other (Write in),,
+UA,6,prtvtcua,7,Not applicable,,
+UA,6,prtvtcua,8,Refusal,,
+UA,6,prtvtcua,9,Don't know,,
+UA,6,prtvtcua,10,No answer,,

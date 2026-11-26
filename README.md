@@ -1,0 +1,120 @@
+# Harmonised European Social Survey, rounds 1–11 (2002–2023)
+
+R code to build a respondent-level cumulative dataset from the European Social Survey (ESS), rounds 1–11 (2002–2023), with:
+
+- all ESS **institutional-trust items** (European Parliament, national parliament, politicians, parties, UN, legal system, police, scientists);
+- **household income harmonised across rounds**, bridging the 2008 change in the ESS income question;
+- **Oesch social class** (16, 8 and 5 classes) from ISCO-88 and ISCO-08;
+- **vote recall linked to party families**: each respondent's reference national election, Partyfacts, the Manifesto Project (MPDS2026a) and, for parties not yet coded there, the Chapel Hill Expert Survey.
+
+The code was developed for Caihuelas Navajas, Tirado Castro and Mayoral, "Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis", *European Union Politics*. The full replication materials for the article are published with it. This repository makes the harmonisation available on its own for other research.
+
+## Credits
+
+This work **builds on and extends Sophie E. Hill's [ess-cumulative](https://github.com/sophieehill/ess-cumulative)** (MIT licence), which built a cumulative ESS dataset for rounds 1–9 with basic demographics and vote intention. It also builds on:
+
+- Sophie E. Hill's [ess-partyfacts-crosswalk](https://github.com/sophieehill/ess-partyfacts-crosswalk), which links ESS party codes to Partyfacts. It is itself based on the original ESS–Partyfacts links, with contributions by Ryohei Mogi.
+- Denis Cohen's [ess-election-dates](https://github.com/denis-cohen/ess-election-dates), which gives the reference election for each ESS country-round (from ParlGov).
+- Daniel Oesch's [ESS syntax](https://people.unil.ch/danieloesch/scripts/) for his class schema.
+- [Partyfacts](https://partyfacts.herokuapp.com) (Döring & Regel 2019), the [Manifesto Project](https://manifesto-project.wzb.eu) (Lehmann et al. 2026) and the [Chapel Hill Expert Survey](https://www.chesdata.eu) (Rovny et al. 2025).
+
+If you use this code, please cite these sources as well as our article (see "How to cite").
+
+### What is new relative to ess-cumulative
+
+- ESS rounds 10 and 11, including the new interview-date format.
+- All institutional-trust items.
+- Household income harmonised across the 2008 change from absolute bands to national deciles (see below).
+- Party linkage by reference election. Where one Partyfacts id maps to several Manifesto parties (renamings, splits), each respondent gets the party that contested their reference election. Linking every match instead duplicates respondents (e.g. Slovenia's SDS, which would otherwise enter as both social democratic and conservative).
+- An extended and corrected ESS–Partyfacts crosswalk. It fills missing country-rounds (LT, LV, DK 2018, SE 2018/2023, several 2023 rounds) and fixes mislinks (e.g. HU Fidesz-KDNP, FR UMP, shifted codes in BE and IT). For Lithuania, it uses the list vote only.
+- Party families from MPDS2026a, with a documented CHES fallback for new parties in elections the Manifesto Project has not yet coded.
+- The election-date file updated to round 11, with corrections.
+
+## Files
+
+```
+1_ESS_harmonisation.R            the harmonisation script
+2_ESS_election_dates.csv         reference national election for each ESS country-round
+3_ESS_partyfacts_crosswalk.csv   ESS party codes (country × round × code) -> Partyfacts ids
+4_CHES_party_families.csv        CHES party families for parties outside the Manifesto data
+public_data/                     public sources to download (not included, see below)
+```
+
+Running the script writes `5_ESS_harmonised.csv` and a log, `output/1_harmonisation_log.txt`, with checks and sample counts.
+
+## How to run
+
+1. Download the public sources into `public_data/` under these names:
+
+   | File | Source |
+   |---|---|
+   | `ESS_allrounds.sav` | ESS Data Portal (https://ess.sikt.no), rounds 1–11 as one multi-round file. Variables: `essround idno cntry inw* gndr agea eduyrs edulvlb emplno emplrel uempla uempli domicil iscoco isco08 prtv* lrscale trstep trstprl vote hinctnt hinctnta pspwght dweight dcl*` |
+   | `ESS_alltrust_items.sav` | ESS Data Portal, same rounds: `essround idno cntry trstep trstprl trstlgl trstplc trstplt trstprt trstun trstsci` |
+   | `partyfacts_external_parties_2026.csv` | Partyfacts, "external parties" link table |
+   | `MPDataset_MPDS2026a.csv` | Manifesto Project Dataset, version 2026a |
+
+   We used these ESS editions: ESS1 6.7, ESS2 3.6, ESS3 3.7, ESS4 4.6, ESS5 3.5, ESS6 2.6, ESS7 2.3, ESS8 2.3, ESS9 3.2, ESS10 3.2, ESS10 self-completion 3.1, ESS11 2.0. Later editions should work, but may change individual codes.
+
+2. Open `1_ESS_harmonisation.R` in R (4.3 or later) and set at the top:
+   - `PROJECT_DIR`: this folder;
+   - `KEEP_COUNTRIES`: the countries to keep. The default is the article's 24-country sample (EU member states plus the UK, without Croatia, Luxembourg and Romania). Set it to `NULL` for every ESS country.
+
+3. Run it (a few minutes). Packages: `dplyr`, `tidyr`, `data.table`, `haven`; they are installed automatically if missing.
+
+## Output variables
+
+One row per respondent, identified by `essround` × `cntry` × `idno`.
+
+| Variable | Description |
+|---|---|
+| `idno`, `cntry`, `country_name`, `essround`, `essround.year` | Respondent id, country, ESS round, survey year (2002 … 2020, 2023) |
+| `int.date` | Interview (start) date |
+| `trstep`, `trstprl`, `trstplt`, `trstprt`, `trstun`, `trstlgl`, `trstplc`, `trstsci` | Trust in the European Parliament, national parliament, politicians, parties, the UN, the legal system, the police, scientists (0–10) |
+| `female` | 1 = female, 0 = male |
+| `age`, `age.group` | Age in years; age bands |
+| `eduyrs`, `edulvl` | Years of education; ES-ISCED level (1–5) |
+| `class16_r`, `class8_r`, `class5_r` | Oesch class schema, 16 / 8 / 5 classes |
+| `income` | Household income: position in the national distribution, deciles 1–10, harmonised across rounds |
+| `income_raw` | ESS income as delivered: 12 absolute bands (rounds 1–3) or 10 national deciles (rounds 4–11) |
+| `ess_wt` | ESS post-stratification weight (`pspwght`) |
+| `uempla`, `uempli` | Unemployed, actively / not actively looking for a job (1/0) |
+| `domicil` | Place of residence, 1 big city … 5 farm or home in the countryside |
+| `lrscale` | Left–right self-placement, 0–10 |
+| `vote` | Voted in the last national election (ESS coding) |
+| `election.date`, `election.year`, `isoyr` | Reference national election for the vote-recall question |
+| `party.vote.ess` | Party voted for, as `country-round-ESS code` |
+| `partyfacts_id`, `partyfacts_name` | Partyfacts party |
+| `cmp_id`, `cmp_ambiguous` | Manifesto Project party matched to the reference election; TRUE where several tie (left unclassified) |
+| `cmp_parfam` | Party family: 10 ecological, 20 socialist/other left, 30 social democratic, 40 liberal, 50 Christian democratic, 60 conservative, 70 nationalist/radical right, 80 agrarian, 90 ethnic/regional, 95 special issue, 98 alliances |
+| `parfam_source` | `CMP` (Manifesto Project) or `CHES` |
+
+## Harmonisation choices
+
+- **Household income.** Rounds 1–3 measure 12 absolute income bands, identical in every country; rounds 4–11 measure national deciles. For rounds 1–3, each band is converted into the respondent's position in their own country-round income distribution: a weighted mid-rank percentile, P = [W(<k) + 0.5·W(=k)] / W, cut into deciles. Rounds 4–11 are unchanged. Respondents in the same band share one value, so early-round deciles do not hold exactly 10% each.
+- **Social class.** Oesch's rules, applied to ISCO-88 (rounds 1–5) and ISCO-08 (rounds 6–11). Not built for France (rounds 1–2) and Hungary (round 2), where employment relation was not asked.
+- **Reference election.** The last national election before the interview. Where fieldwork straddles an election, respondents are matched by interview date.
+- **Party families.** ESS code → Partyfacts → the Manifesto party that contested the reference election. If several match, the rule is: the exact election, else the closest earlier one, else the earliest later one; ties are left unclassified. A party whose reference election is not yet in MPDS2026a keeps the family of its most recent coded election. Parties that first won seats in an uncoded election take their CHES family (`4_CHES_party_families.csv`); seat-less parties stay unclassified. One deviation from the Manifesto Project: Cyprus's DISY is coded 60 (conservative) rather than 70.
+
+## Coverage and caveats
+
+- **The crosswalk corrections were checked for the 24 countries of the article.** For other ESS countries, party links come from Hill's crosswalk as extended by us, and have not been checked to the same standard. Some countries (e.g. Albania, Kosovo, Montenegro, North Macedonia, Romania, Serbia) have no party links.
+- New ESS rounds or editions need new rows in `2_ESS_election_dates.csv` and `3_ESS_partyfacts_crosswalk.csv`. Party families for new elections depend on the Manifesto Project and Partyfacts versions used.
+- Corrections and additions are welcome: open an issue or a pull request.
+
+## How to cite
+
+Caihuelas Navajas, B., Tirado Castro, A. and Mayoral, J. A. (forthcoming). Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis. *European Union Politics*.
+
+Please also cite Hill's ess-cumulative and ess-partyfacts-crosswalk, Cohen's ess-election-dates, the ESS rounds used, the Manifesto Project Dataset, Partyfacts and the Chapel Hill Expert Survey.
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`). It includes code adapted from Sophie E. Hill's ess-cumulative, also MIT-licensed, whose copyright notice is kept in `LICENSE`.
+
+`2_ESS_election_dates.csv` extends Denis Cohen's ess-election-dates, and `3_ESS_partyfacts_crosswalk.csv` extends Sophie E. Hill's ess-partyfacts-crosswalk; please credit them when you use these files. `4_CHES_party_families.csv` is our own classification.
+
+ESS data are not redistributed here; they are available from the ESS under CC BY-NC-SA 4.0.
+
+## Contact
+
+Berta Caihuelas Navajas, Universidad Carlos III de Madrid: bcaihuel@clio.uc3m.es
