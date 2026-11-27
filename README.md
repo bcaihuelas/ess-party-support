@@ -107,6 +107,7 @@ One row per respondent, identified by `essround` × `cntry` × `idno`.
 - **The crosswalk corrections were checked for the 24 countries of the article.** For other ESS countries, party links come from Hill's crosswalk as extended here, and have not been checked to the same standard. Some countries (e.g. Albania, Kosovo, Montenegro, North Macedonia, Romania, Serbia) have no party links.
 - New ESS rounds or editions need new rows in `2_ESS_election_dates.csv` and `3_ESS_partyfacts_crosswalk.csv`. Party families for new elections depend on the Manifesto Project and Partyfacts versions used.
 - Corrections and additions are welcome: open an issue or a pull request.
+- ESS11 editions after 2.0 add Bulgaria, Estonia and Latvia (and other countries). The election dates and the crosswalk do not yet cover these country-rounds, so their voters are left without a party family.
 
 ## How to cite
 
