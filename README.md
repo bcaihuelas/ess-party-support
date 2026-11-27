@@ -1,13 +1,18 @@
-# Harmonised European Social Survey, rounds 1–11 (2002–2023)
+# ess-party-support
 
-R code to build a respondent-level cumulative dataset from the European Social Survey (ESS), rounds 1–11 (2002–2023), with:
+**Party families for vote recall in the European Social Survey, rounds 1–11 (2002–2023).**
 
-- all ESS **institutional-trust items** (European Parliament, national parliament, politicians, parties, UN, legal system, police, scientists);
+R code that links each ESS respondent's reported vote in the last national election to the party they voted for and its party family. For each respondent it identifies the reference national election, then links the party to Partyfacts, to the Manifesto Project party that contested that election (MPDS2026a) and, for parties the Manifesto Project has not yet coded, to the Chapel Hill Expert Survey.
+
+The output is a respondent-level cumulative ESS dataset that also includes:
+
 - **household income harmonised across rounds**, bridging the 2008 change in the ESS income question;
 - **Oesch social class** (16, 8 and 5 classes) from ISCO-88 and ISCO-08;
-- **vote recall linked to party families**: each respondent's reference national election, Partyfacts, the Manifesto Project (MPDS2026a) and, for parties not yet coded there, the Chapel Hill Expert Survey.
+- basic socio-demographics and left–right self-placement.
 
-The code was developed for Caihuelas Navajas, Tirado Castro and Mayoral, "Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis", *European Union Politics*. The full replication materials for the article are published with it. This repository makes the harmonisation available on its own for other research.
+Any other ESS variable (e.g. trust in institutions, satisfaction with democracy) can be added to the output by listing it in `EXTRA_VARS` at the top of the script.
+
+The code was developed for Caihuelas Navajas, Tirado Castro and Mayoral, "Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis", *European Union Politics*. The full replication materials for the article are published with it. This repository makes the data preparation available on its own for other research.
 
 ## Credits
 
@@ -18,12 +23,11 @@ This work **builds on and extends Sophie E. Hill's [ess-cumulative](https://gith
 - Daniel Oesch's [ESS syntax](https://people.unil.ch/danieloesch/scripts/) for his class schema.
 - [Partyfacts](https://partyfacts.herokuapp.com) (Döring & Regel 2019), the [Manifesto Project](https://manifesto-project.wzb.eu) (Lehmann et al. 2026) and the [Chapel Hill Expert Survey](https://www.chesdata.eu) (Rovny et al. 2025).
 
-If you use this code, please cite these sources as well as our article (see "How to cite").
+If you use this code, please cite these sources as well as the article (see "How to cite").
 
 ### What is new relative to ess-cumulative
 
 - ESS rounds 10 and 11, including the new interview-date format.
-- All institutional-trust items.
 - Household income harmonised across the 2008 change from absolute bands to national deciles (see below).
 - Party linkage by reference election. Where one Partyfacts id maps to several Manifesto parties (renamings, splits), each respondent gets the party that contested their reference election. Linking every match instead duplicates respondents (e.g. Slovenia's SDS, which would otherwise enter as both social democratic and conservative).
 - An extended and corrected ESS–Partyfacts crosswalk. It fills missing country-rounds (LT, LV, DK 2018, SE 2018/2023, several 2023 rounds) and fixes mislinks (e.g. HU Fidesz-KDNP, FR UMP, shifted codes in BE and IT). For Lithuania, it uses the list vote only.
@@ -48,8 +52,7 @@ Running the script writes `5_ESS_harmonised.csv` and a log, `output/1_harmonisat
 
    | File | Source |
    |---|---|
-   | `ESS_allrounds.sav` | ESS Data Portal (https://ess.sikt.no), rounds 1–11 as one multi-round file. Variables: `essround idno cntry inw* gndr agea eduyrs edulvlb emplno emplrel uempla uempli domicil iscoco isco08 prtv* lrscale trstep trstprl vote hinctnt hinctnta pspwght dweight dcl*` |
-   | `ESS_alltrust_items.sav` | ESS Data Portal, same rounds: `essround idno cntry trstep trstprl trstlgl trstplc trstplt trstprt trstun trstsci` |
+   | `ESS_allrounds.sav` | ESS Data Portal (https://ess.sikt.no), rounds 1–11 as one multi-round file. Variables: `essround idno cntry inw* gndr agea eduyrs edulvlb emplno emplrel uempla uempli domicil iscoco isco08 prtv* lrscale vote hinctnt hinctnta pspwght dweight`, plus any variable you list in `EXTRA_VARS` |
    | `partyfacts_external_parties_2026.csv` | Partyfacts, "external parties" link table |
    | `MPDataset_MPDS2026a.csv` | Manifesto Project Dataset, version 2026a |
 
@@ -58,6 +61,7 @@ Running the script writes `5_ESS_harmonised.csv` and a log, `output/1_harmonisat
 2. Open `1_ESS_harmonisation.R` in R (4.3 or later) and set at the top:
    - `PROJECT_DIR`: this folder;
    - `KEEP_COUNTRIES`: the countries to keep. The default is the article's 24-country sample (EU member states plus the UK, without Croatia, Luxembourg and Romania). Set it to `NULL` for every ESS country.
+   - `EXTRA_VARS`: any other ESS variables to carry through unchanged, e.g. `c("trstep", "trstprl", "stfdem")`. They must be in your ESS download; the script warns about any that are not.
 
 3. Run it (a few minutes). Packages: `dplyr`, `tidyr`, `data.table`, `haven`; they are installed automatically if missing.
 
@@ -69,7 +73,6 @@ One row per respondent, identified by `essround` × `cntry` × `idno`.
 |---|---|
 | `idno`, `cntry`, `country_name`, `essround`, `essround.year` | Respondent id, country, ESS round, survey year (2002 … 2020, 2023) |
 | `int.date` | Interview (start) date |
-| `trstep`, `trstprl`, `trstplt`, `trstprt`, `trstun`, `trstlgl`, `trstplc`, `trstsci` | Trust in the European Parliament, national parliament, politicians, parties, the UN, the legal system, the police, scientists (0–10) |
 | `female` | 1 = female, 0 = male |
 | `age`, `age.group` | Age in years; age bands |
 | `eduyrs`, `edulvl` | Years of education; ES-ISCED level (1–5) |
@@ -87,6 +90,7 @@ One row per respondent, identified by `essround` × `cntry` × `idno`.
 | `cmp_id`, `cmp_ambiguous` | Manifesto Project party matched to the reference election; TRUE where several tie (left unclassified) |
 | `cmp_parfam` | Party family: 10 ecological, 20 socialist/other left, 30 social democratic, 40 liberal, 50 Christian democratic, 60 conservative, 70 nationalist/radical right, 80 agrarian, 90 ethnic/regional, 95 special issue, 98 alliances |
 | `parfam_source` | `CMP` (Manifesto Project) or `CHES` |
+| *`EXTRA_VARS`* | Any variables listed in `EXTRA_VARS`, as in the ESS |
 
 ## Harmonisation choices
 
@@ -97,11 +101,13 @@ One row per respondent, identified by `essround` × `cntry` × `idno`.
 
 ## Coverage and caveats
 
-- **The crosswalk corrections were checked for the 24 countries of the article.** For other ESS countries, party links come from Hill's crosswalk as extended by us, and have not been checked to the same standard. Some countries (e.g. Albania, Kosovo, Montenegro, North Macedonia, Romania, Serbia) have no party links.
+- **The crosswalk corrections were checked for the 24 countries of the article.** For other ESS countries, party links come from Hill's crosswalk as extended here, and have not been checked to the same standard. Some countries (e.g. Albania, Kosovo, Montenegro, North Macedonia, Romania, Serbia) have no party links.
 - New ESS rounds or editions need new rows in `2_ESS_election_dates.csv` and `3_ESS_partyfacts_crosswalk.csv`. Party families for new elections depend on the Manifesto Project and Partyfacts versions used.
 - Corrections and additions are welcome: open an issue or a pull request.
 
 ## How to cite
+
+Please cite the article for which the code was developed:
 
 Caihuelas Navajas, B., Tirado Castro, A. and Mayoral, J. A. (forthcoming). Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis. *European Union Politics*.
 
@@ -111,7 +117,7 @@ Please also cite Hill's ess-cumulative and ess-partyfacts-crosswalk, Cohen's ess
 
 The code is released under the MIT licence (see `LICENSE`). It includes code adapted from Sophie E. Hill's ess-cumulative, also MIT-licensed, whose copyright notice is kept in `LICENSE`.
 
-`2_ESS_election_dates.csv` extends Denis Cohen's ess-election-dates, and `3_ESS_partyfacts_crosswalk.csv` extends Sophie E. Hill's ess-partyfacts-crosswalk; please credit them when you use these files. `4_CHES_party_families.csv` is our own classification.
+`2_ESS_election_dates.csv` extends Denis Cohen's ess-election-dates, and `3_ESS_partyfacts_crosswalk.csv` extends Sophie E. Hill's ess-partyfacts-crosswalk; please credit them when you use these files. `4_CHES_party_families.csv` is an original classification by the author.
 
 ESS data are not redistributed here; they are available from the ESS under CC BY-NC-SA 4.0.
 

@@ -1,18 +1,20 @@
 ################################################################################
-#  Harmonised European Social Survey, rounds 1-11 (2002-2023):
-#  socio-demographics and party families
+#  ess-party-support
+#  Party families for vote recall in the European Social Survey,
+#  rounds 1-11 (2002-2023)
 #
-#  Berta Caihuelas Navajas, Alejandro Tirado Castro & Juan A. Mayoral
-#  Developed for: "Legitimacy Under Pressure: Dynamics of Trust in the European
-#  Union Amid Polycrisis", European Union Politics.
+#  Berta Caihuelas Navajas (bcaihuel@clio.uc3m.es)
+#  Developed for: Caihuelas Navajas, Tirado Castro & Mayoral, "Legitimacy Under
+#  Pressure: Dynamics of Trust in the European Union Amid Polycrisis",
+#  European Union Politics.
 #
 #  1_ESS_harmonisation.R
 #
 #  Builds a respondent-level dataset from the ESS cumulative file with:
+#    - vote recall linked to the reference national election and to party
+#      families (Partyfacts -> Manifesto Project, with a CHES fallback)
 #    - household income harmonised across the 2008 change in the ESS question
 #    - Oesch social class (16 / 8 / 5 classes) from ISCO-88 and ISCO-08
-#    - vote recall linked to the reference national election and to party
-#      families (Manifesto Project, with a CHES fallback)
 #  Any other ESS variable can be carried through by listing it in EXTRA_VARS
 #  (section 0).
 #

@@ -1,17 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below, as well as Sophie E. Hill's ess-cumulative and ess-partyfacts-crosswalk and Denis Cohen's ess-election-dates."
-title: "Harmonised European Social Survey, rounds 1-11 (2002-2023): institutional trust, socio-demographics and party families"
+title: "ess-party-support: party families for vote recall in the European Social Survey, rounds 1-11 (2002-2023)"
 type: software
 license: MIT
+repository-code: "https://github.com/<your-username>/ess-party-support"
 authors:
   - family-names: "Caihuelas Navajas"
     given-names: "Berta"
     affiliation: "Universidad Carlos III de Madrid"
     email: "bcaihuel@clio.uc3m.es"
-  - family-names: "Tirado Castro"
-    given-names: "Alejandro"
-  - family-names: "Mayoral"
-    given-names: "Juan A."
 references:
   - type: software
     title: "ess-cumulative"
