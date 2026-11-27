@@ -27,12 +27,15 @@ If you use this code, please cite these sources as well as the article (see "How
 
 ### What is new relative to ess-cumulative
 
-- ESS rounds 10 and 11, including the new interview-date format.
-- Household income harmonised across the 2008 change from absolute bands to national deciles (see below).
-- Party linkage by reference election. Where one Partyfacts id maps to several Manifesto parties (renamings, splits), each respondent gets the party that contested their reference election. Linking every match instead duplicates respondents (e.g. Slovenia's SDS, which would otherwise enter as both social democratic and conservative).
-- An extended and corrected ESS–Partyfacts crosswalk. It fills missing country-rounds (LT, LV, DK 2018, SE 2018/2023, several 2023 rounds) and fixes mislinks (e.g. HU Fidesz-KDNP, FR UMP, shifted codes in BE and IT). For Lithuania, it uses the list vote only.
-- Party families from MPDS2026a, with a documented CHES fallback for new parties in elections the Manifesto Project has not yet coded.
-- The election-date file updated to round 11, with corrections.
+- **ESS rounds 10 and 11** (ess-cumulative covers rounds 1–9), including the new interview-date format of these rounds.
+- **Party linkage by reference election.** ess-cumulative links each Partyfacts id to all its Manifesto parties and then attaches party information by matching the Manifesto party and the election year. A Partyfacts id that maps to several Manifesto parties (renamings, splits) therefore produces several rows per respondent, and a party is left without a family whenever its election is not (yet) in the Manifesto data or two elections fall in the same year. Here each respondent gets exactly one Manifesto party, the one that contested their reference election, and a party whose election is not yet coded keeps the family of its most recent coded election.
+- **Party families from MPDS2026a**, with a documented CHES fallback for parties that first won seats in elections the Manifesto Project has not yet coded, and one documented deviation (Cyprus's DISY).
+- **An extended and checked ESS–Partyfacts crosswalk.** It covers rounds 10–11, and every ESS party code for the 24 countries of the article was checked against the ESS value labels, filling gaps and correcting mislinks (e.g. Lithuania, Latvia, Hungary's Fidesz-KDNP, France's UMP, shifted codes in Belgium and Italy).
+- **Lithuania:** the ESS asks three vote items there (list, constituency, run-off); only the list vote is used, as it is the one comparable with the PR vote elsewhere.
+- **Household income**, which ess-cumulative does not include, harmonised across the 2008 change from absolute income bands to national deciles (see below).
+- **Oesch social class from Oesch's own syntax**, which uses occupation together with employment status (self-employment and number of employees), in 16, 8 and 5 classes. ess-cumulative assigns classes from occupation alone through ISCO crosswalks.
+- **Further covariates:** years of education, unemployment, place of residence and left–right self-placement, plus any ESS variable listed in `EXTRA_VARS`.
+- **The election-date file updated to round 11**, with corrections (Cyprus rounds 10–11, two date typos).
 
 ## Files
 
