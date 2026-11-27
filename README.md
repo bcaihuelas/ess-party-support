@@ -109,9 +109,22 @@ One row per respondent, identified by `essround` × `cntry` × `idno`.
 
 Please cite the article for which the code was developed:
 
-Caihuelas Navajas, B., Tirado Castro, A. and Mayoral, J. A. (forthcoming). Legitimacy Under Pressure: Dynamics of Trust in the European Union Amid Polycrisis. *European Union Politics*.
+- Caihuelas Navajas B, Tirado Castro A and Mayoral JA (forthcoming) Legitimacy under pressure: Dynamics of trust in the European Union amid polycrisis. *European Union Politics*.
 
-Please also cite Hill's ess-cumulative and ess-partyfacts-crosswalk, Cohen's ess-election-dates, the ESS rounds used, the Manifesto Project Dataset, Partyfacts and the Chapel Hill Expert Survey.
+Please also cite the work this code builds on:
+
+- Hill SE (2020) ess-cumulative: Code to build a cumulative dataset from European Social Survey Rounds 1–9. GitHub. Available at: https://github.com/sophieehill/ess-cumulative.
+- Hill SE (2021) ESS Partyfacts crosswalk. GitHub. Available at: https://github.com/sophieehill/ess-partyfacts-crosswalk.
+- Cohen D ([year]) ess-election-dates. GitHub. Available at: https://github.com/denis-cohen/ess-election-dates.
+- Oesch D (2006) *Redrawing the Class Map: Stratification and Institutions in Britain, Germany, Sweden and Switzerland*. Basingstoke: Palgrave Macmillan.
+
+and the data sources:
+
+- European Social Survey European Research Infrastructure (ESS ERIC). Cite each ESS round and edition you use, as indicated on the ESS Data Portal (https://ess.sikt.no). This code was developed with: ESS1 ed. 6.7 (DOI: 10.21338/ess1e06_7), ESS2 ed. 3.6 (DOI: 10.21338/ess2e03_6), ESS3 ed. 3.7 (DOI: 10.21338/ess3e03_7), ESS4 ed. 4.6 (DOI: 10.21338/ess4e04_6), ESS5 ed. 3.5 (DOI: 10.21338/ess5e03_5), ESS6 ed. 2.6 (DOI: 10.21338/ess6e02_6), ESS7 ed. 2.3 (DOI: 10.21338/ess7e02_3), ESS8 ed. 2.3 (DOI: 10.21338/ess8e02_3), ESS9 ed. 3.2 (DOI: 10.21338/ess9e03_2), ESS10 ed. 3.2 (DOI: 10.21338/ess10e03_2), ESS10 Self-completion ed. 3.1 (DOI: 10.21338/ess10sce03_1) and ESS11 ed. 2.0 (DOI: 10.21338/ess11e02_0).
+- Döring H and Regel S (2019) Party Facts: A database of political parties worldwide. *Party Politics* 25(2): 97–109.
+- Lehmann P, Franzmann S, Al-Gaddooa D, et al. (2026) The Manifesto Data Collection. Manifesto Project (MRG/CMP/MARPOR). Version 2026a. Berlin: Wissenschaftszentrum Berlin für Sozialforschung (WZB) / Göttingen: Institut für Demokratieforschung (IfDem). DOI: 10.25522/manifesto.mpds.2026a.
+- Rovny J, Polk J, Bakker R, et al. (2025) The 2024 Chapel Hill Expert Survey on political party positioning in Europe: Twenty-five years of party positional data. *Electoral Studies* 97.
+- Jolly S, Bakker R, Hooghe L, et al. (2022) Chapel Hill Expert Survey trend file, 1999–2019. *Electoral Studies* 75: 102420. (Used for one party classified with the 2019 wave.)
 
 ## Licence
 
